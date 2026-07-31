@@ -1,0 +1,16 @@
+{
+  "project": "The Quiet Ledger",
+  "version": "0.69",
+  "baseline": "consolidated",
+  "projectRoot": "quiet_ledger_browser_game_v69_consolidated_baseline",
+  "standalone": "dist/index.html",
+  "fileCountBeforeChecksums": 689,
+  "uncompressedBytesBeforeChecksums": 373162564,
+  "validation": "passed",
+  "zipIntegrity": "pending",
+  "notes": [
+    "Z02 uses approved native Zone, Columbia, Fordham, NYU and New School artwork.",
+    "Rejected v0.68 university art is quarantined and never loaded.",
+    "Future art should use tools/apply-art-patch.mjs and tools/rollback-last-patch.mjs."
+  ]
+}

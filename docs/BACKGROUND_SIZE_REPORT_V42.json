@@ -1,0 +1,127 @@
+{
+  "profile": "v0.42 HQ balanced",
+  "selected_file_only": true,
+  "canonical_master_untouched": true,
+  "variants": [
+    {
+      "name": "desktop-1280x720",
+      "dimensions": "1280x720",
+      "avif_kb": 250,
+      "webp_kb": 231,
+      "avif_quality": 90,
+      "webp_quality": 94
+    },
+    {
+      "name": "desktop-1600x900",
+      "dimensions": "1600x900",
+      "avif_kb": 356,
+      "webp_kb": 341,
+      "avif_quality": 90,
+      "webp_quality": 94
+    },
+    {
+      "name": "desktop-1920x1080",
+      "dimensions": "1920x1080",
+      "avif_kb": 454,
+      "webp_kb": 431,
+      "avif_quality": 90,
+      "webp_quality": 94
+    },
+    {
+      "name": "desktop-2560x1440",
+      "dimensions": "2560x1440",
+      "avif_kb": 640,
+      "webp_kb": 606,
+      "avif_quality": 90,
+      "webp_quality": 94
+    },
+    {
+      "name": "laptop-1440x900",
+      "dimensions": "1440x900",
+      "avif_kb": 331,
+      "webp_kb": 311,
+      "avif_quality": 90,
+      "webp_quality": 94
+    },
+    {
+      "name": "laptop-1920x1200",
+      "dimensions": "1920x1200",
+      "avif_kb": 482,
+      "webp_kb": 449,
+      "avif_quality": 90,
+      "webp_quality": 94
+    },
+    {
+      "name": "ultrawide-2560x1080",
+      "dimensions": "2560x1080",
+      "avif_kb": 522,
+      "webp_kb": 502,
+      "avif_quality": 90,
+      "webp_quality": 94
+    },
+    {
+      "name": "ultrawide-3440x1440",
+      "dimensions": "3440x1440",
+      "avif_kb": 729,
+      "webp_kb": 719,
+      "avif_quality": 90,
+      "webp_quality": 94
+    },
+    {
+      "name": "tablet-landscape-1024x768",
+      "dimensions": "1024x768",
+      "avif_kb": 213,
+      "webp_kb": 175,
+      "avif_quality": 88,
+      "webp_quality": 92
+    },
+    {
+      "name": "tablet-landscape-1366x1024",
+      "dimensions": "1366x1024",
+      "avif_kb": 325,
+      "webp_kb": 269,
+      "avif_quality": 88,
+      "webp_quality": 92
+    },
+    {
+      "name": "tablet-portrait-768x1024",
+      "dimensions": "768x1024",
+      "avif_kb": 195,
+      "webp_kb": 165,
+      "avif_quality": 88,
+      "webp_quality": 92
+    },
+    {
+      "name": "tablet-portrait-1536x2048",
+      "dimensions": "1536x2048",
+      "avif_kb": 441,
+      "webp_kb": 384,
+      "avif_quality": 88,
+      "webp_quality": 92
+    },
+    {
+      "name": "mobile-portrait-720x1280",
+      "dimensions": "720x1280",
+      "avif_kb": 173,
+      "webp_kb": 157,
+      "avif_quality": 86,
+      "webp_quality": 91
+    },
+    {
+      "name": "mobile-portrait-1080x1920",
+      "dimensions": "1080x1920",
+      "avif_kb": 277,
+      "webp_kb": 251,
+      "avif_quality": 86,
+      "webp_quality": 91
+    },
+    {
+      "name": "mobile-tall-1080x2340",
+      "dimensions": "1080x2340",
+      "avif_kb": 281,
+      "webp_kb": 247,
+      "avif_quality": 86,
+      "webp_quality": 91
+    }
+  ]
+}

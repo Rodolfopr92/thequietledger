@@ -1,0 +1,24 @@
+<section aria-labelledby="dossierStudioTitle" class="game-page dossier-page" data-page="dossiers">
+<header class="page-heading"><span>MODULAR CHARACTER ASSET SYSTEM</span><h1 id="dossierStudioTitle">Character dossier studio</h1><p>The master artwork contains no baked labels or values. The interface composes every region from data.</p></header>
+<div class="dossier-studio">
+<section aria-label="Live character-card preview" class="card-preview-stage">
+<article class="character-dossier-card" id="characterCardPreview">
+<div class="card-layer card-chassis"></div><div class="card-layer card-paper"></div><div class="card-layer card-ledger"></div>
+<header class="card-identity"><div><h2 id="cardTitleOut">ELIAS VEY</h2><p id="cardSubtitleOut">Municipal Bond Analyst</p></div><span id="cardStatusOut">SAMPLE // NON-CANON</span></header>
+<div aria-hidden="true" class="card-occult"></div>
+<figure class="card-portrait"><img alt="Non-canon sample portrait" id="cardPortraitOut" src="assets/characters/03_street_magician.webp"/><span aria-hidden="true" class="portrait-ink"></span></figure>
+<section class="card-region card-region-header" id="cardRegionHeader"></section>
+<section class="card-region card-region-side" id="cardRegionSide"></section>
+<section class="card-region card-region-footer" id="cardRegionFooter"></section>
+<section aria-label="Dynamic exposure chart" class="card-chart"><div class="chart-grid"></div><svg aria-hidden="true" preserveaspectratio="none" viewbox="0 0 1000 520"><polyline id="cardChartLine" points="30,420 180,360 320,390 470,210 610,280 760,140 960,95"></polyline></svg></section>
+</article>
+<p class="asset-note">Preview uses separate frame, paper, ledger, portrait-mask, ink-frame, occult-diagram and chart-grid assets.</p>
+</section>
+<aside aria-label="Character-card editor" class="card-editor">
+<div class="editor-section"><span>IDENTITY</span><label>Name<input id="cardNameInput" value="ELIAS VEY"/></label><label>Subtitle<input id="cardSubtitleInput" value="Municipal Bond Analyst"/></label><label>Status stamp<input id="cardStatusInput" value="SAMPLE // NON-CANON"/></label><label>Portrait<select id="cardPortraitInput"><option value="assets/characters/03_street_magician.webp">Street magician study</option><option value="assets/characters/01_archivist.webp">Archivist study</option><option value="assets/characters/04_lawyer.webp">Lawyer study</option><option value="assets/characters/05_nurse.webp">Nurse study</option></select></label></div>
+<div class="editor-section fields-editor"><div class="editor-title-row"><span>FLEXIBLE REGIONS</span><button id="addCardField" type="button">+ ADD FIELD</button></div><p>Labels, values, field types and placement are data-driven. Nothing is fixed inside the artwork.</p><div id="cardFieldEditor"></div></div>
+<div class="editor-actions"><button id="resetCard" type="button">RESET SAMPLE</button><button id="exportCard" type="button">EXPORT JSON</button></div>
+</aside>
+</div>
+<section class="asset-index"><a href="assets/dossier/master/character-card-master.svg" rel="noopener" target="_blank">2048×2800 master SVG</a><a href="assets/dossier/README.md" rel="noopener" target="_blank">Asset-pack documentation</a><span>No text is baked into the master.</span></section>
+</section>

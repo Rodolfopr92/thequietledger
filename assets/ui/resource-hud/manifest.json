@@ -1,0 +1,582 @@
+{
+  "schemaVersion": 1,
+  "assetPack": "quiet-ledger-resource-hud-v2.4-runtime",
+  "projectVersion": "0.75",
+  "sourceRoot": "art-source/ui/resource-hud",
+  "runtimeRoot": "assets/ui/resource-hud",
+  "preferredFormat": "webp",
+  "fallbackFormat": "png",
+  "compassDependency": "assets/compass",
+  "assets": [
+    {
+      "id": "soul-point-active-48x48",
+      "dimensions": [
+        48,
+        48
+      ],
+      "transparent": true,
+      "files": {
+        "png": "soul-points/soul-point-active-48x48.png",
+        "webp": "soul-points/soul-point-active-48x48.webp"
+      }
+    },
+    {
+      "id": "soul-point-empty-48x48",
+      "dimensions": [
+        48,
+        48
+      ],
+      "transparent": true,
+      "files": {
+        "png": "soul-points/soul-point-empty-48x48.png",
+        "webp": "soul-points/soul-point-empty-48x48.webp"
+      }
+    },
+    {
+      "id": "secondary-ciphers-key-34x43",
+      "dimensions": [
+        34,
+        43
+      ],
+      "transparent": true,
+      "files": {
+        "png": "secondary-resources/secondary-ciphers-key-34x43.png",
+        "webp": "secondary-resources/secondary-ciphers-key-34x43.webp"
+      }
+    },
+    {
+      "id": "secondary-ledger-coins-44x48",
+      "dimensions": [
+        44,
+        48
+      ],
+      "transparent": true,
+      "files": {
+        "png": "secondary-resources/secondary-ledger-coins-44x48.png",
+        "webp": "secondary-resources/secondary-ledger-coins-44x48.webp"
+      }
+    },
+    {
+      "id": "secondary-reputation-42x48",
+      "dimensions": [
+        42,
+        48
+      ],
+      "transparent": true,
+      "files": {
+        "png": "secondary-resources/secondary-reputation-42x48.png",
+        "webp": "secondary-resources/secondary-reputation-42x48.webp"
+      }
+    },
+    {
+      "id": "secondary-divider-560x4",
+      "dimensions": [
+        560,
+        4
+      ],
+      "transparent": true,
+      "files": {
+        "png": "secondary-resources/secondary-divider-560x4.png",
+        "webp": "secondary-resources/secondary-divider-560x4.webp"
+      }
+    },
+    {
+      "id": "reservoir-edge-shadow-572x64",
+      "dimensions": [
+        572,
+        64
+      ],
+      "transparent": true,
+      "files": {
+        "png": "liquid-material/png/reservoir-edge-shadow-572x64.png",
+        "webp": "liquid-material/webp/reservoir-edge-shadow-572x64.webp"
+      }
+    },
+    {
+      "id": "reservoir-edge-shadow-286x32",
+      "dimensions": [
+        286,
+        32
+      ],
+      "transparent": true,
+      "files": {
+        "png": "liquid-material/png/reservoir-edge-shadow-286x32.png",
+        "webp": "liquid-material/webp/reservoir-edge-shadow-286x32.webp"
+      }
+    },
+    {
+      "id": "reservoir-cloud-volume-572x64",
+      "dimensions": [
+        572,
+        64
+      ],
+      "transparent": true,
+      "files": {
+        "png": "liquid-material/png/reservoir-cloud-volume-572x64.png",
+        "webp": "liquid-material/webp/reservoir-cloud-volume-572x64.webp"
+      }
+    },
+    {
+      "id": "reservoir-cloud-volume-286x32",
+      "dimensions": [
+        286,
+        32
+      ],
+      "transparent": true,
+      "files": {
+        "png": "liquid-material/png/reservoir-cloud-volume-286x32.png",
+        "webp": "liquid-material/webp/reservoir-cloud-volume-286x32.webp"
+      }
+    },
+    {
+      "id": "reservoir-depth-volume-572x64",
+      "dimensions": [
+        572,
+        64
+      ],
+      "transparent": true,
+      "files": {
+        "png": "liquid-material/png/reservoir-depth-volume-572x64.png",
+        "webp": "liquid-material/webp/reservoir-depth-volume-572x64.webp"
+      }
+    },
+    {
+      "id": "reservoir-depth-volume-286x32",
+      "dimensions": [
+        286,
+        32
+      ],
+      "transparent": true,
+      "files": {
+        "png": "liquid-material/png/reservoir-depth-volume-286x32.png",
+        "webp": "liquid-material/webp/reservoir-depth-volume-286x32.webp"
+      }
+    },
+    {
+      "id": "reservoir-glass-highlight-572x64",
+      "dimensions": [
+        572,
+        64
+      ],
+      "transparent": true,
+      "files": {
+        "png": "liquid-material/png/reservoir-glass-highlight-572x64.png",
+        "webp": "liquid-material/webp/reservoir-glass-highlight-572x64.webp"
+      }
+    },
+    {
+      "id": "reservoir-glass-highlight-286x32",
+      "dimensions": [
+        286,
+        32
+      ],
+      "transparent": true,
+      "files": {
+        "png": "liquid-material/png/reservoir-glass-highlight-286x32.png",
+        "webp": "liquid-material/webp/reservoir-glass-highlight-286x32.webp"
+      }
+    },
+    {
+      "id": "reservoir-material-light-blue-572x64",
+      "dimensions": [
+        572,
+        64
+      ],
+      "transparent": true,
+      "files": {
+        "png": "liquid-material/png/reservoir-material-light-blue-572x64.png",
+        "webp": "liquid-material/webp/reservoir-material-light-blue-572x64.webp"
+      }
+    },
+    {
+      "id": "reservoir-material-light-blue-286x32",
+      "dimensions": [
+        286,
+        32
+      ],
+      "transparent": true,
+      "files": {
+        "png": "liquid-material/png/reservoir-material-light-blue-286x32.png",
+        "webp": "liquid-material/webp/reservoir-material-light-blue-286x32.webp"
+      }
+    },
+    {
+      "id": "modern-vital-chassis-base-360x62-1x",
+      "dimensions": [
+        360,
+        62
+      ],
+      "transparent": true,
+      "files": {
+        "png": "modern-vitals/raster/png/vital-chassis-base-360x62-1x.png",
+        "webp": "modern-vitals/raster/webp/vital-chassis-base-360x62-1x.webp"
+      }
+    },
+    {
+      "id": "modern-vital-chassis-trim-360x62-1x",
+      "dimensions": [
+        360,
+        62
+      ],
+      "transparent": true,
+      "files": {
+        "png": "modern-vitals/raster/png/vital-chassis-trim-360x62-1x.png",
+        "webp": "modern-vitals/raster/webp/vital-chassis-trim-360x62-1x.webp"
+      }
+    },
+    {
+      "id": "modern-vital-icon-socket-62x62-1x",
+      "dimensions": [
+        62,
+        62
+      ],
+      "transparent": true,
+      "files": {
+        "png": "modern-vitals/raster/png/vital-icon-socket-62x62-1x.png",
+        "webp": "modern-vitals/raster/webp/vital-icon-socket-62x62-1x.webp"
+      }
+    },
+    {
+      "id": "modern-vital-glass-depth-286x32-1x",
+      "dimensions": [
+        286,
+        32
+      ],
+      "transparent": true,
+      "files": {
+        "png": "modern-vitals/raster/png/vital-glass-depth-286x32-1x.png",
+        "webp": "modern-vitals/raster/webp/vital-glass-depth-286x32-1x.webp"
+      }
+    },
+    {
+      "id": "modern-vital-glass-reflection-286x32-1x",
+      "dimensions": [
+        286,
+        32
+      ],
+      "transparent": true,
+      "files": {
+        "png": "modern-vitals/raster/png/vital-glass-reflection-286x32-1x.png",
+        "webp": "modern-vitals/raster/webp/vital-glass-reflection-286x32-1x.webp"
+      }
+    },
+    {
+      "id": "modern-vital-status-shell-12x18-1x",
+      "dimensions": [
+        12,
+        18
+      ],
+      "transparent": true,
+      "files": {
+        "png": "modern-vitals/raster/png/vital-status-shell-12x18-1x.png",
+        "webp": "modern-vitals/raster/webp/vital-status-shell-12x18-1x.webp"
+      }
+    },
+    {
+      "id": "modern-vital-warning-overlay-286x32-1x",
+      "dimensions": [
+        286,
+        32
+      ],
+      "transparent": true,
+      "files": {
+        "png": "modern-vitals/raster/png/vital-warning-overlay-286x32-1x.png",
+        "webp": "modern-vitals/raster/webp/vital-warning-overlay-286x32-1x.webp"
+      }
+    },
+    {
+      "id": "modern-vital-critical-overlay-286x32-1x",
+      "dimensions": [
+        286,
+        32
+      ],
+      "transparent": true,
+      "files": {
+        "png": "modern-vitals/raster/png/vital-critical-overlay-286x32-1x.png",
+        "webp": "modern-vitals/raster/webp/vital-critical-overlay-286x32-1x.webp"
+      }
+    },
+    {
+      "id": "modern-vital-health-icon-36x36-1x",
+      "dimensions": [
+        36,
+        36
+      ],
+      "transparent": true,
+      "files": {
+        "png": "modern-vitals/raster/png/vital-health-icon-36x36-1x.png",
+        "webp": "modern-vitals/raster/webp/vital-health-icon-36x36-1x.webp"
+      }
+    },
+    {
+      "id": "modern-vital-mana-icon-36x36-1x",
+      "dimensions": [
+        36,
+        36
+      ],
+      "transparent": true,
+      "files": {
+        "png": "modern-vitals/raster/png/vital-mana-icon-36x36-1x.png",
+        "webp": "modern-vitals/raster/webp/vital-mana-icon-36x36-1x.webp"
+      }
+    },
+    {
+      "id": "modern-vital-stamina-icon-36x36-1x",
+      "dimensions": [
+        36,
+        36
+      ],
+      "transparent": true,
+      "files": {
+        "png": "modern-vitals/raster/png/vital-stamina-icon-36x36-1x.png",
+        "webp": "modern-vitals/raster/webp/vital-stamina-icon-36x36-1x.webp"
+      }
+    },
+    {
+      "id": "modern-vital-health-ring-62x62-1x",
+      "dimensions": [
+        62,
+        62
+      ],
+      "transparent": true,
+      "files": {
+        "png": "modern-vitals/raster/png/vital-health-ring-62x62-1x.png",
+        "webp": "modern-vitals/raster/webp/vital-health-ring-62x62-1x.webp"
+      }
+    },
+    {
+      "id": "modern-vital-mana-ring-62x62-1x",
+      "dimensions": [
+        62,
+        62
+      ],
+      "transparent": true,
+      "files": {
+        "png": "modern-vitals/raster/png/vital-mana-ring-62x62-1x.png",
+        "webp": "modern-vitals/raster/webp/vital-mana-ring-62x62-1x.webp"
+      }
+    },
+    {
+      "id": "modern-vital-stamina-ring-62x62-1x",
+      "dimensions": [
+        62,
+        62
+      ],
+      "transparent": true,
+      "files": {
+        "png": "modern-vitals/raster/png/vital-stamina-ring-62x62-1x.png",
+        "webp": "modern-vitals/raster/webp/vital-stamina-ring-62x62-1x.webp"
+      }
+    },
+    {
+      "id": "modern-cellular-health-loop-286x32",
+      "dimensions": [
+        286,
+        32
+      ],
+      "transparent": true,
+      "animated": true,
+      "durationSeconds": 11.952,
+      "fps": 12,
+      "files": {
+        "webp": "modern-vitals/liquids/health-cellular-loop-286x32.webp"
+      },
+      "materialRevision": "modern-terror-v2"
+    },
+    {
+      "id": "modern-cellular-health-static-286x32",
+      "dimensions": [
+        286,
+        32
+      ],
+      "transparent": true,
+      "animated": false,
+      "files": {
+        "png": "modern-vitals/liquids/health-cellular-static-286x32.png"
+      },
+      "materialRevision": "modern-terror-v2"
+    },
+    {
+      "id": "modern-cellular-mana-loop-286x32",
+      "dimensions": [
+        286,
+        32
+      ],
+      "transparent": true,
+      "animated": true,
+      "durationSeconds": 11.952,
+      "fps": 12,
+      "files": {
+        "webp": "modern-vitals/liquids/mana-cellular-loop-286x32.webp"
+      },
+      "materialRevision": "modern-terror-v2"
+    },
+    {
+      "id": "modern-cellular-mana-static-286x32",
+      "dimensions": [
+        286,
+        32
+      ],
+      "transparent": true,
+      "animated": false,
+      "files": {
+        "png": "modern-vitals/liquids/mana-cellular-static-286x32.png"
+      },
+      "materialRevision": "modern-terror-v2"
+    },
+    {
+      "id": "modern-cellular-stamina-loop-286x32",
+      "dimensions": [
+        286,
+        32
+      ],
+      "transparent": true,
+      "animated": true,
+      "durationSeconds": 11.952,
+      "fps": 12,
+      "files": {
+        "webp": "modern-vitals/liquids/stamina-cellular-loop-286x32.webp"
+      },
+      "materialRevision": "modern-terror-v2"
+    },
+    {
+      "id": "modern-cellular-stamina-static-286x32",
+      "dimensions": [
+        286,
+        32
+      ],
+      "transparent": true,
+      "animated": false,
+      "files": {
+        "png": "modern-vitals/liquids/stamina-cellular-static-286x32.png"
+      },
+      "materialRevision": "modern-terror-v2"
+    }
+  ],
+  "layout": {
+    "placement": "sidebar, replacing the former operator card",
+    "compassRole": "background beneath the resource bars",
+    "numbers": "live runtime text, never baked into assets"
+  },
+  "materialSystem": {
+    "id": "translucent-reservoir-v1",
+    "reference": "pale-blue glass reservoir",
+    "sharedLayersRoot": "liquid-material",
+    "layers": [
+      "reservoir-edge-shadow",
+      "reservoir-cloud-volume",
+      "reservoir-depth-volume",
+      "reservoir-glass-highlight"
+    ],
+    "masterDimensions": [
+      1144,
+      128
+    ],
+    "runtimeDimensions": [
+      [
+        572,
+        64
+      ],
+      [
+        286,
+        32
+      ]
+    ],
+    "resourceColoring": "per-resource cellular diffuse assets with shared reservoir depth and glass layers",
+    "revision": "modern-terror-v2",
+    "cellularAssetsRoot": "cellular-liquids",
+    "fillMethod": "full-width 286x32 vessel clipped at exact x=72/y=15 geometry",
+    "motion": "local microscopic deformation; no directional transport",
+    "reducedMotion": "static PNG diffuse frame",
+    "cellularRuntimeDimensions": [
+      286,
+      32
+    ],
+    "activeSystem": "modern-terror-vitals-v2"
+  },
+  "soulPoints": {
+    "changedInV073": false,
+    "note": "Soul Point assets and behavior remain untouched."
+  },
+  "layoutCorrections": {
+    "secondaryResources": "base grid restored and contained beneath Stamina",
+    "soulPointsChanged": false,
+    "manaChanged": false,
+    "staminaChanged": false,
+    "vitalLiquidViewport": "x=72 y=15 width=286 height=32",
+    "vitalIcons": "separate runtime assets",
+    "vitalChassis": "modern-terror modular steel and smoked glass"
+  },
+  "modernVitalSystem": {
+    "runtimeRoot": "modern-vitals",
+    "layers": [
+      "chassis base",
+      "chassis trim",
+      "icon socket",
+      "resource ring",
+      "resource icon",
+      "animated liquid",
+      "glass depth",
+      "glass reflection",
+      "warning overlay",
+      "critical overlay",
+      "status shell",
+      "live value text"
+    ],
+    "states": {
+      "normal": ">35%",
+      "low": "15\u201335%",
+      "critical": "\u226415%"
+    },
+    "layout": {
+      "chassis": [
+        360,
+        62
+      ],
+      "liquid": [
+        72,
+        15,
+        286,
+        32
+      ],
+      "iconSocket": [
+        0,
+        0,
+        62,
+        62
+      ],
+      "icon": [
+        13,
+        13,
+        36,
+        36
+      ],
+      "status": [
+        346,
+        22,
+        12,
+        18
+      ]
+    },
+    "soulPointsChanged": false,
+    "secondaryResourceAssetsChanged": false,
+    "runtimeRasterAssets": [
+      "modern-vitals/raster/webp/vital-chassis-base-360x62-1x.webp",
+      "modern-vitals/raster/webp/vital-chassis-trim-360x62-1x.webp",
+      "modern-vitals/raster/webp/vital-critical-overlay-286x32-1x.webp",
+      "modern-vitals/raster/webp/vital-glass-depth-286x32-1x.webp",
+      "modern-vitals/raster/webp/vital-glass-reflection-286x32-1x.webp",
+      "modern-vitals/raster/webp/vital-health-icon-36x36-1x.webp",
+      "modern-vitals/raster/webp/vital-health-ring-62x62-1x.webp",
+      "modern-vitals/raster/webp/vital-icon-socket-62x62-1x.webp",
+      "modern-vitals/raster/webp/vital-mana-icon-36x36-1x.webp",
+      "modern-vitals/raster/webp/vital-mana-ring-62x62-1x.webp",
+      "modern-vitals/raster/webp/vital-stamina-icon-36x36-1x.webp",
+      "modern-vitals/raster/webp/vital-stamina-ring-62x62-1x.webp",
+      "modern-vitals/raster/webp/vital-status-shell-12x18-1x.webp",
+      "modern-vitals/raster/webp/vital-warning-overlay-286x32-1x.webp"
+    ],
+    "sourceVectorRoot": "art-source/ui/resource-hud/modern-vitals/vectors",
+    "runtimeFormat": "lossless WebP with PNG fallback"
+  }
+}

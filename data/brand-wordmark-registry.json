@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "system": "quiet-ledger-wordmarks-v2",
+  "status": "horizontal lockups installed; compact and stacked lockups pending",
+  "sourceRoot": "art-source/brand/wordmarks/v2",
+  "runtimeRoot": "assets/brand/wordmarks/v2",
+  "multiSizeReady": true,
+  "multiAspectRatioReady": false,
+  "languages": {
+    "en": {
+      "svg": "assets/brand/wordmarks/v2/english/the-quiet-ledger-horizontal.svg",
+      "fallbackWidths": [
+        200,
+        400,
+        800,
+        1200
+      ],
+      "recommendedMinimumWidthPx": 220
+    },
+    "pt-BR": {
+      "svg": "assets/brand/wordmarks/v2/portuguese/o-arquivo-silencioso-horizontal.svg",
+      "fallbackWidths": [
+        200,
+        400,
+        800,
+        1200
+      ],
+      "recommendedMinimumWidthPx": 300
+    }
+  },
+  "missingLockups": [
+    "compact",
+    "stacked",
+    "seal-sized"
+  ],
+  "liveBinding": null
+}

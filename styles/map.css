@@ -1,0 +1,105 @@
+/* Map foundation material treatment. Dynamic gameplay geography belongs above it. */
+.map-treatment {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  opacity: .72;
+  background:
+    radial-gradient(ellipse at 50% 48%, transparent 60%, rgba(0, 0, 0, .08) 82%, rgba(0, 0, 0, .30) 100%),
+    linear-gradient(115deg, rgba(72, 24, 31, .035), transparent 40%, rgba(20, 30, 40, .035) 75%, transparent),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, .009) 0 1px, transparent 1px 5px),
+    repeating-linear-gradient(90deg, rgba(115, 47, 55, .008) 0 1px, transparent 1px 9px);
+}
+
+.map-treatment::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: .032;
+  background: url("../assets/textures/dither-noise.svg") 0 0 / 192px 192px repeat;
+  mix-blend-mode: soft-light;
+  -webkit-mask-image: radial-gradient(
+    ellipse at 50% 48%,
+    transparent 0%,
+    transparent 55%,
+    rgba(0, 0, 0, .22) 69%,
+    rgba(0, 0, 0, .72) 86%,
+    #000 100%
+  );
+  mask-image: radial-gradient(
+    ellipse at 50% 48%,
+    transparent 0%,
+    transparent 55%,
+    rgba(0, 0, 0, .22) 69%,
+    rgba(0, 0, 0, .72) 86%,
+    #000 100%
+  );
+}
+
+.map-treatment::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  box-shadow:
+    inset 0 0 0 1px rgba(205, 190, 169, .055),
+    inset 0 0 70px rgba(0, 0, 0, .24),
+    inset 0 0 180px rgba(0, 0, 0, .12);
+}
+
+/* Perceptual post-render treatment. Disable with ?sharpen=off. */
+#map .maplibregl-canvas {
+  filter: contrast(1.08) saturate(.85);
+}
+
+html.map-sharpen-off #map .maplibregl-canvas { filter: none; }
+
+/* Preserve keyboard focus without importing browser-default blue into the Atlas. */
+#map .maplibregl-canvas:focus-visible {
+  outline: 2px solid rgba(214, 177, 137, .72);
+  outline-offset: -5px;
+}
+
+/* Operational survey cursor. */
+#map .maplibregl-canvas-container,
+#map .maplibregl-canvas {
+  cursor: url("../assets/cursors/survey-reticle.svg") 16 16, crosshair !important;
+}
+
+body.map-pointer-down #map .maplibregl-canvas-container,
+body.map-pointer-down #map .maplibregl-canvas {
+  cursor: url("../assets/cursors/survey-reticle-active.svg") 16 16, crosshair !important;
+}
+
+body.map-is-dragging #map .maplibregl-canvas-container,
+body.map-is-dragging #map .maplibregl-canvas {
+  cursor: url("../assets/cursors/survey-drag.svg") 18 18, grabbing !important;
+}
+
+/* v0.85 · Map-provider credits live in the Atlas calibration panel.
+   The generated MapLibre footer and compact info control stay off the map
+   surface so they do not cut across the framed cartography. */
+#map .maplibregl-ctrl-attrib,
+#map .maplibregl-ctrl-logo {
+  display: none !important;
+}
+
+.maplibregl-ctrl-scale {
+  position: absolute !important;
+  left: 26px !important;
+  bottom: 24px !important;
+  z-index: 6 !important;
+  color: rgba(197, 179, 157, .72) !important;
+  background: rgba(5, 5, 7, .42) !important;
+  border-color: rgba(158, 127, 96, .42) !important;
+  font: 8px/1.2 var(--ql-font-mono) !important;
+  letter-spacing: .08em;
+  text-shadow: 0 1px 4px #000;
+}
+
+.map-foundation-material { --map-stack-role: foundation; }
+
+body.map-has-target #map .maplibregl-canvas-container,
+body.map-has-target #map .maplibregl-canvas {
+  cursor: url("../assets/cursors/survey-reticle-active.svg") 16 16, pointer !important;
+}

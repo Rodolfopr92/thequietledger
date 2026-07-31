@@ -1,0 +1,690 @@
+{
+  "version": "0.43",
+  "source": {
+    "file": "master/new-york-night-approved-master.png",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "sha256": "c7da6c8ad9934b51c70a0000687be3f89b9b6db83be562a39d3a1670fc3690c2"
+  },
+  "delivery": {
+    "primary": "AVIF 4:4:4 10-bit",
+    "fallback": "WebP",
+    "selection": "responsive picture; one matching candidate downloaded"
+  },
+  "variants": [
+    {
+      "name": "desktop-1280x720",
+      "group": "desktop-16x9",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "geometry": {
+        "method": "crop",
+        "box": [
+          0,
+          0,
+          1672,
+          941
+        ]
+      },
+      "files": {
+        "avif": "avif/desktop-1280x720.avif",
+        "webp": "webp/desktop-1280x720.webp"
+      },
+      "quality": {
+        "avif_crf": 14,
+        "avif": "4:4:4 10-bit",
+        "webp": 95
+      },
+      "bytes": {
+        "avif": 148849,
+        "webp": 270668
+      }
+    },
+    {
+      "name": "desktop-1600x900",
+      "group": "desktop-16x9",
+      "dimensions": [
+        1600,
+        900
+      ],
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "geometry": {
+        "method": "crop",
+        "box": [
+          0,
+          0,
+          1672,
+          941
+        ]
+      },
+      "files": {
+        "avif": "avif/desktop-1600x900.avif",
+        "webp": "webp/desktop-1600x900.webp"
+      },
+      "quality": {
+        "avif_crf": 14,
+        "avif": "4:4:4 10-bit",
+        "webp": 95
+      },
+      "bytes": {
+        "avif": 202359,
+        "webp": 384362
+      }
+    },
+    {
+      "name": "desktop-1920x1080",
+      "group": "desktop-16x9",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "geometry": {
+        "method": "crop",
+        "box": [
+          0,
+          0,
+          1672,
+          941
+        ]
+      },
+      "files": {
+        "avif": "avif/desktop-1920x1080.avif",
+        "webp": "webp/desktop-1920x1080.webp"
+      },
+      "quality": {
+        "avif_crf": 14,
+        "avif": "4:4:4 10-bit",
+        "webp": 95
+      },
+      "bytes": {
+        "avif": 244473,
+        "webp": 484412
+      }
+    },
+    {
+      "name": "desktop-2560x1440",
+      "group": "desktop-16x9",
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "geometry": {
+        "method": "crop",
+        "box": [
+          0,
+          0,
+          1672,
+          941
+        ]
+      },
+      "files": {
+        "avif": "avif/desktop-2560x1440.avif",
+        "webp": "webp/desktop-2560x1440.webp"
+      },
+      "quality": {
+        "avif_crf": 13,
+        "avif": "4:4:4 10-bit",
+        "webp": 96
+      },
+      "bytes": {
+        "avif": 333854,
+        "webp": 724212
+      }
+    },
+    {
+      "name": "desktop-3840x2160",
+      "group": "desktop-16x9",
+      "dimensions": [
+        3840,
+        2160
+      ],
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "geometry": {
+        "method": "crop",
+        "box": [
+          0,
+          0,
+          1672,
+          941
+        ]
+      },
+      "files": {
+        "avif": "avif/desktop-3840x2160.avif",
+        "webp": "webp/desktop-3840x2160.webp"
+      },
+      "quality": {
+        "avif_crf": 13,
+        "avif": "4:4:4 10-bit",
+        "webp": 96
+      },
+      "bytes": {
+        "avif": 472653,
+        "webp": 1149662
+      }
+    },
+    {
+      "name": "laptop-1440x900",
+      "group": "laptop-16x10",
+      "dimensions": [
+        1440,
+        900
+      ],
+      "focal": [
+        0.47,
+        0.5
+      ],
+      "geometry": {
+        "method": "crop",
+        "box": [
+          33,
+          0,
+          1539,
+          941
+        ]
+      },
+      "files": {
+        "avif": "avif/laptop-1440x900.avif",
+        "webp": "webp/laptop-1440x900.webp"
+      },
+      "quality": {
+        "avif_crf": 14,
+        "avif": "4:4:4 10-bit",
+        "webp": 95
+      },
+      "bytes": {
+        "avif": 190921,
+        "webp": 360622
+      }
+    },
+    {
+      "name": "laptop-1920x1200",
+      "group": "laptop-16x10",
+      "dimensions": [
+        1920,
+        1200
+      ],
+      "focal": [
+        0.47,
+        0.5
+      ],
+      "geometry": {
+        "method": "crop",
+        "box": [
+          33,
+          0,
+          1539,
+          941
+        ]
+      },
+      "files": {
+        "avif": "avif/laptop-1920x1200.avif",
+        "webp": "webp/laptop-1920x1200.webp"
+      },
+      "quality": {
+        "avif_crf": 14,
+        "avif": "4:4:4 10-bit",
+        "webp": 95
+      },
+      "bytes": {
+        "avif": 251985,
+        "webp": 498658
+      }
+    },
+    {
+      "name": "laptop-2560x1600",
+      "group": "laptop-16x10",
+      "dimensions": [
+        2560,
+        1600
+      ],
+      "focal": [
+        0.47,
+        0.5
+      ],
+      "geometry": {
+        "method": "crop",
+        "box": [
+          33,
+          0,
+          1539,
+          941
+        ]
+      },
+      "files": {
+        "avif": "avif/laptop-2560x1600.avif",
+        "webp": "webp/laptop-2560x1600.webp"
+      },
+      "quality": {
+        "avif_crf": 13,
+        "avif": "4:4:4 10-bit",
+        "webp": 96
+      },
+      "bytes": {
+        "avif": 342403,
+        "webp": 773070
+      }
+    },
+    {
+      "name": "ultrawide-2560x1080",
+      "group": "ultrawide-21x9",
+      "dimensions": [
+        2560,
+        1080
+      ],
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "geometry": {
+        "method": "extended-feather",
+        "core": [
+          320,
+          0,
+          2239,
+          1080
+        ]
+      },
+      "files": {
+        "avif": "avif/ultrawide-2560x1080.avif",
+        "webp": "webp/ultrawide-2560x1080.webp"
+      },
+      "quality": {
+        "avif_crf": 13,
+        "avif": "4:4:4 10-bit",
+        "webp": 96
+      },
+      "bytes": {
+        "avif": 305150,
+        "webp": 594844
+      }
+    },
+    {
+      "name": "ultrawide-3440x1440",
+      "group": "ultrawide-21x9",
+      "dimensions": [
+        3440,
+        1440
+      ],
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "geometry": {
+        "method": "extended-feather",
+        "core": [
+          440,
+          0,
+          2999,
+          1440
+        ]
+      },
+      "files": {
+        "avif": "avif/ultrawide-3440x1440.avif",
+        "webp": "webp/ultrawide-3440x1440.webp"
+      },
+      "quality": {
+        "avif_crf": 13,
+        "avif": "4:4:4 10-bit",
+        "webp": 96
+      },
+      "bytes": {
+        "avif": 385449,
+        "webp": 820520
+      }
+    },
+    {
+      "name": "ultrawide-3840x1600",
+      "group": "ultrawide-24x10",
+      "dimensions": [
+        3840,
+        1600
+      ],
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "geometry": {
+        "method": "extended-feather",
+        "core": [
+          498,
+          0,
+          3341,
+          1600
+        ]
+      },
+      "files": {
+        "webp": "webp/ultrawide-3840x1600.webp"
+      },
+      "quality": {
+        "webp": 96
+      },
+      "bytes": {
+        "webp": 917560
+      }
+    },
+    {
+      "name": "tablet-landscape-1024x768",
+      "group": "tablet-landscape",
+      "dimensions": [
+        1024,
+        768
+      ],
+      "focal": [
+        0.43,
+        0.51
+      ],
+      "geometry": {
+        "method": "crop",
+        "box": [
+          92,
+          0,
+          1346,
+          941
+        ]
+      },
+      "files": {
+        "avif": "avif/tablet-landscape-1024x768.avif",
+        "webp": "webp/tablet-landscape-1024x768.webp"
+      },
+      "quality": {
+        "avif_crf": 16,
+        "avif": "4:4:4 10-bit",
+        "webp": 93
+      },
+      "bytes": {
+        "avif": 120355,
+        "webp": 204468
+      }
+    },
+    {
+      "name": "tablet-landscape-1366x1024",
+      "group": "tablet-landscape",
+      "dimensions": [
+        1366,
+        1024
+      ],
+      "focal": [
+        0.43,
+        0.51
+      ],
+      "geometry": {
+        "method": "crop",
+        "box": [
+          91,
+          0,
+          1347,
+          941
+        ]
+      },
+      "files": {
+        "avif": "avif/tablet-landscape-1366x1024.avif",
+        "webp": "webp/tablet-landscape-1366x1024.webp"
+      },
+      "quality": {
+        "avif_crf": 16,
+        "avif": "4:4:4 10-bit",
+        "webp": 93
+      },
+      "bytes": {
+        "avif": 171994,
+        "webp": 310812
+      }
+    },
+    {
+      "name": "tablet-portrait-768x1024",
+      "group": "tablet-portrait",
+      "dimensions": [
+        768,
+        1024
+      ],
+      "focal": [
+        0.35,
+        0.49
+      ],
+      "geometry": {
+        "method": "crop",
+        "box": [
+          232,
+          0,
+          938,
+          941
+        ]
+      },
+      "files": {
+        "avif": "avif/tablet-portrait-768x1024.avif",
+        "webp": "webp/tablet-portrait-768x1024.webp"
+      },
+      "quality": {
+        "avif_crf": 16,
+        "avif": "4:4:4 10-bit",
+        "webp": 93
+      },
+      "bytes": {
+        "avif": 106799,
+        "webp": 192178
+      }
+    },
+    {
+      "name": "tablet-portrait-1536x2048",
+      "group": "tablet-portrait",
+      "dimensions": [
+        1536,
+        2048
+      ],
+      "focal": [
+        0.35,
+        0.49
+      ],
+      "geometry": {
+        "method": "crop",
+        "box": [
+          232,
+          0,
+          938,
+          941
+        ]
+      },
+      "files": {
+        "avif": "avif/tablet-portrait-1536x2048.avif",
+        "webp": "webp/tablet-portrait-1536x2048.webp"
+      },
+      "quality": {
+        "avif_crf": 16,
+        "avif": "4:4:4 10-bit",
+        "webp": 93
+      },
+      "bytes": {
+        "avif": 192029,
+        "webp": 427858
+      }
+    },
+    {
+      "name": "mobile-portrait-720x1280",
+      "group": "mobile-portrait",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "focal": [
+        0.33,
+        0.49
+      ],
+      "geometry": {
+        "method": "crop",
+        "box": [
+          287,
+          0,
+          816,
+          941
+        ]
+      },
+      "files": {
+        "avif": "avif/mobile-portrait-720x1280.avif",
+        "webp": "webp/mobile-portrait-720x1280.webp"
+      },
+      "quality": {
+        "avif_crf": 16,
+        "avif": "4:4:4 10-bit",
+        "webp": 93
+      },
+      "bytes": {
+        "avif": 98295,
+        "webp": 183512
+      }
+    },
+    {
+      "name": "mobile-portrait-1080x1920",
+      "group": "mobile-portrait",
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "focal": [
+        0.33,
+        0.49
+      ],
+      "geometry": {
+        "method": "crop",
+        "box": [
+          287,
+          0,
+          816,
+          941
+        ]
+      },
+      "files": {
+        "avif": "avif/mobile-portrait-1080x1920.avif",
+        "webp": "webp/mobile-portrait-1080x1920.webp"
+      },
+      "quality": {
+        "avif_crf": 16,
+        "avif": "4:4:4 10-bit",
+        "webp": 93
+      },
+      "bytes": {
+        "avif": 137951,
+        "webp": 301316
+      }
+    },
+    {
+      "name": "mobile-tall-1080x2340",
+      "group": "mobile-tall",
+      "dimensions": [
+        1080,
+        2340
+      ],
+      "focal": [
+        0.33,
+        0.49
+      ],
+      "geometry": {
+        "method": "crop",
+        "box": [
+          335,
+          0,
+          769,
+          941
+        ]
+      },
+      "files": {
+        "avif": "avif/mobile-tall-1080x2340.avif",
+        "webp": "webp/mobile-tall-1080x2340.webp"
+      },
+      "quality": {
+        "avif_crf": 16,
+        "avif": "4:4:4 10-bit",
+        "webp": 93
+      },
+      "bytes": {
+        "avif": 134673,
+        "webp": 307678
+      }
+    },
+    {
+      "name": "super-ultrawide-3840x1080",
+      "group": "ultrawide-32x9",
+      "dimensions": [
+        3840,
+        1080
+      ],
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "geometry": {
+        "method": "extended-feather",
+        "core": [
+          960,
+          0,
+          2879,
+          1080
+        ]
+      },
+      "files": {
+        "webp": "webp/super-ultrawide-3840x1080.webp",
+        "avif": "avif/super-ultrawide-3840x1080.avif"
+      },
+      "quality": {
+        "webp": 96,
+        "avif_crf": 13,
+        "avif": "4:4:4 10-bit"
+      },
+      "bytes": {
+        "webp": 711254,
+        "avif": 345909
+      }
+    },
+    {
+      "name": "super-ultrawide-5120x1440",
+      "group": "ultrawide-32x9",
+      "dimensions": [
+        5120,
+        1440
+      ],
+      "focal": [
+        0.5,
+        0.5
+      ],
+      "geometry": {
+        "method": "extended-feather",
+        "core": [
+          1280,
+          0,
+          3839,
+          1440
+        ]
+      },
+      "files": {
+        "webp": "webp/super-ultrawide-5120x1440.webp"
+      },
+      "quality": {
+        "webp": 96
+      },
+      "bytes": {
+        "webp": 972598
+      }
+    }
+  ]
+}

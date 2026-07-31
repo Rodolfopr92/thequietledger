@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 2,
+  "intakeId": "quiet-ledger-art-batch-2026-07-28",
+  "validatedAtUtc": "2026-07-28T19:11:16.523Z",
+  "projectVersionObserved": "0.91",
+  "passed": true,
+  "checks": {
+    "immutableArchiveHashPreserved": true,
+    "sourceFileCount": 28,
+    "uniqueContentCount": 27,
+    "normalizedUniqueFilesInstalled": 27,
+    "duplicateAliasesRecorded": 1,
+    "noRuntimePathsWritten": true,
+    "noPromotionalPathsWritten": true,
+    "gameVersionChanged": false
+  },
+  "files": [
+    {
+      "id": "encounter-concept-abandoned-residence-night",
+      "projectPath": "art-source/concepts/encounters/2026-07-28-import/encounter-concept-abandoned-residence-night-board-source.png",
+      "expectedSha256": "1d8a6ba09860b8b17922d1f3f9a749f3b670c2138d4566c1faa77774fda5d102",
+      "actualSha256": "1d8a6ba09860b8b17922d1f3f9a749f3b670c2138d4566c1faa77774fda5d102",
+      "passed": true
+    },
+    {
+      "id": "npc-concept-black-man-white-shirt-restaurant",
+      "projectPath": "art-source/concepts/npcs/2026-07-28-import/npc-concept-black-man-white-shirt-restaurant-board-source.png",
+      "expectedSha256": "ed2f99d576d94e576dbd9550089a142c0abdfa899b504017f014ef22cffb35fc",
+      "actualSha256": "ed2f99d576d94e576dbd9550089a142c0abdfa899b504017f014ef22cffb35fc",
+      "passed": true
+    },
+    {
+      "id": "npc-concept-blonde-woman-white-dress-night",
+      "projectPath": "art-source/concepts/npcs/2026-07-28-import/npc-concept-blonde-woman-white-dress-night-board-source.png",
+      "expectedSha256": "6de1311ba79a13d5dc7494be5bda08d1c5c356079cf0e61888129af7354c7254",
+      "actualSha256": "6de1311ba79a13d5dc7494be5bda08d1c5c356079cf0e61888129af7354c7254",
+      "passed": true
+    },
+    {
+      "id": "location-concept-new-york-office-interior-night",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/interiors/location-concept-new-york-office-interior-night-board-source.png",
+      "expectedSha256": "553bd49753e879f1d53e9bd9ef18ca462e170ae83f28cc47311f4df7ddfb0b74",
+      "actualSha256": "553bd49753e879f1d53e9bd9ef18ca462e170ae83f28cc47311f4df7ddfb0b74",
+      "passed": true
+    },
+    {
+      "id": "location-concept-water-street-dumbo-night-v1",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/water-street-dumbo/location-concept-water-street-dumbo-night-board-v1-source.png",
+      "expectedSha256": "9270cf633378872b3d7c8684c3561e8907a243ca50872226f237d2b4eccdd7e3",
+      "actualSha256": "9270cf633378872b3d7c8684c3561e8907a243ca50872226f237d2b4eccdd7e3",
+      "passed": true
+    },
+    {
+      "id": "location-concept-fort-greene-park-night-v1",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/fort-greene-park/location-concept-fort-greene-park-night-board-v1-source.png",
+      "expectedSha256": "ac1b47f2a0a2814c08bc28b86de4ed7b6332aeffd9052d15b314e74ac9e19cb8",
+      "actualSha256": "ac1b47f2a0a2814c08bc28b86de4ed7b6332aeffd9052d15b314e74ac9e19cb8",
+      "passed": true
+    },
+    {
+      "id": "location-concept-brooklyn-nightlife-williamsburg-v1",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/brooklyn-nightlife-williamsburg/location-concept-brooklyn-nightlife-williamsburg-board-v1-source.png",
+      "expectedSha256": "fa345764362c68cfa41287259d360cf8718d80a3149fef6da99e5ee25e570744",
+      "actualSha256": "fa345764362c68cfa41287259d360cf8718d80a3149fef6da99e5ee25e570744",
+      "passed": true
+    },
+    {
+      "id": "location-concept-rooftop-terrace-party-chelsea-v1",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/rooftop-terrace-party-chelsea/location-concept-rooftop-terrace-party-chelsea-board-v1-source.png",
+      "expectedSha256": "34afc14ef56651e9a22fa97fe02a74aab4c356e00fc38564220ff78b7a223356",
+      "actualSha256": "34afc14ef56651e9a22fa97fe02a74aab4c356e00fc38564220ff78b7a223356",
+      "passed": true
+    },
+    {
+      "id": "location-concept-brooklyn-nightlife-williamsburg-v2",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/brooklyn-nightlife-williamsburg/location-concept-brooklyn-nightlife-williamsburg-board-v2-source.png",
+      "expectedSha256": "45e57d7e5892a4ae471eb5c94b5ff0d6ddffac86adf40280e90fb43fcac58feb",
+      "actualSha256": "45e57d7e5892a4ae471eb5c94b5ff0d6ddffac86adf40280e90fb43fcac58feb",
+      "passed": true
+    },
+    {
+      "id": "location-concept-rooftop-terrace-party-chelsea-v2",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/rooftop-terrace-party-chelsea/location-concept-rooftop-terrace-party-chelsea-board-v2-source.png",
+      "expectedSha256": "6bc847dcca24475ec1aef06bbb170395bd645e480d22ed4bc27b9e4bbbc52558",
+      "actualSha256": "6bc847dcca24475ec1aef06bbb170395bd645e480d22ed4bc27b9e4bbbc52558",
+      "passed": true
+    },
+    {
+      "id": "location-concept-brooklyn-nightlife-williamsburg-v3",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/brooklyn-nightlife-williamsburg/location-concept-brooklyn-nightlife-williamsburg-board-v3-source.png",
+      "expectedSha256": "9f1bcdea503d7958bebf3b601b7b76f2b078c7619fe4f57f7a9de2aea496a562",
+      "actualSha256": "9f1bcdea503d7958bebf3b601b7b76f2b078c7619fe4f57f7a9de2aea496a562",
+      "passed": true
+    },
+    {
+      "id": "location-concept-nightshade-club-v1",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/nightshade-club/location-concept-nightshade-club-board-v1-source.png",
+      "expectedSha256": "2623a9723fe6d545f6213b1d852b0f9c1f38b7f35d8e8119129e4280fa18c4ed",
+      "actualSha256": "2623a9723fe6d545f6213b1d852b0f9c1f38b7f35d8e8119129e4280fa18c4ed",
+      "passed": true
+    },
+    {
+      "id": "location-concept-nightshade-club-v2",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/nightshade-club/location-concept-nightshade-club-board-v2-source.png",
+      "expectedSha256": "c63960e6b0fdf32d75dcab8251483f079adcad8d381bb37a1b2153bedf7d5b8d",
+      "actualSha256": "c63960e6b0fdf32d75dcab8251483f079adcad8d381bb37a1b2153bedf7d5b8d",
+      "passed": true
+    },
+    {
+      "id": "location-concept-nightshade-club-v3",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/nightshade-club/location-concept-nightshade-club-board-v3-source.png",
+      "expectedSha256": "07662f923a344113639be0d3e7042e2d988e7c73188097990aaf266daa5a5a17",
+      "actualSha256": "07662f923a344113639be0d3e7042e2d988e7c73188097990aaf266daa5a5a17",
+      "passed": true
+    },
+    {
+      "id": "location-concept-nightshade-club-v4",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/nightshade-club/location-concept-nightshade-club-board-v4-source.png",
+      "expectedSha256": "fe3853401850117162485f2034ed694d51ba0d634d9fbdbb160355dc394c5de1",
+      "actualSha256": "fe3853401850117162485f2034ed694d51ba0d634d9fbdbb160355dc394c5de1",
+      "passed": true
+    },
+    {
+      "id": "location-concept-midnight-social-v1",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/midnight-social/location-concept-midnight-social-board-v1-source.png",
+      "expectedSha256": "c86c96e791990c384498dc13bfcab1c152700413b36f0f87a924952d19cfaf76",
+      "actualSha256": "c86c96e791990c384498dc13bfcab1c152700413b36f0f87a924952d19cfaf76",
+      "passed": true
+    },
+    {
+      "id": "location-concept-lessuacious-nightclub-v1",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/lessuacious-nightclub/location-concept-lessuacious-nightclub-board-v1-source.png",
+      "expectedSha256": "25ebca2357e56dee729736782dd369b565a1d44282ff83edc8b6ba068c806eac",
+      "actualSha256": "25ebca2357e56dee729736782dd369b565a1d44282ff83edc8b6ba068c806eac",
+      "passed": true
+    },
+    {
+      "id": "location-concept-echoes-and-afterlight-v1",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/echoes-and-afterlight/location-concept-echoes-and-afterlight-board-v1-source.png",
+      "expectedSha256": "3120c53852bac56335097e41d63003c60fd61827c5222fa38b5457dcded24aaa",
+      "actualSha256": "3120c53852bac56335097e41d63003c60fd61827c5222fa38b5457dcded24aaa",
+      "passed": true
+    },
+    {
+      "id": "location-concept-ole-music-festival-v1",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/ole-music-festival/location-concept-ole-music-festival-board-v1-source.png",
+      "expectedSha256": "99f4f2558335fbf2c5e706bb11356e77f1f5a80d76ce931dea75dbec9126f2f4",
+      "actualSha256": "99f4f2558335fbf2c5e706bb11356e77f1f5a80d76ce931dea75dbec9126f2f4",
+      "passed": true
+    },
+    {
+      "id": "location-concept-ole-music-festival-v2",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/ole-music-festival/location-concept-ole-music-festival-board-v2-source.png",
+      "expectedSha256": "0374d54ba5c6632a24522eeb760a8a090b328d1f53b82786350e77a1f147505a",
+      "actualSha256": "0374d54ba5c6632a24522eeb760a8a090b328d1f53b82786350e77a1f147505a",
+      "passed": true
+    },
+    {
+      "id": "location-concept-ole-music-festival-v3",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/ole-music-festival/location-concept-ole-music-festival-board-v3-source.png",
+      "expectedSha256": "9eeed63ee2034704de3a2279838c04d4b231fd0a2440c51ada0d498a7f1a6721",
+      "actualSha256": "9eeed63ee2034704de3a2279838c04d4b231fd0a2440c51ada0d498a7f1a6721",
+      "passed": true
+    },
+    {
+      "id": "location-concept-ole-music-festival-v4",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/ole-music-festival/location-concept-ole-music-festival-board-v4-source.png",
+      "expectedSha256": "57bdb337b2907e3bb1286c1fe3eb544f268002a9e5feabafa7822aef696f263c",
+      "actualSha256": "57bdb337b2907e3bb1286c1fe3eb544f268002a9e5feabafa7822aef696f263c",
+      "passed": true
+    },
+    {
+      "id": "ui-concept-3d-interactive-object-family",
+      "projectPath": "art-source/concepts/ui/2026-07-28-import/ui-concept-quiet-ledger-3d-interactive-object-family-board-source.png",
+      "expectedSha256": "c5ebea36eb8be48278a5168757a2d148d3a66331bac7fb3be85aa025358d245d",
+      "actualSha256": "c5ebea36eb8be48278a5168757a2d148d3a66331bac7fb3be85aa025358d245d",
+      "passed": true
+    },
+    {
+      "id": "creature-concept-huntsman-humanoid",
+      "projectPath": "art-source/concepts/creatures/2026-07-28-import/creature-concept-huntsman-humanoid-board-derivative.jpeg",
+      "expectedSha256": "de3b148bca71c13236dc3cbf930e7ce5de3b56e918fb7f848b46dc811f2911d1",
+      "actualSha256": "de3b148bca71c13236dc3cbf930e7ce5de3b56e918fb7f848b46dc811f2911d1",
+      "passed": true
+    },
+    {
+      "id": "npc-concept-vampire-woman-transformed-form",
+      "projectPath": "art-source/concepts/npcs/2026-07-28-import/npc-concept-vampire-woman-transformed-form-board-derivative.jpeg",
+      "expectedSha256": "daf87eaaf762a56e12d21852614e87755ca649a2213f1a5edc77183740696789",
+      "actualSha256": "daf87eaaf762a56e12d21852614e87755ca649a2213f1a5edc77183740696789",
+      "passed": true
+    },
+    {
+      "id": "location-concept-brooklyn-nightlife-williamsburg-v4",
+      "projectPath": "art-source/concepts/locations/2026-07-28-import/brooklyn-nightlife-williamsburg/location-concept-brooklyn-nightlife-williamsburg-board-v4-source.png",
+      "expectedSha256": "83af4efd0b36d6856e2e9db7b8c4ae5226283bed20ca1e3bc70938de382de311",
+      "actualSha256": "83af4efd0b36d6856e2e9db7b8c4ae5226283bed20ca1e3bc70938de382de311",
+      "passed": true
+    },
+    {
+      "id": "npc-concept-werewolf-transformed-form-watcher",
+      "projectPath": "art-source/concepts/npcs/2026-07-28-import/npc-concept-werewolf-transformed-form-watcher-board-derivative.jpeg",
+      "expectedSha256": "946ee630169c6429ada26bb4cb05f4e28880e1acc9c9dafc3dcfd6001c32641b",
+      "actualSha256": "946ee630169c6429ada26bb4cb05f4e28880e1acc9c9dafc3dcfd6001c32641b",
+      "passed": true
+    }
+  ]
+}

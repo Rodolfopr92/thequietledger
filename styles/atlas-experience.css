@@ -1,0 +1,225 @@
+/* v0.87 · Compact location wordmark and non-blanking dossier choreography */
+
+.atlas-page-shell {
+  --atlas-index-active-opacity: .62;
+  --atlas-index-idle-opacity: .38;
+  --atlas-index-selected-opacity: .82;
+  --atlas-cartouche-transition: 280ms;
+}
+
+/* Contextual cartouche states */
+.title-cartouche {
+  transition:
+    max-width var(--atlas-cartouche-transition) cubic-bezier(.2,.75,.2,1),
+    padding var(--atlas-cartouche-transition) cubic-bezier(.2,.75,.2,1),
+    background var(--atlas-cartouche-transition) ease,
+    transform var(--atlas-cartouche-transition) cubic-bezier(.2,.75,.2,1);
+}
+
+.atlas-title-wordmark,
+.atlas-kicker,
+.title-cartouche p,
+.atlas-cartouche-compact {
+  transition:
+    opacity 180ms ease,
+    transform var(--atlas-cartouche-transition) cubic-bezier(.2,.75,.2,1),
+    width var(--atlas-cartouche-transition) cubic-bezier(.2,.75,.2,1),
+    height var(--atlas-cartouche-transition) cubic-bezier(.2,.75,.2,1);
+}
+
+.atlas-cartouche-compact {
+  display: none;
+  min-width: 0;
+  align-items: baseline;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.atlas-cartouche-compact-code {
+  color: #d3c6bd;
+  font: 600 11px/1 var(--ql-font-mono);
+  letter-spacing: .14em;
+}
+
+.atlas-cartouche-compact-name {
+  overflow: hidden;
+  color: #8e8782;
+  font: 500 9px/1 var(--ql-font-mono);
+  letter-spacing: .08em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.atlas-page-shell[data-atlas-context="zone"] .title-cartouche {
+  max-width: min(500px, calc(100% - 72px));
+  padding: 7px 16px 8px 13px;
+  background:
+    linear-gradient(90deg, rgba(5,5,7,.82), rgba(7,7,9,.54) 72%, rgba(7,7,9,.02));
+}
+
+.atlas-page-shell[data-atlas-context="zone"] .atlas-title-wordmark {
+  width: clamp(220px, 18vw, 270px);
+  height: 62px;
+  margin-block: -4px -6px;
+}
+
+.atlas-page-shell[data-atlas-context="zone"] .atlas-kicker {
+  font-size: 7px;
+}
+
+.atlas-page-shell[data-atlas-context="zone"] .title-cartouche p {
+  font-size: 9.5px;
+}
+
+.atlas-page-shell[data-atlas-context="location"] .title-cartouche {
+  max-width: min(172px, calc(100% - 72px));
+  min-height: 50px;
+  padding: 4px 15px 4px 13px;
+  background:
+    linear-gradient(90deg, rgba(5,5,7,.84), rgba(7,7,9,.42) 82%, rgba(7,7,9,.01));
+}
+
+.atlas-page-shell[data-atlas-context="location"] .atlas-kicker,
+.atlas-page-shell[data-atlas-context="location"] .title-cartouche p,
+.atlas-page-shell[data-atlas-context="location"] .atlas-cartouche-compact {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-4px);
+}
+
+.atlas-page-shell[data-atlas-context="location"] .atlas-title-wordmark {
+  position: relative;
+  width: 116px;
+  height: 42px;
+  margin: 0;
+  opacity: 1;
+  pointer-events: none;
+  transform: none;
+}
+
+.atlas-page-shell[data-atlas-context="location"] .atlas-title-wordmark picture,
+.atlas-page-shell[data-atlas-context="location"] .atlas-title-wordmark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.atlas-page-shell[data-atlas-context="location"] .atlas-wordmark-sheen,
+.atlas-page-shell[data-atlas-context="location"] .atlas-title-wordmark::after {
+  display: none;
+}
+
+/* The title collapse frees vertical map area, so the index rises with it. */
+.atlas-page-shell[data-atlas-context="zone"] .atlas-zone-index { top: 148px; }
+.atlas-page-shell[data-atlas-context="location"] .atlas-zone-index { top: 104px; }
+
+/* Adaptive index glass. Text and controls never fade. */
+.atlas-zone-index {
+  isolation: isolate;
+  background: transparent !important;
+  transition:
+    top 280ms cubic-bezier(.2,.75,.2,1),
+    width 220ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.atlas-zone-index::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  pointer-events: none;
+  opacity: var(--atlas-index-active-opacity);
+  background:
+    radial-gradient(circle at 0 0, rgba(139,43,55,.16), transparent 42%),
+    linear-gradient(180deg, rgb(5,10,16), rgb(3,7,12));
+  transition: opacity 220ms ease;
+}
+
+.atlas-zone-index::before { z-index: 1; }
+.atlas-zone-index > * { z-index: 2; }
+.atlas-zone-index.is-idle::after { opacity: var(--atlas-index-idle-opacity); }
+.atlas-zone-index:hover::after,
+.atlas-zone-index:focus-within::after,
+.atlas-zone-index:has(.atlas-config-panel:not([hidden]))::after {
+  opacity: var(--atlas-index-active-opacity);
+}
+
+#atlasZoneList button.is-active {
+  position: relative;
+  isolation: isolate;
+  background: transparent !important;
+}
+
+#atlasZoneList button.is-active::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 1px 0;
+  pointer-events: none;
+  opacity: var(--atlas-index-selected-opacity);
+  background:
+    linear-gradient(90deg, rgb(74,24,34), rgb(23,13,19) 72%, transparent);
+}
+
+/* Drawer choreography: content remains visible while frame reservation and camera settlement continue. */
+.atlas-stage,
+.atlas-drawer {
+  transition-duration: 220ms !important;
+}
+
+.atlas-drawer > header > div,
+.atlas-drawer .drawer-scroll > *,
+.atlas-drawer > footer {
+  transition:
+    opacity 180ms ease,
+    transform 220ms cubic-bezier(.2,.75,.2,1);
+}
+
+.atlas-drawer[data-reveal="pending"] > header > div,
+.atlas-drawer[data-reveal="pending"] .drawer-scroll > *,
+.atlas-drawer[data-reveal="pending"] > footer {
+  /* Defensive compatibility: a stale pending flag must never blank the dossier. */
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.atlas-drawer[data-reveal="ready"] > header > div,
+.atlas-drawer[data-reveal="ready"] .drawer-scroll > *,
+.atlas-drawer[data-reveal="ready"] > footer {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+@media (max-width: 820px) {
+  .atlas-page-shell[data-atlas-context="zone"] .atlas-zone-index,
+  .atlas-page-shell[data-atlas-context="location"] .atlas-zone-index {
+    top: 82px;
+  }
+
+  .atlas-page-shell[data-atlas-context="location"] .title-cartouche {
+    max-width: min(160px, calc(100% - 40px));
+  }
+
+  .atlas-page-shell[data-atlas-context="location"] .atlas-title-wordmark {
+    width: 104px;
+    height: 39px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .title-cartouche,
+  .atlas-title-wordmark,
+  .atlas-kicker,
+  .title-cartouche p,
+  .atlas-cartouche-compact,
+  .atlas-zone-index,
+  .atlas-zone-index::after,
+  .atlas-drawer > header > div,
+  .atlas-drawer .drawer-scroll > *,
+  .atlas-drawer > footer {
+    transition: none !important;
+  }
+}

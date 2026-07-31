@@ -1,0 +1,15 @@
+{
+  "version": "0.36",
+  "masterViewBox": [0, 0, 2048, 2800],
+  "assets": [
+    {"id":"chassis","file":"chassis.svg","role":"dark structural frame","containsText":false},
+    {"id":"paper-base","file":"paper-base.svg","role":"aged paper substrate","containsText":false},
+    {"id":"ledger-overlay","file":"ledger-overlay.svg","role":"faint archival and map impressions","containsText":false},
+    {"id":"portrait-mask","file":"portrait-mask.svg","role":"irregular portrait aperture","containsText":false},
+    {"id":"portrait-ink-frame","file":"portrait-ink-frame.svg","role":"ink bleed and worn portrait edge","containsText":false},
+    {"id":"occult-diagram","file":"occult-diagram.svg","role":"independent diagram overlay","containsText":false},
+    {"id":"chart-grid","file":"chart-grid.svg","role":"empty dynamic chart substrate","containsText":false},
+    {"id":"master","file":"master/character-card-master.svg","role":"neutral high-resolution layout guide","containsText":false}
+  ],
+  "dynamicContent": ["identity", "labels", "values", "notes", "meters", "badges", "chart geometry", "portrait"]
+}

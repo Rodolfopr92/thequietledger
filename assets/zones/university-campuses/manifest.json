@@ -1,0 +1,94 @@
+{
+  "assetPack": "quiet-ledger-university-campuses-zone-assets-v3",
+  "projectVersion": "0.69",
+  "zoneId": "Z02",
+  "zoneName": "University Campuses",
+  "era": 2018,
+  "taxonomy": {
+    "zone": "One of the original twenty Atlas pressure profiles.",
+    "location": "A physical anchor inside a Zone. One Zone may contain many locations."
+  },
+  "artworks": [
+    {
+      "id": "university-campuses-zone",
+      "scope": "zone",
+      "displayName": "University Campuses",
+      "landmark": "The Ideological Crucible",
+      "nativeDimensions": [
+        1537,
+        1023
+      ],
+      "archivalRoot": "art-source/zones/university-campuses/zone/university-campuses",
+      "runtimeRoot": "assets/zones/university-campuses/zone/university-campuses/runtime",
+      "registryBinding": {
+        "zoneId": "Z02"
+      },
+      "qualityStatus": "approved-native"
+    },
+    {
+      "id": "nyu-washington-square",
+      "scope": "location",
+      "displayName": "NYU \u00b7 Washington Square",
+      "landmark": "Washington Square Park",
+      "nativeDimensions": [
+        1535,
+        1024
+      ],
+      "archivalRoot": "art-source/zones/greenwich-village",
+      "runtimeRoot": "assets/zones/greenwich-village",
+      "registryBinding": {
+        "anchorKey": "reference.nyuWashingtonSquare"
+      },
+      "qualityStatus": "golden-pattern-anchor"
+    },
+    {
+      "id": "columbia-university",
+      "scope": "location",
+      "zoneId": "Z02",
+      "displayName": "Columbia University",
+      "landmark": "Butler Library",
+      "anchorKey": "reference.columbiaUniversity",
+      "nativeDimensions": [
+        1672,
+        941
+      ],
+      "archivalRoot": "art-source/zones/university-campuses/locations/columbia-university",
+      "runtimeRoot": "assets/zones/university-campuses/locations/columbia-university",
+      "cropPolicy": "Independent focal crops; no stretching; runtime sizes do not exceed native detail.",
+      "qualityStatus": "approved-native"
+    },
+    {
+      "id": "fordham-university",
+      "scope": "location",
+      "zoneId": "Z02",
+      "displayName": "Fordham University",
+      "landmark": "Keating Hall",
+      "anchorKey": "reference.fordhamUniversity",
+      "nativeDimensions": [
+        1065,
+        461
+      ],
+      "archivalRoot": "art-source/zones/university-campuses/locations/fordham-university",
+      "runtimeRoot": "assets/zones/university-campuses/locations/fordham-university",
+      "cropPolicy": "Independent focal crops; no stretching; runtime sizes do not exceed native detail.",
+      "qualityStatus": "approved-native"
+    },
+    {
+      "id": "the-new-school",
+      "scope": "location",
+      "zoneId": "Z02",
+      "displayName": "The New School",
+      "landmark": "University Center",
+      "anchorKey": "reference.newSchool",
+      "nativeDimensions": [
+        917,
+        374
+      ],
+      "archivalRoot": "art-source/zones/university-campuses/locations/the-new-school",
+      "runtimeRoot": "assets/zones/university-campuses/locations/the-new-school",
+      "cropPolicy": "Independent focal crops; no stretching; runtime sizes do not exceed native detail.",
+      "qualityStatus": "approved-native"
+    }
+  ],
+  "legacyArchive": "archive/legacy-v68-university-art.zip"
+}

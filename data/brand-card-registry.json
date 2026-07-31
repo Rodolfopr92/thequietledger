@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "system": "quiet-ledger-approved-card-family-v1",
+  "status": "installed and catalogued; no live UI binding yet",
+  "sourceRoot": "art-source/brand/cards/approved-family-v1",
+  "runtimeRoot": "assets/brand/cards/approved-family-v1",
+  "formatPriority": [
+    "avif",
+    "lossless-webp",
+    "png"
+  ],
+  "cards": {
+    "traditional": {
+      "master": "art-source/brand/cards/approved-family-v1/master/cards/quiet-ledger-card-traditional-master-native-detail-638x1289.png",
+      "runtimeRoot": "assets/brand/cards/approved-family-v1/runtime",
+      "variantRoot": "assets/brand/cards/approved-family-v1/variants",
+      "roles": [
+        "native-proportional",
+        "portrait-2x3",
+        "portrait-4x5",
+        "tablet-3x4",
+        "mobile-9x16",
+        "square-1x1",
+        "landscape-16x9",
+        "ultrawide-21x9"
+      ],
+      "liveBinding": null
+    },
+    "algorithm-2018": {
+      "master": "art-source/brand/cards/approved-family-v1/master/cards/quiet-ledger-card-algorithm-2018-master-native-detail-682x1334.png",
+      "runtimeRoot": "assets/brand/cards/approved-family-v1/runtime",
+      "variantRoot": "assets/brand/cards/approved-family-v1/variants",
+      "roles": [
+        "native-proportional",
+        "portrait-2x3",
+        "portrait-4x5",
+        "tablet-3x4",
+        "mobile-9x16",
+        "square-1x1",
+        "landscape-16x9",
+        "ultrawide-21x9"
+      ],
+      "liveBinding": null
+    },
+    "werewolf": {
+      "master": "art-source/brand/cards/approved-family-v1/master/cards/quiet-ledger-card-werewolf-master-native-detail-658x1415.png",
+      "runtimeRoot": "assets/brand/cards/approved-family-v1/runtime",
+      "variantRoot": "assets/brand/cards/approved-family-v1/variants",
+      "roles": [
+        "native-proportional",
+        "portrait-2x3",
+        "portrait-4x5",
+        "tablet-3x4",
+        "mobile-9x16",
+        "square-1x1",
+        "landscape-16x9",
+        "ultrawide-21x9"
+      ],
+      "liveBinding": null
+    },
+    "vampire": {
+      "master": "art-source/brand/cards/approved-family-v1/master/cards/quiet-ledger-card-vampire-master-native-detail-713x1461.png",
+      "runtimeRoot": "assets/brand/cards/approved-family-v1/runtime",
+      "variantRoot": "assets/brand/cards/approved-family-v1/variants",
+      "roles": [
+        "native-proportional",
+        "portrait-2x3",
+        "portrait-4x5",
+        "tablet-3x4",
+        "mobile-9x16",
+        "square-1x1",
+        "landscape-16x9",
+        "ultrawide-21x9"
+      ],
+      "liveBinding": null
+    },
+    "fae": {
+      "master": "art-source/brand/cards/approved-family-v1/master/cards/quiet-ledger-card-fae-master-native-detail-711x1470.png",
+      "runtimeRoot": "assets/brand/cards/approved-family-v1/runtime",
+      "variantRoot": "assets/brand/cards/approved-family-v1/variants",
+      "roles": [
+        "native-proportional",
+        "portrait-2x3",
+        "portrait-4x5",
+        "tablet-3x4",
+        "mobile-9x16",
+        "square-1x1",
+        "landscape-16x9",
+        "ultrawide-21x9"
+      ],
+      "liveBinding": null
+    },
+    "mage": {
+      "master": "art-source/brand/cards/approved-family-v1/master/cards/quiet-ledger-card-mage-master-native-detail-754x1510.png",
+      "runtimeRoot": "assets/brand/cards/approved-family-v1/runtime",
+      "variantRoot": "assets/brand/cards/approved-family-v1/variants",
+      "roles": [
+        "native-proportional",
+        "portrait-2x3",
+        "portrait-4x5",
+        "tablet-3x4",
+        "mobile-9x16",
+        "square-1x1",
+        "landscape-16x9",
+        "ultrawide-21x9"
+      ],
+      "liveBinding": null
+    }
+  }
+}

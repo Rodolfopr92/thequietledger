@@ -1,0 +1,7 @@
+{
+  "name": "@quiet-ledger/web",
+  "version": "0.91.0",
+  "private": true,
+  "type": "module",
+  "description": "Persistent-shell frontend for The Quiet Ledger."
+}

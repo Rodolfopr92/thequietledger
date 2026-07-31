@@ -1,0 +1,76 @@
+<!doctype html>
+<html dir="ltr" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="#070a0e" name="theme-color"/>
+<meta content="A modern occult browser RPG prototype set in New York in 2018, built around a persistent Atlas, data-driven dossiers, and a backend-ready modular application architecture." name="description"/>
+<title>The Quiet Ledger · Browser Game v0.91</title>
+<link as="image" href="assets/backgrounds/new-york/webp/super-ultrawide-5120x1440.webp" media="(min-width: 4097px) and (min-aspect-ratio: 3/1)" rel="preload" type="image/webp"/>
+<link as="image" href="assets/backgrounds/new-york/avif/super-ultrawide-3840x1080.avif" media="(min-width: 1181px) and (max-width: 4096px) and (min-aspect-ratio: 3/1)" rel="preload" type="image/avif"/>
+<link as="image" href="assets/backgrounds/new-york/webp/ultrawide-3840x1600.webp" media="(min-width: 3600px) and (min-aspect-ratio: 2/1) and (max-aspect-ratio: 299/100)" rel="preload" type="image/webp"/>
+<link as="image" href="assets/backgrounds/new-york/avif/ultrawide-3440x1440.avif" media="(min-width: 1181px) and (max-width: 3599px) and (min-aspect-ratio: 2/1)" rel="preload" type="image/avif"/>
+<link as="image" href="assets/backgrounds/new-york/avif/desktop-3840x2160.avif" media="(min-width: 2561px) and (max-aspect-ratio: 199/100)" rel="preload" type="image/avif"/>
+<link as="image" href="assets/backgrounds/new-york/avif/desktop-1920x1080.avif" media="(min-width: 1181px) and (max-width: 2560px) and (max-aspect-ratio: 199/100) and (min-aspect-ratio: 161/100)" rel="preload" type="image/avif"/>
+<link as="image" href="assets/backgrounds/new-york/avif/laptop-1920x1200.avif" media="(min-width: 1181px) and (max-aspect-ratio: 16/10)" rel="preload" type="image/avif"/>
+<link as="image" href="assets/backgrounds/new-york/avif/tablet-landscape-1366x1024.avif" media="(min-width: 601px) and (max-width: 1180px) and (orientation: landscape)" rel="preload" type="image/avif"/>
+<link as="image" href="assets/backgrounds/new-york/avif/tablet-portrait-1536x2048.avif" media="(min-width: 601px) and (max-width: 1180px) and (orientation: portrait)" rel="preload" type="image/avif"/>
+<link as="image" href="assets/backgrounds/new-york/avif/mobile-tall-1080x2340.avif" media="(max-width: 600px) and (orientation: portrait) and (max-aspect-ratio: 1/2)" rel="preload" type="image/avif"/>
+<link as="image" href="assets/backgrounds/new-york/avif/mobile-portrait-1080x1920.avif" media="(max-width: 600px) and (orientation: portrait) and (min-aspect-ratio: 1/2)" rel="preload" type="image/avif"/>
+<link as="image" fetchpriority="high" href="assets/compass/webp/compass-dial-256.webp" rel="preload" type="image/webp"/>
+<link as="image" fetchpriority="high" href="assets/compass/webp/compass-glow-256.webp" rel="preload" type="image/webp"/>
+<link as="image" fetchpriority="high" href="assets/compass/webp/compass-rotor-256.webp" rel="preload" type="image/webp"/>
+<link as="image" fetchpriority="high" href="assets/compass/webp/compass-hub-256.webp" rel="preload" type="image/webp"/>
+<link crossorigin="" href="https://tiles.openfreemap.org" rel="preconnect"/>
+<link crossorigin="" href="https://unpkg.com" rel="preconnect"/>
+<link crossorigin="" href="https://coast.noaa.gov" rel="preconnect"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Marcellus+SC&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" rel="stylesheet"/>
+<link href="styles/tokens.css" rel="stylesheet"/>
+<link href="styles/shell.css" rel="stylesheet"/>
+<link href="styles/resource-hud.css" rel="stylesheet"/>
+<link href="styles/home.css" rel="stylesheet"/>
+<link href="styles/atlas-page.css" rel="stylesheet"/>
+<link href="styles/atlas-selected-pin.css?v=0.89" rel="stylesheet"/>
+<link href="styles/dossier-card.css" rel="stylesheet"/>
+<link href="styles/map.css?v=0.85" rel="stylesheet"/>
+<link href="styles/ornament.css" rel="stylesheet"/>
+<link href="styles/responsive.css" rel="stylesheet"/>
+<link href="styles/atlas-controls.css?v=0.86" rel="stylesheet"/>
+<link href="styles/atlas-experience.css?v=0.87" rel="stylesheet"/>
+<script>
+    (() => {
+      const value = new URLSearchParams(location.search).get('sharpen');
+      if (value === 'off' || value === '0' || value === 'false') {
+        document.documentElement.classList.add('map-sharpen-off');
+      }
+    })();
+  </script>
+</head>
+<body>
+<!-- @include apps/web/src/templates/shell/site-background.html -->
+<div class="game-shell" id="gameApp">
+<!-- @include apps/web/src/templates/shell/sidebar.html -->
+<!-- @include apps/web/src/templates/shell/mobile-menu.html -->
+<!-- @include apps/web/src/templates/shell/utility-bar.html -->
+<main class="game-workspace" id="gameWorkspace">
+<!-- @include apps/web/src/templates/pages/home.html -->
+<!-- @include apps/web/src/templates/pages/atlas.html -->
+<!-- @include apps/web/src/templates/pages/dossiers.html -->
+<!-- @include apps/web/src/templates/pages/sanctum.html -->
+<!-- @include apps/web/src/templates/pages/grimoire.html -->
+<!-- @include apps/web/src/templates/pages/operations.html -->
+<!-- @include apps/web/src/templates/pages/factions.html -->
+<!-- @include apps/web/src/templates/pages/market.html -->
+<!-- @include apps/web/src/templates/pages/messages.html -->
+<!-- @include apps/web/src/templates/pages/rankings.html -->
+</main>
+<!-- @include apps/web/src/templates/shell/mobile-navigation.html -->
+</div>
+<noscript><p class="bootstrap-failure">The Quiet Ledger requires JavaScript to open the Atlas and application workspaces.</p></noscript>
+<script src="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js"></script>
+<script type="module" src="apps/web/src/main.js?v=0.91"></script>
+</body>
+</html>

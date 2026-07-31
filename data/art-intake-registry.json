@@ -1,0 +1,967 @@
+{
+  "schemaVersion": 1,
+  "intakeId": "quiet-ledger-concept-artstyle-2026-07-26",
+  "importedAtUtc": "2026-07-26T17:59:29.654790+00:00",
+  "projectVersionObserved": "0.88",
+  "sourceArchive": {
+    "projectPath": "art-packs/imported/quiet-ledger-concept-artstyle-source-2026-07-26.zip",
+    "sha256": "f8c4f263c37478283400fc28d37a2ab3f67447f3818bf116b90c5d9f2d74814e",
+    "originalFilename": "Quier Ledger Concept Artstyle.zip",
+    "preservedByteForByte": true
+  },
+  "architecture": {
+    "assetFactory": "art-source/asset-factory/new-school",
+    "productionCreaturePacks": "art-packs/source-packages/creatures",
+    "creatureStyleReworks": "art-packs/reference-packages/creatures/quiet-ledger-creature-style-reworks-v3",
+    "conceptArt": "art-source/concepts",
+    "references": "art-source/reference",
+    "futureRuntimeCreatureRoot": "assets/creatures",
+    "weaponConcepts": "art-source/concepts/weapons",
+    "extraConceptIntake": "art-source/concepts/2026-07-27-extra-art-intake"
+  },
+  "runtimeBindingStatus": "not-bound-by-this-intake",
+  "productionCreaturePacks": [
+    {
+      "packId": "quiet-ledger-beast-glatisant-gold-standard-pack-v1",
+      "packPath": "art-packs/source-packages/creatures/quiet-ledger-beast-glatisant-gold-standard-pack-v1",
+      "manifestPresent": true,
+      "statesDetected": [
+        "attack",
+        "defeated",
+        "neutral"
+      ],
+      "masterPngCount": 3,
+      "runtimeBindingStatus": "staged-not-bound"
+    },
+    {
+      "packId": "quiet-ledger-red-phoenix-gold-standard-pack-v1",
+      "packPath": "art-packs/source-packages/creatures/quiet-ledger-red-phoenix-gold-standard-pack-v1",
+      "manifestPresent": true,
+      "statesDetected": [
+        "attack",
+        "defeated",
+        "neutral"
+      ],
+      "masterPngCount": 3,
+      "runtimeBindingStatus": "staged-not-bound"
+    },
+    {
+      "packId": "quiet-ledger-serpent-neutral-asset-pack-v0.1",
+      "packPath": "art-packs/source-packages/creatures/quiet-ledger-serpent-neutral-asset-pack-v0.1",
+      "manifestPresent": true,
+      "statesDetected": [
+        "neutral"
+      ],
+      "masterPngCount": 2,
+      "runtimeBindingStatus": "staged-not-bound"
+    },
+    {
+      "packId": "quiet-ledger-universities-new-school-antimony-wolf-asset-pack-v1.0-gold-standard",
+      "packPath": "art-packs/source-packages/creatures/quiet-ledger-universities-new-school-antimony-wolf-asset-pack-v1.0-gold-standard",
+      "manifestPresent": true,
+      "statesDetected": [
+        "attack",
+        "defeated",
+        "neutral"
+      ],
+      "masterPngCount": 6,
+      "runtimeBindingStatus": "staged-not-bound"
+    },
+    {
+      "packId": "quiet-ledger-universities-new-school-circulatory-pelican-asset-pack-v1.0.0",
+      "packPath": "art-packs/source-packages/creatures/quiet-ledger-universities-new-school-circulatory-pelican-asset-pack-v1.0.0",
+      "manifestPresent": true,
+      "statesDetected": [
+        "attack",
+        "defeated",
+        "neutral"
+      ],
+      "masterPngCount": 3,
+      "runtimeBindingStatus": "staged-not-bound"
+    },
+    {
+      "packId": "quiet-ledger-universities-new-school-crowned-reagent-asset-pack-v1.0-gold-standard",
+      "packPath": "art-packs/source-packages/creatures/quiet-ledger-universities-new-school-crowned-reagent-asset-pack-v1.0-gold-standard",
+      "manifestPresent": true,
+      "statesDetected": [
+        "attack",
+        "defeated",
+        "neutral"
+      ],
+      "masterPngCount": 6,
+      "runtimeBindingStatus": "staged-not-bound"
+    },
+    {
+      "packId": "quiet-ledger-universities-new-school-forma-vacua-homunculus-asset-pack-v1.0-gold-standard",
+      "packPath": "art-packs/source-packages/creatures/quiet-ledger-universities-new-school-forma-vacua-homunculus-asset-pack-v1.0-gold-standard",
+      "manifestPresent": true,
+      "statesDetected": [
+        "attack",
+        "defeated",
+        "neutral"
+      ],
+      "masterPngCount": 6,
+      "runtimeBindingStatus": "staged-not-bound"
+    },
+    {
+      "packId": "quiet-ledger-universities-new-school-heraldic-sea-lion-asset-pack-v0.5-gold-standard",
+      "packPath": "art-packs/source-packages/creatures/quiet-ledger-universities-new-school-heraldic-sea-lion-asset-pack-v0.5-gold-standard",
+      "manifestPresent": true,
+      "statesDetected": [
+        "attack",
+        "defeated",
+        "neutral"
+      ],
+      "masterPngCount": 9,
+      "runtimeBindingStatus": "staged-not-bound"
+    },
+    {
+      "packId": "quiet-ledger-universities-new-school-raven-of-nigredo-asset-pack-v1.0-gold-standard",
+      "packPath": "art-packs/source-packages/creatures/quiet-ledger-universities-new-school-raven-of-nigredo-asset-pack-v1.0-gold-standard",
+      "manifestPresent": true,
+      "statesDetected": [
+        "attack",
+        "defeated",
+        "neutral"
+      ],
+      "masterPngCount": 6,
+      "runtimeBindingStatus": "staged-not-bound"
+    },
+    {
+      "packId": "quiet-ledger-universities-new-school-sphinx-asset-pack-v1.0.0",
+      "packPath": "art-packs/source-packages/creatures/quiet-ledger-universities-new-school-sphinx-asset-pack-v1.0.0",
+      "manifestPresent": true,
+      "statesDetected": [
+        "attack",
+        "defeated",
+        "neutral"
+      ],
+      "masterPngCount": 3,
+      "runtimeBindingStatus": "staged-not-bound"
+    },
+    {
+      "packId": "quiet-ledger-universities-new-school-toad-first-matter-asset-pack-v1.0-gold-standard",
+      "packPath": "art-packs/source-packages/creatures/quiet-ledger-universities-new-school-toad-first-matter-asset-pack-v1.0-gold-standard",
+      "manifestPresent": true,
+      "statesDetected": [
+        "attack",
+        "defeated",
+        "neutral"
+      ],
+      "masterPngCount": 6,
+      "runtimeBindingStatus": "staged-not-bound"
+    }
+  ],
+  "normalizedFiles": [
+    {
+      "id": "asset-factory-new-school-ensemble",
+      "category": "asset-factory",
+      "status": "approved-style-anchor",
+      "sourceArchivePath": "Creatures/quiet-ledger-new-school-alchemical-ensemble-manual-composite-v3.png",
+      "projectPath": "art-source/asset-factory/new-school/source/new-school-asset-factory-ensemble-native-5120x1600.png",
+      "sha256": "12ff6db15094665a99939e28d77498fe51bd5d40d2a535c92fd11386e9598169",
+      "notes": "Reusable New School calibration scene for testing NPCs, creatures, weapons, objects, lighting, scale and world integration. Not a runtime encounter image.",
+      "dimensions": [
+        5120,
+        1600
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "npc-concept-blonde-woman-formal",
+      "category": "npc-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "Humans/Blonde.png",
+      "projectPath": "art-source/concepts/npcs/2026-07-26-import/npc-concept-blonde-woman-formal-native.png",
+      "sha256": "848cf611e94dfa640c75bea4f505f192e64e0b24b4294a583eee9b6eb915da82",
+      "notes": "Opaque concept board. Not a transparent in-game NPC asset.",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "npc-concept-brunette-woman-glasses-occult-academic",
+      "category": "npc-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "Humans/Brunete.png",
+      "projectPath": "art-source/concepts/npcs/2026-07-26-import/npc-concept-brunette-woman-glasses-occult-academic-native.png",
+      "sha256": "6113f3cdaf6651bc1fea23844544cf765f6d8c954f2d0c71da6d92b798522949",
+      "notes": "Opaque concept board. Not a transparent in-game NPC asset.",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "npc-concept-brown-haired-man-werewolf-linked",
+      "category": "npc-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "Humans/ChatGPT Image Jul 26, 2026, 01_27_58 AM.png",
+      "projectPath": "art-source/concepts/npcs/2026-07-26-import/npc-concept-brown-haired-man-werewolf-linked-native.png",
+      "sha256": "ca3016a67f47c7d937e50b7b2011ed5687a6f6305b64e6426c52cfeb385ecaee",
+      "notes": "Opaque concept board. Not a transparent in-game NPC asset.",
+      "dimensions": [
+        1535,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "npc-concept-woman-scholar-glasses",
+      "category": "npc-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "Humans/ChatGPT Image Jul 26, 2026, 01_35_00 AM.png",
+      "projectPath": "art-source/concepts/npcs/2026-07-26-import/npc-concept-woman-scholar-glasses-native.png",
+      "sha256": "41f4acb89f59529ba055080ae09d0ec333b8ceb7659c5caf17863f8a62a90d99",
+      "notes": "Opaque concept board. Not a transparent in-game NPC asset.",
+      "dimensions": [
+        1023,
+        1537
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "npc-concept-east-asian-man-occult-practitioner",
+      "category": "npc-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "Humans/ChatGPT Image Jul 26, 2026, 01_42_42 AM.png",
+      "projectPath": "art-source/concepts/npcs/2026-07-26-import/npc-concept-east-asian-man-occult-practitioner-native.png",
+      "sha256": "7ca795619bd3c3331bac220666055d867f582a8889a7adcfc55be65108366b26",
+      "notes": "Opaque concept board. Not a transparent in-game NPC asset.",
+      "dimensions": [
+        1113,
+        1413
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "npc-concept-bearded-man-sunglasses-occult",
+      "category": "npc-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "Humans/ChatGPT Image Jul 26, 2026, 01_51_42 AM.png",
+      "projectPath": "art-source/concepts/npcs/2026-07-26-import/npc-concept-bearded-man-sunglasses-occult-native.png",
+      "sha256": "9290ed2667905e17f4bcc7d8723b21f8ce2cd90f32b50c805aaf3f35d24d2074",
+      "notes": "Opaque concept board. Not a transparent in-game NPC asset.",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "npc-concept-black-man-urban-occult",
+      "category": "npc-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "Humans/ChatGPT Image Jul 26, 2026, 12_19_04 AM.png",
+      "projectPath": "art-source/concepts/npcs/2026-07-26-import/npc-concept-black-man-urban-occult-native.png",
+      "sha256": "d67b90077e2c519823eb32130c99efa636128d5b2d9a40b339fca2fadf315133",
+      "notes": "Opaque concept board. Not a transparent in-game NPC asset.",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "npc-concept-fair-haired-man-contemporary",
+      "category": "npc-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "Humans/ChatGPT Image Jul 26, 2026, 12_30_56 AM.png",
+      "projectPath": "art-source/concepts/npcs/2026-07-26-import/npc-concept-fair-haired-man-contemporary-native.png",
+      "sha256": "17a74a51fbd523b31aa186a56d0e36698c3cd3f0dce93a91b354eeaf46804f72",
+      "notes": "Opaque concept board. Not a transparent in-game NPC asset.",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "npc-concept-dark-haired-woman-red-top",
+      "category": "npc-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "Humans/ChatGPT Image Jul 26, 2026, 12_34_34 AM.png",
+      "projectPath": "art-source/concepts/npcs/2026-07-26-import/npc-concept-dark-haired-woman-red-top-native.png",
+      "sha256": "9d6c5cc8bfb6532a0b13429a34e54d37689bb15fa6359137985951004e6ff774",
+      "notes": "Opaque concept board. Not a transparent in-game NPC asset.",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "npc-concept-dark-haired-woman-blue-black-outfit",
+      "category": "npc-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "Humans/ChatGPT Image Jul 26, 2026, 12_50_13 AM.png",
+      "projectPath": "art-source/concepts/npcs/2026-07-26-import/npc-concept-dark-haired-woman-blue-black-outfit-native.png",
+      "sha256": "3c94c2afca07395df8848b10b52aab68618f95da3713a6644536ff4ae96a69e8",
+      "notes": "Opaque concept board. Not a transparent in-game NPC asset.",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "location-concept-empire-state-building",
+      "category": "location-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "Places/ChatGPT Image Jul 26, 2026, 02_01_07 AM.png",
+      "projectPath": "art-source/concepts/locations/2026-07-26-import/location-concept-empire-state-building-new-york-2018-native.png",
+      "sha256": "d64e66f0a904c3cebb2b4b66d0c7172563c15776dca62fe66a300269b573965c",
+      "notes": "Multi-panel concept board. Requires approved single-scene conversion before runtime use.",
+      "dimensions": [
+        1023,
+        1537
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "location-concept-statue-of-liberty",
+      "category": "location-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "Places/ChatGPT Image Jul 26, 2026, 02_09_29 AM.png",
+      "projectPath": "art-source/concepts/locations/2026-07-26-import/location-concept-statue-of-liberty-new-york-2018-native.png",
+      "sha256": "4dd38d083159351db2833fc89efd045c6e17373e5b7a8c33f4552eaa55e4002b",
+      "notes": "Multi-panel concept board. Requires approved single-scene conversion before runtime use.",
+      "dimensions": [
+        1149,
+        1369
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "location-concept-flatiron-building",
+      "category": "location-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "Places/ChatGPT Image Jul 26, 2026, 02_20_11 AM.png",
+      "projectPath": "art-source/concepts/locations/2026-07-26-import/location-concept-flatiron-building-new-york-2018-native.png",
+      "sha256": "3093ae97f5c3a85b33cc4b39e1da0fa15a5e879977a621f47f1721c50fd3f007",
+      "notes": "Multi-panel concept board. Requires approved single-scene conversion before runtime use.",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "object-concept-honda-civic-2018",
+      "category": "object-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "Objects/ChatGPT Image Jul 26, 2026, 02_35_26 AM.png",
+      "projectPath": "art-source/concepts/objects/2026-07-26-import/object-concept-honda-civic-2018-rainy-new-york-native.png",
+      "sha256": "33b07a2d6ca7cb7331bc195adf390ef65844905bb6de9d063be35a9f82d34a73",
+      "notes": "Vehicle and 2018-era material reference. Not an isolated runtime asset.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "quiet-ledger-sky-style-guide-new-york-2018",
+      "category": "style-reference",
+      "status": "canonical-reference",
+      "sourceArchivePath": "Sky.png",
+      "projectPath": "art-source/reference/style/quiet-ledger-sky-style-guide-new-york-2018/quiet-ledger-sky-style-guide-new-york-2018-native.png",
+      "sha256": "1dd6872aebcf33d31ea9dbb5f102402760b6c5d1bba8dfbb235fca30467d82f2",
+      "notes": "",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "npc-art-content-guidelines",
+      "category": "style-reference",
+      "status": "guideline",
+      "sourceArchivePath": "ChatGPT Image Jul 26, 2026, 02_41_09 AM.png",
+      "projectPath": "art-source/reference/style/quiet-ledger-sky-style-guide-new-york-2018/npc-art-content-guidelines-native.png",
+      "sha256": "f6605ad33172a00f17a1d991546bb9979a76b9b9f2af87612da815a3b87b884c",
+      "notes": "",
+      "dimensions": [
+        1444,
+        1089
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "ui-direction-concept-cyber-noir-occult",
+      "category": "ui-reference",
+      "status": "reference-only",
+      "sourceArchivePath": "Dark cyber-noir occult RPG interface.png",
+      "projectPath": "art-source/reference/ui/2026-07-26-import/ui-direction-concept-cyber-noir-occult-native.png",
+      "sha256": "0d2ad8c1c77cfcffa5decaa99e10345cd33ece1d4e0c02c0878ffa5e11dccf63",
+      "notes": "Does not override approved live UI.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "ui-reference-home-fragment",
+      "category": "ui-reference",
+      "status": "reference-only",
+      "sourceArchivePath": "Pasted image.png",
+      "projectPath": "art-source/reference/ui/2026-07-26-import/ui-reference-home-fragment-native.png",
+      "sha256": "03dc759fc3762e79a72d29a6a2d27c5cd03755fa2c95f8f99ab510ead5b06a75",
+      "notes": "",
+      "dimensions": [
+        2536,
+        780
+      ],
+      "mode": "RGBA",
+      "hasAlpha": true
+    },
+    {
+      "id": "external-creature-reference-gargoyle",
+      "category": "external-reference",
+      "status": "reference-only",
+      "sourceArchivePath": "D7WsONJWsAI9PgC.jpg",
+      "projectPath": "art-source/reference/external/2026-07-26-import/external-creature-reference-gargoyle.jpg",
+      "sha256": "34be89032ad039ae41cdd316f6d7481acc35d0ec2323abe023ab95224e1de1d4",
+      "notes": "External reference. Never treat as canonical runtime artwork.",
+      "dimensions": [
+        854,
+        1039
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "external-composition-reference-seated-man",
+      "category": "external-reference",
+      "status": "reference-only",
+      "sourceArchivePath": "sit and chair.jpeg",
+      "projectPath": "art-source/reference/external/2026-07-26-import/external-composition-reference-seated-man.jpeg",
+      "sha256": "180d614166e9e401939aa93084b39ad8ef86224d3c80fce1c81ab2b74220e86b",
+      "notes": "External reference. Never treat as canonical runtime artwork.",
+      "dimensions": [
+        596,
+        335
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "alchemical-bestiary-concept-poster",
+      "category": "creature-reference",
+      "status": "reference-only",
+      "sourceArchivePath": "Creatures/ChatGPT Image Jul 21, 2026, 09_22_53 PM.png",
+      "projectPath": "art-source/reference/creatures/2026-07-26-import/alchemical-bestiary-concept-poster-native.png",
+      "sha256": "a3bddedf518b5b7b28842efd210b7bdd68d2382a114cf9e557a0623277ba9777",
+      "notes": "",
+      "dimensions": [
+        1535,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "subterranean-ledger-theme",
+      "category": "audio-source",
+      "status": "source-only",
+      "sourceArchivePath": "Subterranean_Ledger.mp3",
+      "projectPath": "art-source/audio/music/subterranean-ledger/subterranean-ledger-theme-source.mp3",
+      "sha256": "a8a7f8a2b8e03c07149d21c724dfcd7833911fe662f383becc87fb7776b5ed85",
+      "notes": "Not wired into runtime audio."
+    },
+    {
+      "id": "weapon-concept-revolver-weathered-wood-grip-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_000000000194820e9eb7446c5c86529b.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-revolver-weathered-wood-grip-board-native.png",
+      "sha256": "e749bf3a877ba3836b1c29e7ccbafe966d76e8e5e1a7c555fea0e81e924c27a6",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-bolt-action-rifle-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_0000000005f0820e86327b59ae375b8f.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-bolt-action-rifle-board-native.png",
+      "sha256": "7f405d6343506df1619c91224c63b02ccd65ffac48c95088a1b6a71b5788be58",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1535,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-compound-crossbow-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_00000000113c820eb60bcb334bb25ca0.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-compound-crossbow-board-native.png",
+      "sha256": "37a9795983a7b80293ad8725d6037153a74978c6bc20b87e35dd9bf59fa15f3d",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-revolver-black-grip-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_0000000025f8820eb79443c72c48e4e7.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-revolver-black-grip-board-native.png",
+      "sha256": "86cb8925290c8314e30c63bafdd21bf4fcfab6dc87661efda6e01913a3ab2009",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1677,
+        938
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-bloodied-fire-axe-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_000000002aac820e8b4175284857653e.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-bloodied-fire-axe-board-native.png",
+      "sha256": "7c3292253d75beef6634a6fd2865e4c8c935178b6e4f32f57092611b426235c8",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-tactical-crossbow-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_000000002da0820e807cfce5bbf9a390.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-tactical-crossbow-board-native.png",
+      "sha256": "a5062e3a83e06c8e1ef9090e8b3d2c26ce9492067aed0189275b58d7d0d8e496",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-revolver-long-barrel-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_000000003354820e8d72b458b906ac09.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-revolver-long-barrel-board-native.png",
+      "sha256": "6d8dee01864b685d56faeab1dfe4cfe33a401c9b4d96a2dc462313c99374d791",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1055,
+        1491
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-revolver-silver-long-barrel-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_000000003b04820eaead470940848dc6.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-revolver-silver-long-barrel-board-native.png",
+      "sha256": "1384a529e7a8fcf61242bc9498a410eff919270f4a1e61ef9f7bdcd67d9f0177",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1537,
+        1023
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "object-concept-field-medical-kit-board",
+      "category": "object-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_000000005b58820eabfa40ec08430c75.png",
+      "projectPath": "art-source/concepts/objects/2026-07-27-import/object-concept-field-medical-kit-board-native.png",
+      "sha256": "7469b9f504c1558677f3e0e87835285b4f25e05bd867b31a5ed947d16304fa17",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "object-concept-condom-packet-board",
+      "category": "object-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_000000005f64820e95d627b1aec80fa3.png",
+      "projectPath": "art-source/concepts/objects/2026-07-27-import/object-concept-condom-packet-board-native.png",
+      "sha256": "984d3410a326c7242fcff1238d2d57d7913f51d4dd6cb765dce068360242a101",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1625,
+        968
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-survival-knife-and-sheath-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_000000006348820eb797b2fb2c963ee9.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-survival-knife-and-sheath-board-native.png",
+      "sha256": "542e974200edb3a1331cde73e82ebdb4416f921c938859beb6373139a3493bf2",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-wooden-baseball-bat-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_000000007984820e8f3db4d433c04757.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-wooden-baseball-bat-board-native.png",
+      "sha256": "69dd85e3397dfd65ac462c278eb4c4cf573848a16ae3800734acd1f86221a85f",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-scoped-hunting-rifle-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_000000007f44820eacddab1c25be39d0.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-scoped-hunting-rifle-board-native.png",
+      "sha256": "94c8426dc1df2234c9d4076ee6e523ca14d124d455dde494e5203ec16033f94f",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-chain-sickle-and-weight-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_000000009528820e89a4475b101acffe.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-chain-sickle-and-weight-board-native.png",
+      "sha256": "0f2bbd4fa0a3cdeeafd10fc9d20772d64ade3eca15ec71a39d8eb5861fc74db8",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-bullwhip-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_00000000aad4820e8c34dcc6519d43ce.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-bullwhip-board-native.png",
+      "sha256": "40459d152a17bb61cb01b986292e17debf6d1a70d1f41f5bdc53acdc516a6e16",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1055,
+        1491
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-antique-long-gun-components-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_00000000ac84820e8c2f5f055ed1b832.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-antique-long-gun-components-board-native.png",
+      "sha256": "a446628a59aed0fd1e07592533e21ec7f045716862e2997f83d6e1c0b561c234",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-folding-knife-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_00000000b058820e8af9af5f3f8212fc.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-folding-knife-board-native.png",
+      "sha256": "ff0ca2371dd7c7c92e8f5dc7c513ad90b1b1fe2cf0668378fa041191b40df38a",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-heavy-chain-and-padlock-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_00000000b354820e9f2bfa7f9642bd9c.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-heavy-chain-and-padlock-board-native.png",
+      "sha256": "4b2879bf786583bada6e54090265698de93356e1034f0f8ad0c2fd7160dc6115",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-large-semi-auto-pistol-a-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_00000000b544820eb0e9050eae2a8109.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-large-semi-auto-pistol-a-board-native.png",
+      "sha256": "dbc939fa157150f631490bb248aec96035ffaae440ad43f6951971bc234da754",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1541,
+        1021
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-katana-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_00000000cb0c820eb576f03a8172f2c7.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-katana-board-native.png",
+      "sha256": "d5d0ea362b9b98adbcf0220d6365a097662e4a4f611a9fa89832dcb2484636af",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "object-concept-contaminated-field-cleanup-kit-board",
+      "category": "object-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_00000000d77c820ebb12d95e61ac7db3.png",
+      "projectPath": "art-source/concepts/objects/2026-07-27-import/object-concept-contaminated-field-cleanup-kit-board-native.png",
+      "sha256": "6e9dadea337467105292b29b85d60ac617c2b8ad338c3df019f13c58b1d41d32",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-sawed-off-double-barrel-shotgun-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_00000000dcac820ebba925181d742b66.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-sawed-off-double-barrel-shotgun-board-native.png",
+      "sha256": "5bfb83dc7fd15c1f7add6f3ad10274472b89c38e7e45a3992aaadf91a784b5fd",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-pump-action-shotgun-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_00000000dd04820e9b2958e101073c37.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-pump-action-shotgun-board-native.png",
+      "sha256": "4a31bd96b0c7a2ea73edd7ce1447e4b20ea6e5eec2c9a3f7f5aeea939322da16",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "object-concept-us-cash-bundle-board",
+      "category": "object-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_00000000e340820e8bbf4c6ade1383b2.png",
+      "projectPath": "art-source/concepts/objects/2026-07-27-import/object-concept-us-cash-bundle-board-native.png",
+      "sha256": "605e3a5c1c91a0e4b8895cd2f029425faf1254685f884d4cbd31cb8979cea1db",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "weapon-concept-large-semi-auto-pistol-b-board",
+      "category": "weapon-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_00000000ea4c820eb2359706de6d18c7.png",
+      "projectPath": "art-source/concepts/weapons/2026-07-27-import/weapon-concept-large-semi-auto-pistol-b-board-native.png",
+      "sha256": "da8204ad4530bce9f1ca144b27bd6dfe176a51a9cad2abc9e33b2f084b795b28",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "object-concept-heavy-duty-flashlight-board",
+      "category": "object-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "file_00000000f0b8820ebe7402f90537e461.png",
+      "projectPath": "art-source/concepts/objects/2026-07-27-import/object-concept-heavy-duty-flashlight-board-native.png",
+      "sha256": "7caf3e985745e1290caee8815110e26657027a78a8c65c7ae9375367c2df9196",
+      "notes": "Opaque concept board. Not a transparent or runtime-ready in-game asset.",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "mode": "RGB",
+      "hasAlpha": false
+    },
+    {
+      "id": "npc-concept-dark-haired-woman-lower-east-side-investigation-board",
+      "category": "npc-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "ChatGPT Image Jul 26, 2026, 09_53_02 PM.png",
+      "projectPath": "art-source/concepts/npcs/2026-07-27-import/npc-concept-dark-haired-woman-lower-east-side-investigation-board-native.png",
+      "sha256": "cb76c83d4b1bfbe3b6d1570ffc7c2ac7fbc1aa0652ffd6aa16cfc7b9d723bf6f",
+      "notes": "Composite NPC-and-environment board. Opaque and not an isolated NPC asset.",
+      "dimensions": [
+        1677,
+        938
+      ],
+      "mode": "RGBA",
+      "hasAlpha": false
+    },
+    {
+      "id": "location-concept-elevated-line-39th-street-new-york-2018-board",
+      "category": "location-concept",
+      "status": "concept-only-canon-review-required",
+      "sourceArchivePath": "ChatGPT Image Jul 26, 2026, 09_53_23 PM.png",
+      "projectPath": "art-source/concepts/locations/2026-07-27-import/location-concept-elevated-line-39th-street-new-york-2018-board-native.png",
+      "sha256": "48fb222795ac3e1c7f065a82953f3fbc1404ea500c49d7259575f73e744a9858",
+      "notes": "Strong 2018 rain/transit reference, but its 39th Street, Upper Manhattan and route cues are internally inconsistent. Do not bind to Atlas geography before canon review.",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "hasAlpha": false
+    },
+    {
+      "id": "location-concept-gothic-library-interior-new-york-2018-board",
+      "category": "location-concept",
+      "status": "concept-only",
+      "sourceArchivePath": "ChatGPT Image Jul 26, 2026, 09_53_29 PM.png",
+      "projectPath": "art-source/concepts/locations/2026-07-27-import/location-concept-gothic-library-interior-new-york-2018-board-native.png",
+      "sha256": "781dfc92f0c9924dca89e7de44673c1350b803c8c70266a5fce26c8560b9eafa",
+      "notes": "Canonical extracted copy. RGB pixels match the library board embedded in weapons.zip; the archive member is not extracted twice.",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "mode": "RGBA",
+      "hasAlpha": false
+    }
+  ],
+  "lastUpdatedAtUtc": "2026-07-27T01:57:42.320886+00:00",
+  "latestProjectVersionObserved": "0.89",
+  "additionalSourceArchives": [
+    {
+      "intakeId": "quiet-ledger-extra-concept-art-and-weapons-2026-07-27",
+      "projectPath": "art-packs/imported/quiet-ledger-weapons-concept-source-2026-07-27.zip",
+      "sha256": "d5fccea53d775ca126ec52fc7ad581f01835302426f1bdda18e3899598cc10e8",
+      "originalFilename": "weapons.zip",
+      "preservedByteForByte": true
+    }
+  ],
+  "intakeHistory": [
+    {
+      "intakeId": "quiet-ledger-extra-concept-art-and-weapons-2026-07-27",
+      "importedAtUtc": "2026-07-27T01:57:42.320886+00:00",
+      "projectVersionObserved": "0.89",
+      "runtimeBindingStatus": "not-bound",
+      "counts": {
+        "weaponConcepts": 21,
+        "objectConcepts": 5,
+        "npcConcepts": 1,
+        "locationConcepts": 2,
+        "uniqueImportedConceptFiles": 29,
+        "duplicateSourceRelationshipsCollapsed": 1
+      }
+    }
+  ],
+  "duplicateSourceRelationships": [
+    {
+      "relationshipId": "gothic-library-board-weapons-zip-and-loose-upload",
+      "canonicalProjectPath": "art-source/concepts/locations/2026-07-27-import/location-concept-gothic-library-interior-new-york-2018-board-native.png",
+      "duplicateArchiveMember": "file_00000000b2d8820e86601409945ffa3b.png",
+      "rgbPixelIdentityVerified": true,
+      "physicalDuplicateExtracted": false
+    }
+  ]
+}

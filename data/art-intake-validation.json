@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "passed": true,
+  "checks": {
+    "productionCreaturePackCount": 11,
+    "expectedProductionCreaturePackCount": 11,
+    "npcConceptCount": 11,
+    "locationConceptCount": 5,
+    "objectConceptCount": 6,
+    "assetFactoryScenePresent": true,
+    "sourceArchiveHashPreserved": true,
+    "allNormalizedFilesPresent": true,
+    "allCreaturePacksHaveManifest": true,
+    "weaponConceptCount": 21,
+    "extraConceptUniqueFileCount": 29,
+    "weaponsSourceArchivePresent": true,
+    "libraryDuplicateSourceCollapsed": true,
+    "extraConceptRuntimeBindingStatus": "not-bound"
+  }
+}

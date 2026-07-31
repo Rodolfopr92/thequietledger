@@ -1,0 +1,50 @@
+
+# BEGIN QUIET LEDGER SOURCE REPOSITORY
+# Local recovery history
+.patch-backups/
+
+# Reproducible generated builds
+dist/
+build/
+out/
+coverage/
+.vite/
+.cache/
+
+# Dependencies, local configuration and secrets
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+
+# Repomix products
+repomix-output*
+quiet-ledger-*-repomix.*
+*repomix*.xml
+*repomix*.md
+
+# Raw art production and immutable packages
+# Runtime art under assets/ remains tracked.
+archive/
+art-packs/
+art-source/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# Generated integrity inventories and maps
+SHA256SUMS.txt
+**/SHA256SUMS.txt
+*.map
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*~
+# END QUIET LEDGER SOURCE REPOSITORY

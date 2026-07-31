@@ -1,0 +1,38 @@
+{
+  "output": {
+    "filePath": "quiet-ledger-core-repomix.md",
+    "style": "markdown",
+    "compress": true
+  },
+  "ignore": {
+    "customPatterns": [
+      ".patch-backups/**",
+      "dist/**",
+      "build/**",
+      "out/**",
+      "coverage/**",
+      ".vite/**",
+      ".cache/**",
+      "archive/**",
+      "art-packs/**",
+      "art-source/**",
+      "repomix-output*",
+      "quiet-ledger-*-repomix.*",
+      "*repomix*.xml",
+      "*repomix*.md",
+      "SHA256SUMS.txt",
+      "**/SHA256SUMS.txt",
+      "**/*.map",
+      "**/*.zip",
+      "**/*.7z",
+      "**/*.tar",
+      "**/*.tar.gz",
+      "node_modules/**",
+      ".env",
+      ".env.*"
+    ]
+  },
+  "security": {
+    "enableSecurityCheck": true
+  }
+}

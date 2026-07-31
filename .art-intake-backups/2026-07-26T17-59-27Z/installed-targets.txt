@@ -1,0 +1,17 @@
+art-packs/imported/quiet-ledger-concept-artstyle-source-2026-07-26.zip
+art-packs/imported/quiet-ledger-concept-artstyle-source-2026-07-26.sha256
+art-packs/source-packages/creatures
+art-packs/reference-packages/creatures/quiet-ledger-creature-style-reworks-v3
+art-source/asset-factory/new-school
+art-source/concepts/npcs/2026-07-26-import
+art-source/concepts/locations/2026-07-26-import
+art-source/concepts/objects/2026-07-26-import
+art-source/reference/style/quiet-ledger-sky-style-guide-new-york-2018
+art-source/reference/ui/2026-07-26-import
+art-source/reference/external/2026-07-26-import
+art-source/reference/creatures/2026-07-26-import
+art-source/audio/music/subterranean-ledger
+assets/creatures/README.md
+data/art-intake-registry.json
+data/art-intake-validation.json
+docs/ART_ASSET_FACTORY_AND_INTAKE.md

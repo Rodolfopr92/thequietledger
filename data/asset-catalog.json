@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "The Quiet Ledger",
+    "version": "0.86",
+    "baseline": "v0.69 consolidated baseline + v0.86 Atlas contextual choreography"
+  },
+  "rules": {
+    "runtime": "assets/",
+    "archival": "art-source/",
+    "standalone": "dist/index.html",
+    "sourcePackages": "art-packs/source-packages/",
+    "legacyQuarantine": "archive/",
+    "noStretching": true,
+    "noFakeUpscaling": true
+  },
+  "systems": {
+    "newYorkBackground": {
+      "runtimeRoot": "assets/backgrounds/new-york",
+      "manifest": "assets/backgrounds/new-york/manifest.json"
+    },
+    "compass": {
+      "runtimeRoot": "assets/compass",
+      "manifest": "assets/compass/manifest.json"
+    },
+    "occult": {
+      "runtimeRoot": "assets/occult",
+      "manifest": "assets/occult/manifest.json"
+    },
+    "wordmarks": {
+      "runtimeRoot": "assets/wordmarks",
+      "manifest": "assets/wordmarks/manifest.json"
+    },
+    "dossier": {
+      "runtimeRoot": "assets/dossier",
+      "manifest": "assets/dossier/manifest.json"
+    },
+    "zones": {
+      "runtimeRoot": "assets/zones",
+      "registry": "data/zone-art-registry.js"
+    },
+    "resourceHud": {
+      "runtimeRoot": "assets/ui/resource-hud",
+      "manifest": "assets/ui/resource-hud/manifest.json",
+      "archivalRoot": "art-source/ui/resource-hud",
+      "placement": "sidebar resource instrument",
+      "cellularRuntimeRoot": "assets/ui/resource-hud/cellular-liquids",
+      "cellularSourceRoot": "art-source/ui/resource-hud/cellular-liquids",
+      "vitalMaterials": {
+        "health": "high-contrast red modern-terror cellular",
+        "mana": "high-contrast blue modern-terror cellular",
+        "stamina": "high-contrast amber modern-terror cellular"
+      },
+      "soulPointsChanged": false,
+      "secondaryResourcesLayout": "contained four-column grid beneath Stamina",
+      "healthStructureSource": "normal Health RGB + aligned poisoned-Health luminance reference",
+      "modernVitalsRuntimeRoot": "assets/ui/resource-hud/modern-vitals",
+      "modernVitalsSourceRoot": "art-source/ui/resource-hud/modern-vitals",
+      "vitalChassis": "modular modern steel and smoked glass",
+      "vitalStateModel": {
+        "normal": ">35%",
+        "low": "15\u201335%",
+        "critical": "\u226415%"
+      },
+      "vitalLiquidGeometry": [
+        72,
+        15,
+        286,
+        32
+      ],
+      "modernVitalsRuntimeFormat": "lossless WebP",
+      "modernVitalsFallbackFormat": "PNG",
+      "modernVitalsCanonicalMasters": "art-source/ui/resource-hud/modern-vitals/vectors",
+      "liquidLayerFix": "nested liquid receives explicit absolute positioning",
+      "initialFillFallback": {
+        "health": "100%",
+        "mana": "80%",
+        "stamina": "59.0909%"
+      },
+      "chassisTreatment": "restrained opacity and horizontal gradient masks keep the frame subordinate",
+      "runtimeUrlResolution": "new URL(path, document.baseURI).href before CSS custom-property assignment",
+      "invalidStylesAssetRequests": false
+    },
+    "atlasSelectedPin": {
+      "runtimeRoot": "assets/ui/atlas/selected-arrow",
+      "canonicalSourceRoot": "art-source/ui/atlas/selected-arrow",
+      "manifest": "assets/ui/atlas/selected-arrow/manifest.json",
+      "config": "data/atlas-selected-pin-config.js",
+      "runtime": "js/atlas-selected-pin.js",
+      "styles": "styles/atlas-selected-pin.css",
+      "layers": [
+        "body",
+        "aura",
+        "rings",
+        "calibration",
+        "particles",
+        "contact"
+      ],
+      "fallback": "existing ql-ui-selection-ring MapLibre circle layer",
+      "styleAnchor": "approved compass antique-brass and ivory hierarchy over locked V4.6 smoked-glass geometry",
+      "renderEngines": [
+        "maplibre-marker",
+        "manual-map-project-overlay",
+        "circle-layer-fallback"
+      ],
+      "diagnosticApi": "QuietLedger.atlasSelectedPin.getStatus() and getPerformanceProfile()",
+      "structuredCloneDependency": false,
+      "focusBehavior": {
+        "remountBeforeSelection": true,
+        "reaffirmBeforeFlight": true,
+        "reaffirmAfterFlight": true,
+        "routeReactivationRestore": true
+      },
+      "publicRepairApi": "QuietLedger.atlasPage.repairSelectedPin()",
+      "runtimeStrategy": "static RGBA WebP/PNG layers; CSS transform and opacity only; GLB is never loaded by the browser",
+      "motion": {
+        "cycleMs": 2700,
+        "body": "vertical bob",
+        "aura": "stationary synchronized shine",
+        "forbidden": [
+          "rotation",
+          "scale pulse",
+          "ring expansion",
+          "animated blur"
+        ]
+      },
+      "liveAura": "dimmer approved values",
+      "decodedMemoryBudgetMiB": 4,
+      "productionBuild": "tools/build-atlas-selected-arrow.py",
+      "productionValidation": "tools/validate-atlas-selected-arrow.py",
+      "themePresets": "art-source/ui/atlas/selected-arrow/config/material-presets.json",
+      "geometryLock": "art-source/ui/atlas/selected-arrow/config/geometry-lock.json",
+      "licenseStatus": "local prototype only until external seed license is documented or replaced",
+      "activeTheme": "compass-gold",
+      "preservedTheme": "selected",
+      "themeRuntimeRoot": "assets/ui/atlas/selected-arrow/themes/compass-gold"
+    },
+    "atlasSelectedArrow": {
+      "runtimeRoot": "assets/ui/atlas/selected-arrow",
+      "sourceRoot": "art-source/ui/atlas/selected-arrow",
+      "version": "0.89",
+      "baseStagePx": 128,
+      "baseBodyPx": [
+        42,
+        84
+      ],
+      "zoomAdaptive": true,
+      "zoomRange": [
+        7,
+        14
+      ],
+      "scaleRange": [
+        0.68,
+        1
+      ],
+      "animatedElements": 3,
+      "mapRenderListener": false,
+      "motionDiagnostic": "QuietLedger.atlasSelectedPin.measureMotionFps()",
+      "cycleMs": 2700,
+      "bodyOpacity": 1,
+      "bodyDensityOpacity": 0.26,
+      "cssGeneratedMapLight": true,
+      "mapLightSizePx": 132,
+      "mapLightOpacity": 0.17,
+      "uniqueRuntimeImages": 6,
+      "bodyVisualCopies": 2,
+      "modularRuntimeSetters": [
+        "setMotion",
+        "setMaterial",
+        "setAuraLight",
+        "reset"
+      ],
+      "auraLightProfile": "restrained-default",
+      "auraLightOpacity": 0.2,
+      "auraLightSizePx": 116,
+      "auraLightCoreAlpha": 0.1,
+      "bodyRevision": "v4.6",
+      "bodyCorrection": "narrow tapered internal oxblood filament; outer alpha unchanged",
+      "geometryLock": "art-source/ui/atlas/selected-arrow/config/geometry-lock.json",
+      "productionPipeline": "art-source/ui/atlas/selected-arrow/docs/PRODUCTION_PIPELINE.md",
+      "archiveRoot": "art-source/ui/atlas/selected-arrow/archive",
+      "activeTheme": "compass-gold",
+      "preservedOxbloodTheme": true,
+      "materialRevision": "compass-gold-v2-complete-body",
+      "geometryChanged": false,
+      "alphaChanged": false,
+      "themeSwitchApi": "QuietLedger.atlasSelectedPin.setTheme('compass-gold' | 'selected')",
+      "bodyMaterial": "five-stop compass brass ramp with residual-red rejection",
+      "cacheRevision": "compass-gold-2"
+    },
+    "atlasControls": {
+      "version": "0.85",
+      "config": "data/atlas-control-config.js",
+      "runtime": "js/atlas-controls.js",
+      "styles": "styles/atlas-controls.css",
+      "placement": "Atlas Index header",
+      "persisted": true,
+      "storageKey": "quiet-ledger:atlas-controls:v1",
+      "controls": [
+        "index surface opacity",
+        "index row height",
+        "compass opacity",
+        "selected marker scale",
+        "selected marker density",
+        "hover cycle",
+        "aura light opacity"
+      ],
+      "creditsLocation": "Atlas calibration panel",
+      "mapSurfaceAttributionVisible": false
+    },
+    "atlasMapCredits": {
+      "version": "0.85",
+      "runtimeAttributionControl": false,
+      "surface": "Atlas calibration panel",
+      "providers": [
+        "OpenStreetMap contributors",
+        "OpenMapTiles",
+        "OpenFreeMap",
+        "NOAA Office for Coastal Management",
+        "MapLibre GL JS"
+      ],
+      "sourceMetadataPreserved": true
+    },
+    "atlasExperience": {
+      "version": "0.86",
+      "config": "data/atlas-experience-config.js",
+      "runtime": "js/atlas-experience.js",
+      "styles": "styles/atlas-experience.css",
+      "cartoucheStates": [
+        "overview",
+        "zone",
+        "location"
+      ],
+      "indexIdleDelayMs": 1500,
+      "markerCollisionLeader": true,
+      "drawerRevealDelayMs": 130
+    },
+    "brandCardFamily": {
+      "version": "1.0",
+      "sourceRoot": "art-source/brand/cards/approved-family-v1",
+      "runtimeRoot": "assets/brand/cards/approved-family-v1",
+      "registry": "data/brand-card-registry.json",
+      "cards": [
+        "traditional",
+        "algorithm-2018",
+        "werewolf",
+        "vampire",
+        "fae",
+        "mage"
+      ],
+      "liveBinding": false
+    },
+    "brandTypographyV2": {
+      "version": "2.0-horizontal",
+      "sourceRoot": "art-source/brand/wordmarks/v2",
+      "runtimeRoot": "assets/brand/wordmarks/v2",
+      "registry": "data/brand-wordmark-registry.json",
+      "multiSizeReady": true,
+      "multiAspectRatioReady": false,
+      "liveBinding": false
+    },
+    "extraConceptArtIntake20260727": {
+      "status": "concept-only-not-bound",
+      "sourceArchive": "art-packs/imported/quiet-ledger-weapons-concept-source-2026-07-27.zip",
+      "weaponConceptRoot": "art-source/concepts/weapons/2026-07-27-import",
+      "objectConceptRoot": "art-source/concepts/objects/2026-07-27-import",
+      "npcConceptRoot": "art-source/concepts/npcs/2026-07-27-import",
+      "locationConceptRoot": "art-source/concepts/locations/2026-07-27-import",
+      "intakeManifest": "art-source/concepts/2026-07-27-extra-art-intake/manifest.json",
+      "counts": {
+        "weaponConcepts": 21,
+        "objectConcepts": 5,
+        "npcConcepts": 1,
+        "locationConcepts": 2,
+        "uniqueImportedConceptFiles": 29,
+        "duplicateSourceRelationshipsCollapsed": 1
+      },
+      "runtimeBindingStatus": "not-bound"
+    }
+  },
+  "zones": {
+    "Z02": {
+      "name": "University Campuses",
+      "zoneArt": "university-campuses-zone",
+      "locations": {
+        "reference.columbiaUniversity": "columbia-university",
+        "reference.nyuWashingtonSquare": "nyu-washington-square",
+        "reference.fordhamUniversity": "fordham-university",
+        "reference.newSchool": "the-new-school"
+      },
+      "distributedAnchors": [
+        "CUNY system"
+      ]
+    }
+  }
+}

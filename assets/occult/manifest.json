@@ -1,0 +1,92 @@
+{
+  "version": "0.58",
+  "sourcePack": "quiet-ledger-occult-assets-v1",
+  "integrationPrinciple": "Only assets used by the current shell are copied into the site. The complete 56-asset pack remains a separate source library.",
+  "assets": [
+    {
+      "id": "the-hollow-gate",
+      "file": "sigils/the-hollow-gate-256.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "usedBy": [
+        "Sanctum navigation",
+        "Sanctum route"
+      ]
+    },
+    {
+      "id": "the-archivist",
+      "file": "symbols/the-archivist-256.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "usedBy": [
+        "Home active study",
+        "Grimoire navigation",
+        "Grimoire route"
+      ]
+    },
+    {
+      "id": "vermillion-hand",
+      "file": "symbols/vermillion-hand-256.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "usedBy": [
+        "Factions navigation",
+        "Factions registry"
+      ]
+    },
+    {
+      "id": "the-ashen-veil",
+      "file": "symbols/the-ashen-veil-256.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "usedBy": [
+        "Factions registry"
+      ]
+    },
+    {
+      "id": "the-glass-covenant",
+      "file": "symbols/the-glass-covenant-256.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "usedBy": [
+        "Factions registry"
+      ]
+    },
+    {
+      "id": "ouroboros-emblem",
+      "file": "symbols/ouroboros-emblem-256.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "usedBy": [
+        "operator card beside the practitioner identity"
+      ],
+      "runtimeVariants": [
+        "symbols/ouroboros-emblem-128.png",
+        "symbols/ouroboros-emblem-256.png",
+        "symbols/ouroboros-emblem-512.png",
+        "symbols/ouroboros-emblem-128.webp",
+        "symbols/ouroboros-emblem-256.webp",
+        "symbols/ouroboros-emblem-512.webp"
+      ],
+      "sourceLibrary": "art-source/occult/ouroboros",
+      "rendering": {
+        "container": "transparent; no border, radial fill, or circular backing plate",
+        "formatPreference": "WebP with PNG fallback",
+        "maximumRuntimeVariant": "512px",
+        "responsive": true
+      }
+    }
+  ]
+}

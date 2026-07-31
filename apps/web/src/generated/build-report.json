@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "applicationVersion": "0.91",
+  "generatedAtUtc": null,
+  "routeCount": 10,
+  "shellFragmentCount": 5,
+  "runtimeModuleCount": 40,
+  "outputs": {
+    "index.html": {
+      "sha256": "7ff8721bc1db8fc31f4681465637ddae26b61c6d2119ef6592801eb5e6883c05",
+      "bytes": 79250
+    },
+    "data/app-route-registry.js": {
+      "sha256": "a1210b493830907efe137ca5815844dd6cd95faa70ebe22e491a3c8c9173b05d",
+      "bytes": 1366
+    },
+    "apps/web/src/generated/runtime-loader.js": {
+      "sha256": "8e9a9e73c87c37b7f0ac8dfb7eba782dae2ac78cbc37dab0df8833900d261605",
+      "bytes": 2407
+    }
+  }
+}

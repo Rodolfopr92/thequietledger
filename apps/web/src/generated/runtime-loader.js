@@ -1,0 +1,43 @@
+// GENERATED FILE. Edit apps/web/app-manifest.json and run node tools/build-app.mjs.
+export async function loadRuntime() {
+  await import("../../../../i18n.js");
+  await import("../../../../data/build-info.js");
+  await import("../../../../data/app-route-registry.js");
+  await import("../../../../js/app/event-bus.js");
+  await import("../../../../js/app/route-lifecycle.js");
+  await import("../../../../js/app/runtime-transport.js");
+  await import("../../../../js/config.js");
+  await import("../../../../data/atlas-canon.js");
+  await import("../../../../data/map-foundation-data.js");
+  await import("../../../../js/map-style.js");
+  await import("../../../../js/map-layers.js");
+  await import("../../../../js/compass.js");
+  await import("../../../../data/character-card-schema.js");
+  await import("../../../../js/map-runtime.js");
+  await import("../../../../data/zone-navigation.js");
+  await import("../../../../data/zone-art-registry.js");
+  await import("../../../../data/runtime-services-config.js");
+  await import("../../../../js/api/contracts.js");
+  await import("../../../../js/api/api-client.js");
+  await import("../../../../js/repositories/local-storage-repository.js");
+  await import("../../../../js/repositories/local-atlas-repository.js");
+  await import("../../../../js/repositories/local-character-repository.js");
+  await import("../../../../js/repositories/local-save-repository.js");
+  await import("../../../../js/repositories/local-news-repository.js");
+  await import("../../../../js/repositories/http-repositories.js");
+  await import("../../../../js/services/atlas-service.js");
+  await import("../../../../js/services/character-service.js");
+  await import("../../../../js/services/save-service.js");
+  await import("../../../../js/services/news-service.js");
+  await import("../../../../js/services/service-container.js");
+  await import("../../../../data/atlas-selected-pin-config.js");
+  await import("../../../../js/atlas-selected-pin.js");
+  await import("../../../../data/atlas-control-config.js");
+  await import("../../../../js/atlas-controls.js");
+  await import("../../../../data/atlas-experience-config.js");
+  await import("../../../../js/atlas-experience.js");
+  await import("../../../../js/atlas-page.js");
+  await import("../../../../js/character-card.js");
+  await import("../../../../js/resource-hud.js");
+  await import("../../../../js/shell.js");
+}

@@ -1,0 +1,186 @@
+{
+  "desktop": {
+    "viewport": [
+      1536,
+      1024
+    ],
+    "sidebarBorderRight": "0px",
+    "sidebarBackdropFilter": "blur(3px) saturate(0.9)",
+    "activeBorderLeftColor": "rgb(138, 45, 59)",
+    "frame": {
+      "x": 394.5,
+      "y": 470,
+      "width": 1077,
+      "height": 472.09375,
+      "right": 1471.5,
+      "bottom": 942.09375
+    },
+    "activities": {
+      "x": 394.5,
+      "y": 470,
+      "width": 1077,
+      "height": 334.59375,
+      "right": 1471.5,
+      "bottom": 804.59375
+    },
+    "resources": {
+      "x": 394.5,
+      "y": 826.09375,
+      "width": 1077,
+      "height": 116,
+      "right": 1471.5,
+      "bottom": 942.09375
+    },
+    "topbar": {
+      "x": 881,
+      "y": 17,
+      "width": 635,
+      "height": 76,
+      "right": 1516,
+      "bottom": 93
+    },
+    "horizontalOverflow": false,
+    "verticalOverflow": false,
+    "alignedLeft": true,
+    "alignedRight": true,
+    "mobileTopClearance": 377
+  },
+  "tablet": {
+    "viewport": [
+      1024,
+      768
+    ],
+    "sidebarBorderRight": "0px",
+    "sidebarBackdropFilter": "blur(3px) saturate(0.9)",
+    "activeBorderLeftColor": "rgb(138, 45, 59)",
+    "frame": {
+      "x": 264,
+      "y": 348.5,
+      "width": 738,
+      "height": 377.5,
+      "right": 1002,
+      "bottom": 726
+    },
+    "activities": {
+      "x": 264,
+      "y": 348.5,
+      "width": 738,
+      "height": 262.5,
+      "right": 1002,
+      "bottom": 611
+    },
+    "resources": {
+      "x": 264,
+      "y": 626,
+      "width": 738,
+      "height": 100,
+      "right": 1002,
+      "bottom": 726
+    },
+    "topbar": {
+      "x": 510,
+      "y": 17,
+      "width": 500,
+      "height": 76,
+      "right": 1010,
+      "bottom": 93
+    },
+    "horizontalOverflow": false,
+    "verticalOverflow": false,
+    "alignedLeft": true,
+    "alignedRight": true,
+    "mobileTopClearance": 255.5
+  },
+  "mobile": {
+    "viewport": [
+      390,
+      844
+    ],
+    "sidebarBorderRight": "0px",
+    "sidebarBackdropFilter": "blur(3px) saturate(0.9)",
+    "activeBorderLeftColor": "rgb(138, 45, 59)",
+    "frame": {
+      "x": 14,
+      "y": 94,
+      "width": 362,
+      "height": 672,
+      "right": 376,
+      "bottom": 766
+    },
+    "activities": {
+      "x": 14,
+      "y": 94,
+      "width": 362,
+      "height": 361.265625,
+      "right": 376,
+      "bottom": 455.265625
+    },
+    "resources": {
+      "x": 14,
+      "y": 465.265625,
+      "width": 362,
+      "height": 163,
+      "right": 376,
+      "bottom": 628.265625
+    },
+    "topbar": {
+      "x": 166,
+      "y": 14,
+      "width": 212,
+      "height": 76,
+      "right": 378,
+      "bottom": 90
+    },
+    "horizontalOverflow": false,
+    "verticalOverflow": false,
+    "alignedLeft": true,
+    "alignedRight": true,
+    "mobileTopClearance": 4
+  },
+  "ultrawide": {
+    "viewport": [
+      3440,
+      1440
+    ],
+    "sidebarBorderRight": "0px",
+    "sidebarBackdropFilter": "blur(3px) saturate(0.9)",
+    "activeBorderLeftColor": "rgb(138, 45, 59)",
+    "frame": {
+      "x": 406,
+      "y": 874.984375,
+      "width": 1900,
+      "height": 483.015625,
+      "right": 2306,
+      "bottom": 1358
+    },
+    "activities": {
+      "x": 406,
+      "y": 874.984375,
+      "width": 1900,
+      "height": 331.015625,
+      "right": 2306,
+      "bottom": 1206
+    },
+    "resources": {
+      "x": 406,
+      "y": 1230,
+      "width": 1900,
+      "height": 128,
+      "right": 2306,
+      "bottom": 1358
+    },
+    "topbar": {
+      "x": 2785,
+      "y": 17,
+      "width": 635,
+      "height": 76,
+      "right": 3420,
+      "bottom": 93
+    },
+    "horizontalOverflow": false,
+    "verticalOverflow": false,
+    "alignedLeft": true,
+    "alignedRight": true,
+    "mobileTopClearance": 781.984375
+  }
+}

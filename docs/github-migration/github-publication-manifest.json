@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "project": "The Quiet Ledger",
+  "operation": "clean-source-github-publication",
+  "utc_stamp": "20260731T233447Z",
+  "remote": "https://github.com/Rodolfopr92/thequietledger",
+  "project_root": "/home/dl/quiet ledger browser game",
+  "external_archive": "/home/dl/quiet-ledger-local-archives/github-publish-20260731T233447Z",
+  "staged_file_count_before_manifest": 1211,
+  "externalized": {
+    "patch_backups": true,
+    "repomix_products": [
+      "repomix-products/repomix-output.md",
+      "repomix-products/repomix-output.xml"
+    ]
+  },
+  "configuration_sha256": {
+    ".gitignore": "899c69c98867db61329f8835e182e8223d3650534f1caecd38de07c8065ebb19",
+    ".gitattributes": "5c73f5178909f783382ba9e200b3d02ab3733f5fe4032bb856c563e4efac6471",
+    ".repomixignore": "8b4ec6b08263ba07fd8a2ffe0161fa4a29cb8c2db41a807990e835c5e5760c49",
+    "repomix.config.json": "316fa1f9dfca2b6a8c057861ffcb0a601aaaec815651f797e372b4897978c085"
+  },
+  "policy": {
+    "tracked_runtime_assets": "assets/",
+    "excluded_raw_art": [
+      "art-source/",
+      "art-packs/",
+      "archive/"
+    ],
+    "excluded_generated_build": "dist/",
+    "excluded_local_recovery": ".patch-backups/"
+  }
+}

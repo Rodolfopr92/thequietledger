@@ -1,0 +1,6 @@
+{
+  "id": "quiet-ledger-art-patch-vNEXT",
+  "requiresProjectVersion": "0.69",
+  "producesProjectVersion": "0.70",
+  "description": "Replace this text and place changed project files under payload/ using project-relative paths."
+}

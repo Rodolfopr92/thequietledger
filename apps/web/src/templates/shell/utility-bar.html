@@ -1,0 +1,19 @@
+<div aria-label="Quick controls" class="top-utility-bar">
+<button aria-label="Open messages, 3 unread" class="utility-button utility-messages" data-route="messages" title="Messages" type="button">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3.5 5.5h17v13h-17z"></path><path d="m4.3 6.5 7.7 6.2 7.7-6.2"></path></svg><span class="utility-count">3</span>
+</button>
+<button aria-controls="notificationsPopover" aria-expanded="false" aria-label="Open alerts" class="utility-button" id="notificationsToggle" title="Alerts" type="button">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6.8 16.8h10.4l-1.3-2V10a3.9 3.9 0 0 0-7.8 0v4.8z"></path><path d="M10.2 19a2 2 0 0 0 3.6 0"></path></svg>
+</button>
+<button aria-controls="settingsPopover" aria-expanded="false" aria-label="Open settings" class="utility-button" id="settingsToggle" title="Settings" type="button">
+<svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="3.2"></circle><path d="M12 3.3v2.1M12 18.6v2.1M3.3 12h2.1M18.6 12h2.1M5.8 5.8l1.5 1.5M16.7 16.7l1.5 1.5M18.2 5.8l-1.5 1.5M7.3 16.7l-1.5 1.5"></path></svg>
+</button>
+<div class="utility-popover utility-alerts" hidden="" id="notificationsPopover" role="status">
+<span>ALERTS</span><b>No new alerts.</b><p>Ritual and study completions will appear here.</p>
+</div>
+<div class="utility-popover utility-settings" hidden="" id="settingsPopover">
+<span>PREFERENCES</span>
+<label><b>LANGUAGE</b><select aria-label="Language" id="languageSelect"><option value="en">English</option><option value="pt-BR">Português</option><option value="es">Español</option></select></label>
+<button aria-pressed="true" class="utility-setting-row" id="sharpenToggle" title="Map rendering" type="button"><b>MAP RENDERING</b><small id="sharpenLabel">ETCHED</small></button>
+</div>
+</div>

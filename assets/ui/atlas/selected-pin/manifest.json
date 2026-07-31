@@ -1,0 +1,21 @@
+{
+  "package": "atlas-selected-pin-runtime-v1",
+  "canonicalSource": "art-source/ui/atlas/selected-pin",
+  "runtimeRoot": "assets/ui/atlas/selected-pin",
+  "formats": [
+    "lossless WebP",
+    "PNG fallback"
+  ],
+  "layers": [
+    "atlas-selected-pin-base-64x64",
+    "atlas-selected-pin-halo-96x96",
+    "atlas-selected-pin-pulse-96x96",
+    "atlas-selected-pin-locator-16x24"
+  ],
+  "integration": {
+    "css": "styles/atlas-selected-pin.css",
+    "config": "data/atlas-selected-pin-config.js",
+    "runtime": "js/atlas-selected-pin.js",
+    "selectionBridge": "js/atlas-page.js"
+  }
+}

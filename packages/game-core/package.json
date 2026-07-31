@@ -1,0 +1,7 @@
+{
+  "name": "@quiet-ledger/game-core",
+  "version": "0.91.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.js"
+}

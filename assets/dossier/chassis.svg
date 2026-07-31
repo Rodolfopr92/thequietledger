@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 2800">
+  <defs>
+    <filter id="rough" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.015 0.11" numOctaves="3" seed="37" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="9" xChannelSelector="R" yChannelSelector="B"/>
+    </filter>
+    <linearGradient id="leather" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171411"/>
+      <stop offset=".42" stop-color="#090807"/>
+      <stop offset="1" stop-color="#211a13"/>
+    </linearGradient>
+    <radialGradient id="wear" cx="50%" cy="42%" r="72%">
+      <stop offset="0" stop-color="#4a3922" stop-opacity=".16"/>
+      <stop offset=".7" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".62"/>
+    </radialGradient>
+    <pattern id="scratches" width="160" height="220" patternUnits="userSpaceOnUse">
+      <path d="M10 34L92 31M48 120l104-4M22 193l65-5" stroke="#b49761" stroke-opacity=".10" stroke-width="2"/>
+      <path d="M130 0l-8 220M35 0L28 220" stroke="#000" stroke-opacity=".32" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <rect width="2048" height="2800" rx="34" fill="url(#leather)"/>
+  <rect width="2048" height="2800" rx="34" fill="url(#scratches)"/>
+  <rect width="2048" height="2800" rx="34" fill="url(#wear)"/>
+  <g filter="url(#rough)" fill="none">
+    <rect x="34" y="34" width="1980" height="2732" rx="24" stroke="#68563a" stroke-width="9" stroke-opacity=".72"/>
+    <rect x="60" y="60" width="1928" height="2680" rx="18" stroke="#c2a36c" stroke-width="3" stroke-opacity=".52"/>
+    <rect x="82" y="82" width="1884" height="2636" rx="12" stroke="#2b2118" stroke-width="11" stroke-opacity=".82"/>
+  </g>
+  <path d="M70 248h1908M70 2460h1908" stroke="#a5854f" stroke-width="3" stroke-opacity=".42"/>
+  <path d="M102 116L356 88M1694 90l252 36M94 2674l266 31M1684 2704l258-44" stroke="#d4b071" stroke-width="4" stroke-opacity=".30"/>
+  <g fill="#000" opacity=".72">
+    <circle cx="68" cy="68" r="12"/><circle cx="1980" cy="68" r="12"/><circle cx="68" cy="2732" r="12"/><circle cx="1980" cy="2732" r="12"/>
+  </g>
+</svg>

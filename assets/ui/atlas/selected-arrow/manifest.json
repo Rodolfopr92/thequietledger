@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "assetId": "atlas-selected-arrow",
+  "theme": "selected",
+  "strategy": "static RGBA layers + CSS transform/opacity",
+  "realtimeGlb": false,
+  "decodedBytesAt2x": 3473408,
+  "decodedMiBAt2x": 3.312,
+  "files": [
+    {
+      "id": "selected-arrow-body-128x256-1x-png",
+      "path": "body/png/selected-arrow-body-128x256-1x.png",
+      "dimensions": [
+        128,
+        256
+      ],
+      "format": "png",
+      "bytes": 14465,
+      "sha256": "fffc7c202b8ea1449b7d31de1136d6283b51e57550db60dd601962c3f7dca892"
+    },
+    {
+      "id": "selected-arrow-body-128x256-1x-webp",
+      "path": "body/webp/selected-arrow-body-128x256-1x.webp",
+      "dimensions": [
+        128,
+        256
+      ],
+      "format": "webp",
+      "bytes": 11608,
+      "sha256": "ded06440bd07a14a81039e6ed184695b52781ca0d83fdbe71d3f4f341c3e22d2"
+    },
+    {
+      "id": "selected-arrow-body-256x512-2x-png",
+      "path": "body/png/selected-arrow-body-256x512-2x.png",
+      "dimensions": [
+        256,
+        512
+      ],
+      "format": "png",
+      "bytes": 40057,
+      "sha256": "f8d2b2792b286dc0989d043da0ec913fefe524ccf97efbc225656118f0c2372f"
+    },
+    {
+      "id": "selected-arrow-body-256x512-2x-webp",
+      "path": "body/webp/selected-arrow-body-256x512-2x.webp",
+      "dimensions": [
+        256,
+        512
+      ],
+      "format": "webp",
+      "bytes": 30786,
+      "sha256": "539ba7094f561d252d50adc8ada61c5485d2a2ccebd6b9708d61e6cfb1b91aa2"
+    },
+    {
+      "id": "selected-arrow-aura-192x192-1x-png",
+      "path": "effects/png/selected-arrow-aura-192x192-1x.png",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "png",
+      "bytes": 15215,
+      "sha256": "12cd8132e68a5bb6c568e7625db0b3c990213da11719f75927c911c7a575a05e"
+    },
+    {
+      "id": "selected-arrow-aura-192x192-1x-webp",
+      "path": "effects/webp/selected-arrow-aura-192x192-1x.webp",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "webp",
+      "bytes": 8022,
+      "sha256": "2404501d783258358c6de564ba309f8b2fa580f035a33277005ed3d4fb23f267"
+    },
+    {
+      "id": "selected-arrow-aura-384x384-2x-png",
+      "path": "effects/png/selected-arrow-aura-384x384-2x.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "png",
+      "bytes": 42332,
+      "sha256": "b9624cec190294b01920e4314f6038306f9a083cb50df0c71046f90b07c095c9"
+    },
+    {
+      "id": "selected-arrow-aura-384x384-2x-webp",
+      "path": "effects/webp/selected-arrow-aura-384x384-2x.webp",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "webp",
+      "bytes": 21240,
+      "sha256": "c7c90fe0404b18c3af102dd39cc0b16a5343413a53b402a0b9e6a2ee5b45766e"
+    },
+    {
+      "id": "selected-arrow-rings-192x192-1x-png",
+      "path": "effects/png/selected-arrow-rings-192x192-1x.png",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "png",
+      "bytes": 8434,
+      "sha256": "54200bd6bcea2f628da5c086473d32499d1e899fee1c691bd81f173112d787ed"
+    },
+    {
+      "id": "selected-arrow-rings-192x192-1x-webp",
+      "path": "effects/webp/selected-arrow-rings-192x192-1x.webp",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "webp",
+      "bytes": 4490,
+      "sha256": "110ebae6cb65d27bb8a424dbb7170868ffe413ce7c57f6d6ae4c2e46d2bb9f7e"
+    },
+    {
+      "id": "selected-arrow-rings-384x384-2x-png",
+      "path": "effects/png/selected-arrow-rings-384x384-2x.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "png",
+      "bytes": 14467,
+      "sha256": "c2816010ad17875c4606b1de9ab6916a82480f4262836a8af18615dd7db4e357"
+    },
+    {
+      "id": "selected-arrow-rings-384x384-2x-webp",
+      "path": "effects/webp/selected-arrow-rings-384x384-2x.webp",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "webp",
+      "bytes": 4634,
+      "sha256": "fa3f3d592c59c14351cd4d2c8aad7f94ffe85ff27a614bb6da5fbf04ad25daec"
+    },
+    {
+      "id": "selected-arrow-calibration-192x192-1x-png",
+      "path": "effects/png/selected-arrow-calibration-192x192-1x.png",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "png",
+      "bytes": 7409,
+      "sha256": "213ede298d81cb0de0fbfad67f1330039ab15d9707909d017855098749e8dac9"
+    },
+    {
+      "id": "selected-arrow-calibration-192x192-1x-webp",
+      "path": "effects/webp/selected-arrow-calibration-192x192-1x.webp",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "webp",
+      "bytes": 3282,
+      "sha256": "5b59ae3e4cbeac4797c42d32af61ddc1fbed21dd6f7bfa60bfbb8414e63a1483"
+    },
+    {
+      "id": "selected-arrow-calibration-384x384-2x-png",
+      "path": "effects/png/selected-arrow-calibration-384x384-2x.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "png",
+      "bytes": 15815,
+      "sha256": "7edecb5304fc1487e01d7da0158775e4f9b75a818ba60db707ada31ec9615f17"
+    },
+    {
+      "id": "selected-arrow-calibration-384x384-2x-webp",
+      "path": "effects/webp/selected-arrow-calibration-384x384-2x.webp",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "webp",
+      "bytes": 6450,
+      "sha256": "904400783ec831a15a549c0242c7d7a3efc8bd24ed1c495fb6b9f1d6cdda65d1"
+    },
+    {
+      "id": "selected-arrow-contact-192x192-1x-png",
+      "path": "effects/png/selected-arrow-contact-192x192-1x.png",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "png",
+      "bytes": 1555,
+      "sha256": "e734a4397bef988238ab3b4fc17a556fc2de879673a434e262007d43c99d41a0"
+    },
+    {
+      "id": "selected-arrow-contact-192x192-1x-webp",
+      "path": "effects/webp/selected-arrow-contact-192x192-1x.webp",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "webp",
+      "bytes": 982,
+      "sha256": "00de2e409d02de79c210f917fcdbab43957331239748e9f4a01c0c1b621e45f4"
+    },
+    {
+      "id": "selected-arrow-contact-384x384-2x-png",
+      "path": "effects/png/selected-arrow-contact-384x384-2x.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "png",
+      "bytes": 5065,
+      "sha256": "d8c037db6cd57287cb27dd1a57ac2fcb4bb30737736e40867e8abb0da4973eff"
+    },
+    {
+      "id": "selected-arrow-contact-384x384-2x-webp",
+      "path": "effects/webp/selected-arrow-contact-384x384-2x.webp",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "webp",
+      "bytes": 3120,
+      "sha256": "d4aa672a887c7c9a6f8313d1d294721bedbdd6e2b99e84bca91ee003746a3f6b"
+    },
+    {
+      "id": "selected-arrow-particles-192x192-1x-png",
+      "path": "effects/png/selected-arrow-particles-192x192-1x.png",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "png",
+      "bytes": 2719,
+      "sha256": "83ca7b367451760efdab0dc61a622360d36658f52662b4a16f6fd644cd735c87"
+    },
+    {
+      "id": "selected-arrow-particles-192x192-1x-webp",
+      "path": "effects/webp/selected-arrow-particles-192x192-1x.webp",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "webp",
+      "bytes": 1342,
+      "sha256": "6f74803c10e1554e7910e85787ebba2378483f2f07c1107ea43178f3c48b3785"
+    },
+    {
+      "id": "selected-arrow-particles-384x384-2x-png",
+      "path": "effects/png/selected-arrow-particles-384x384-2x.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "png",
+      "bytes": 5715,
+      "sha256": "651531ba8b5e109b6a0f59b6d641a7454342fd7d3cf5c5fd0996ba556048e6f4"
+    },
+    {
+      "id": "selected-arrow-particles-384x384-2x-webp",
+      "path": "effects/webp/selected-arrow-particles-384x384-2x.webp",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "webp",
+      "bytes": 2370,
+      "sha256": "8e2b8de691cb445ab5697a128411339e3a780c512c575fa8f48ce2d1003d9583"
+    }
+  ],
+  "bodyRevision": "v4.6-internal-spine-correction",
+  "bodyCacheRevision": "4.6"
+}

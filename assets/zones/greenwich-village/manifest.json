@@ -1,0 +1,529 @@
+{
+  "assetPack": "quiet-ledger-greenwich-village-zone-assets-v3",
+  "zoneDisplayName": "Greenwich Village",
+  "landmark": "Washington Square Park and Washington Square Arch",
+  "canonicalAtlasBinding": {
+    "zoneId": "Z02",
+    "zoneName": "University Campuses",
+    "anchorKey": "reference.nyuWashingtonSquare",
+    "coordinates": [
+      -73.9965,
+      40.7295
+    ]
+  },
+  "source": {
+    "approvedNative": "source/washington-square-approved-native.png",
+    "nativeDimensions": [
+      1535,
+      1024
+    ],
+    "productionMaster": "master/washington-square-production-master-3070x2048.png",
+    "productionMasterDimensions": [
+      3070,
+      2048
+    ],
+    "generationBasis": "High-resolution regeneration of the approved Washington Square Park scene.",
+    "replaces": "The former 567x271 concept-board crop that was being enlarged in the Atlas.",
+    "note": "Runtime 480-1440px delivery is now sourced from a genuine 1535x1024 image rather than a small extracted panel."
+  },
+  "variants": [
+    {
+      "id": "hero-2560x1080",
+      "dimensions": [
+        2560,
+        1080
+      ],
+      "aspectRatio": "21:9",
+      "focalPoint": {
+        "x": 0.7,
+        "y": 0.52
+      },
+      "intendedUse": "Atlas stage hero, cinematic headers",
+      "files": {
+        "avif": "avif/washington-square-hero-2560x1080.avif",
+        "webp": "webp/washington-square-hero-2560x1080.webp",
+        "jpg": "jpg/washington-square-hero-2560x1080.jpg"
+      }
+    },
+    {
+      "id": "hero-1920x810",
+      "dimensions": [
+        1920,
+        810
+      ],
+      "aspectRatio": "21:9",
+      "focalPoint": {
+        "x": 0.7,
+        "y": 0.52
+      },
+      "intendedUse": "Desktop cinematic hero",
+      "files": {
+        "avif": "avif/washington-square-hero-1920x810.avif",
+        "webp": "webp/washington-square-hero-1920x810.webp",
+        "jpg": "jpg/washington-square-hero-1920x810.jpg"
+      }
+    },
+    {
+      "id": "banner-1800x600",
+      "dimensions": [
+        1800,
+        600
+      ],
+      "aspectRatio": "3:1",
+      "focalPoint": {
+        "x": 0.7,
+        "y": 0.52
+      },
+      "intendedUse": "Wide release banner, zone header strip",
+      "files": {
+        "avif": "avif/washington-square-banner-1800x600.avif",
+        "webp": "webp/washington-square-banner-1800x600.webp",
+        "jpg": "jpg/washington-square-banner-1800x600.jpg"
+      }
+    },
+    {
+      "id": "banner-1200x400",
+      "dimensions": [
+        1200,
+        400
+      ],
+      "aspectRatio": "3:1",
+      "focalPoint": {
+        "x": 0.7,
+        "y": 0.52
+      },
+      "intendedUse": "Compact wide banner",
+      "files": {
+        "avif": "avif/washington-square-banner-1200x400.avif",
+        "webp": "webp/washington-square-banner-1200x400.webp",
+        "jpg": "jpg/washington-square-banner-1200x400.jpg"
+      }
+    },
+    {
+      "id": "landscape-1920x1080",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "aspectRatio": "16:9",
+      "focalPoint": {
+        "x": 0.7,
+        "y": 0.52
+      },
+      "intendedUse": "Large zone card and full-screen detail",
+      "files": {
+        "avif": "avif/washington-square-landscape-1920x1080.avif",
+        "webp": "webp/washington-square-landscape-1920x1080.webp",
+        "jpg": "jpg/washington-square-landscape-1920x1080.jpg"
+      }
+    },
+    {
+      "id": "landscape-1440x810",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "aspectRatio": "16:9",
+      "focalPoint": {
+        "x": 0.7,
+        "y": 0.52
+      },
+      "intendedUse": "High-density Atlas drawer",
+      "files": {
+        "avif": "avif/washington-square-landscape-1440x810.avif",
+        "webp": "webp/washington-square-landscape-1440x810.webp",
+        "jpg": "jpg/washington-square-landscape-1440x810.jpg"
+      }
+    },
+    {
+      "id": "landscape-960x540",
+      "dimensions": [
+        960,
+        540
+      ],
+      "aspectRatio": "16:9",
+      "focalPoint": {
+        "x": 0.7,
+        "y": 0.52
+      },
+      "intendedUse": "Atlas drawer and standard zone card",
+      "files": {
+        "avif": "avif/washington-square-landscape-960x540.avif",
+        "webp": "webp/washington-square-landscape-960x540.webp",
+        "jpg": "jpg/washington-square-landscape-960x540.jpg"
+      }
+    },
+    {
+      "id": "landscape-640x360",
+      "dimensions": [
+        640,
+        360
+      ],
+      "aspectRatio": "16:9",
+      "focalPoint": {
+        "x": 0.7,
+        "y": 0.52
+      },
+      "intendedUse": "Compact card",
+      "files": {
+        "avif": "avif/washington-square-landscape-640x360.avif",
+        "webp": "webp/washington-square-landscape-640x360.webp",
+        "jpg": "jpg/washington-square-landscape-640x360.jpg"
+      }
+    },
+    {
+      "id": "landscape-480x270",
+      "dimensions": [
+        480,
+        270
+      ],
+      "aspectRatio": "16:9",
+      "focalPoint": {
+        "x": 0.7,
+        "y": 0.52
+      },
+      "intendedUse": "Low-bandwidth drawer",
+      "files": {
+        "avif": "avif/washington-square-landscape-480x270.avif",
+        "webp": "webp/washington-square-landscape-480x270.webp",
+        "jpg": "jpg/washington-square-landscape-480x270.jpg"
+      }
+    },
+    {
+      "id": "landscape-320x180",
+      "dimensions": [
+        320,
+        180
+      ],
+      "aspectRatio": "16:9",
+      "focalPoint": {
+        "x": 0.7,
+        "y": 0.52
+      },
+      "intendedUse": "Tooltip thumbnail",
+      "files": {
+        "avif": "avif/washington-square-landscape-320x180.avif",
+        "webp": "webp/washington-square-landscape-320x180.webp",
+        "jpg": "jpg/washington-square-landscape-320x180.jpg"
+      }
+    },
+    {
+      "id": "editorial-1800x1200",
+      "dimensions": [
+        1800,
+        1200
+      ],
+      "aspectRatio": "3:2",
+      "focalPoint": {
+        "x": 0.7,
+        "y": 0.52
+      },
+      "intendedUse": "Editorial dossier spread",
+      "files": {
+        "avif": "avif/washington-square-editorial-1800x1200.avif",
+        "webp": "webp/washington-square-editorial-1800x1200.webp",
+        "jpg": "jpg/washington-square-editorial-1800x1200.jpg"
+      }
+    },
+    {
+      "id": "editorial-1200x800",
+      "dimensions": [
+        1200,
+        800
+      ],
+      "aspectRatio": "3:2",
+      "focalPoint": {
+        "x": 0.7,
+        "y": 0.52
+      },
+      "intendedUse": "Article and report illustration",
+      "files": {
+        "avif": "avif/washington-square-editorial-1200x800.avif",
+        "webp": "webp/washington-square-editorial-1200x800.webp",
+        "jpg": "jpg/washington-square-editorial-1200x800.jpg"
+      }
+    },
+    {
+      "id": "card-1600x1200",
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "aspectRatio": "4:3",
+      "focalPoint": {
+        "x": 0.7,
+        "y": 0.53
+      },
+      "intendedUse": "Desktop zone card",
+      "files": {
+        "avif": "avif/washington-square-card-1600x1200.avif",
+        "webp": "webp/washington-square-card-1600x1200.webp",
+        "jpg": "jpg/washington-square-card-1600x1200.jpg"
+      }
+    },
+    {
+      "id": "card-1200x900",
+      "dimensions": [
+        1200,
+        900
+      ],
+      "aspectRatio": "4:3",
+      "focalPoint": {
+        "x": 0.7,
+        "y": 0.53
+      },
+      "intendedUse": "Standard zone card",
+      "files": {
+        "avif": "avif/washington-square-card-1200x900.avif",
+        "webp": "webp/washington-square-card-1200x900.webp",
+        "jpg": "jpg/washington-square-card-1200x900.jpg"
+      }
+    },
+    {
+      "id": "card-800x600",
+      "dimensions": [
+        800,
+        600
+      ],
+      "aspectRatio": "4:3",
+      "focalPoint": {
+        "x": 0.7,
+        "y": 0.53
+      },
+      "intendedUse": "Compact card",
+      "files": {
+        "avif": "avif/washington-square-card-800x600.avif",
+        "webp": "webp/washington-square-card-800x600.webp",
+        "jpg": "jpg/washington-square-card-800x600.jpg"
+      }
+    },
+    {
+      "id": "card-400x300",
+      "dimensions": [
+        400,
+        300
+      ],
+      "aspectRatio": "4:3",
+      "focalPoint": {
+        "x": 0.7,
+        "y": 0.53
+      },
+      "intendedUse": "Small UI card",
+      "files": {
+        "avif": "avif/washington-square-card-400x300.avif",
+        "webp": "webp/washington-square-card-400x300.webp",
+        "jpg": "jpg/washington-square-card-400x300.jpg"
+      }
+    },
+    {
+      "id": "portrait-1200x1500",
+      "dimensions": [
+        1200,
+        1500
+      ],
+      "aspectRatio": "4:5",
+      "focalPoint": {
+        "x": 0.72,
+        "y": 0.53
+      },
+      "intendedUse": "Character-adjacent zone panel",
+      "files": {
+        "avif": "avif/washington-square-portrait-1200x1500.avif",
+        "webp": "webp/washington-square-portrait-1200x1500.webp",
+        "jpg": "jpg/washington-square-portrait-1200x1500.jpg"
+      }
+    },
+    {
+      "id": "portrait-800x1000",
+      "dimensions": [
+        800,
+        1000
+      ],
+      "aspectRatio": "4:5",
+      "focalPoint": {
+        "x": 0.72,
+        "y": 0.53
+      },
+      "intendedUse": "Tablet portrait card",
+      "files": {
+        "avif": "avif/washington-square-portrait-800x1000.avif",
+        "webp": "webp/washington-square-portrait-800x1000.webp",
+        "jpg": "jpg/washington-square-portrait-800x1000.jpg"
+      }
+    },
+    {
+      "id": "portrait-400x500",
+      "dimensions": [
+        400,
+        500
+      ],
+      "aspectRatio": "4:5",
+      "focalPoint": {
+        "x": 0.72,
+        "y": 0.53
+      },
+      "intendedUse": "Compact portrait card",
+      "files": {
+        "avif": "avif/washington-square-portrait-400x500.avif",
+        "webp": "webp/washington-square-portrait-400x500.webp",
+        "jpg": "jpg/washington-square-portrait-400x500.jpg"
+      }
+    },
+    {
+      "id": "mobile-900x1600",
+      "dimensions": [
+        900,
+        1600
+      ],
+      "aspectRatio": "9:16",
+      "focalPoint": {
+        "x": 0.72,
+        "y": 0.53
+      },
+      "intendedUse": "Mobile zone splash",
+      "files": {
+        "avif": "avif/washington-square-mobile-900x1600.avif",
+        "webp": "webp/washington-square-mobile-900x1600.webp",
+        "jpg": "jpg/washington-square-mobile-900x1600.jpg"
+      }
+    },
+    {
+      "id": "mobile-720x1280",
+      "dimensions": [
+        720,
+        1280
+      ],
+      "aspectRatio": "9:16",
+      "focalPoint": {
+        "x": 0.72,
+        "y": 0.53
+      },
+      "intendedUse": "Mobile zone splash",
+      "files": {
+        "avif": "avif/washington-square-mobile-720x1280.avif",
+        "webp": "webp/washington-square-mobile-720x1280.webp",
+        "jpg": "jpg/washington-square-mobile-720x1280.jpg"
+      }
+    },
+    {
+      "id": "square-1200x1200",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "aspectRatio": "1:1",
+      "focalPoint": {
+        "x": 0.72,
+        "y": 0.53
+      },
+      "intendedUse": "Square zone tile",
+      "files": {
+        "avif": "avif/washington-square-square-1200x1200.avif",
+        "webp": "webp/washington-square-square-1200x1200.webp",
+        "jpg": "jpg/washington-square-square-1200x1200.jpg"
+      }
+    },
+    {
+      "id": "square-800x800",
+      "dimensions": [
+        800,
+        800
+      ],
+      "aspectRatio": "1:1",
+      "focalPoint": {
+        "x": 0.72,
+        "y": 0.53
+      },
+      "intendedUse": "Square zone tile",
+      "files": {
+        "avif": "avif/washington-square-square-800x800.avif",
+        "webp": "webp/washington-square-square-800x800.webp",
+        "jpg": "jpg/washington-square-square-800x800.jpg"
+      }
+    },
+    {
+      "id": "square-512x512",
+      "dimensions": [
+        512,
+        512
+      ],
+      "aspectRatio": "1:1",
+      "focalPoint": {
+        "x": 0.72,
+        "y": 0.53
+      },
+      "intendedUse": "Map selection tile",
+      "files": {
+        "avif": "avif/washington-square-square-512x512.avif",
+        "webp": "webp/washington-square-square-512x512.webp",
+        "jpg": "jpg/washington-square-square-512x512.jpg"
+      }
+    },
+    {
+      "id": "square-256x256",
+      "dimensions": [
+        256,
+        256
+      ],
+      "aspectRatio": "1:1",
+      "focalPoint": {
+        "x": 0.72,
+        "y": 0.53
+      },
+      "intendedUse": "Small map tile",
+      "files": {
+        "avif": "avif/washington-square-square-256x256.avif",
+        "webp": "webp/washington-square-square-256x256.webp",
+        "jpg": "jpg/washington-square-square-256x256.jpg"
+      }
+    }
+  ],
+  "qualityProfile": {
+    "avifQuality": 86,
+    "webpQuality": 92,
+    "jpegQuality": 95,
+    "jpegChromaSubsampling": "4:4:4",
+    "runtimeFocalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "drawerRuntime": {
+    "purpose": "Bounded Atlas drawer illustration. Dedicated crop prevents the location art from filling the entire dossier viewport.",
+    "aspectRatio": "16:9",
+    "cropSource": "source/washington-square-approved-native.png",
+    "cropWindow": {
+      "left": 0,
+      "top": 70,
+      "width": 1535,
+      "height": 863
+    },
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "files": {
+      "avif": [
+        "avif/washington-square-drawer-640x360.avif",
+        "avif/washington-square-drawer-960x540.avif",
+        "avif/washington-square-drawer-1440x810.avif"
+      ],
+      "webp": [
+        "webp/washington-square-drawer-640x360.webp",
+        "webp/washington-square-drawer-960x540.webp",
+        "webp/washington-square-drawer-1440x810.webp"
+      ],
+      "jpeg": [
+        "jpg/washington-square-drawer-640x360.jpg",
+        "jpg/washington-square-drawer-960x540.jpg",
+        "jpg/washington-square-drawer-1440x810.jpg"
+      ]
+    },
+    "qualityProfile": {
+      "avifQuality": 91,
+      "webpQuality": 96,
+      "jpegQuality": 97,
+      "jpegChromaSubsampling": "4:4:4"
+    }
+  }
+}

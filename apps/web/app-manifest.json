@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "applicationVersion": "0.91",
+  "entryTemplate": "apps/web/index.template.html",
+  "output": "index.html",
+  "routes": [
+    {
+      "id": "home",
+      "title": "HOME",
+      "kind": "home",
+      "template": "apps/web/src/templates/pages/home.html"
+    },
+    {
+      "id": "atlas",
+      "title": "CALIBRATION ATLAS",
+      "kind": "atlas",
+      "template": "apps/web/src/templates/pages/atlas.html"
+    },
+    {
+      "id": "dossiers",
+      "title": "DOSSIERS",
+      "kind": "dossiers",
+      "template": "apps/web/src/templates/pages/dossiers.html"
+    },
+    {
+      "id": "sanctum",
+      "title": "SANCTUM",
+      "kind": "placeholder",
+      "template": "apps/web/src/templates/pages/sanctum.html"
+    },
+    {
+      "id": "grimoire",
+      "title": "GRIMOIRE",
+      "kind": "placeholder",
+      "template": "apps/web/src/templates/pages/grimoire.html"
+    },
+    {
+      "id": "operations",
+      "title": "OPERATIONS",
+      "kind": "placeholder",
+      "template": "apps/web/src/templates/pages/operations.html"
+    },
+    {
+      "id": "factions",
+      "title": "FACTIONS",
+      "kind": "placeholder",
+      "template": "apps/web/src/templates/pages/factions.html"
+    },
+    {
+      "id": "market",
+      "title": "MARKET",
+      "kind": "placeholder",
+      "template": "apps/web/src/templates/pages/market.html"
+    },
+    {
+      "id": "messages",
+      "title": "MESSAGES",
+      "kind": "placeholder",
+      "template": "apps/web/src/templates/pages/messages.html"
+    },
+    {
+      "id": "rankings",
+      "title": "RANKINGS",
+      "kind": "placeholder",
+      "template": "apps/web/src/templates/pages/rankings.html"
+    }
+  ],
+  "shellFragments": [
+    {
+      "id": "site-background",
+      "template": "apps/web/src/templates/shell/site-background.html"
+    },
+    {
+      "id": "sidebar",
+      "template": "apps/web/src/templates/shell/sidebar.html"
+    },
+    {
+      "id": "mobile-menu",
+      "template": "apps/web/src/templates/shell/mobile-menu.html"
+    },
+    {
+      "id": "utility-bar",
+      "template": "apps/web/src/templates/shell/utility-bar.html"
+    },
+    {
+      "id": "mobile-navigation",
+      "template": "apps/web/src/templates/shell/mobile-navigation.html"
+    }
+  ],
+  "runtimeModules": [
+    "i18n.js",
+    "data/build-info.js",
+    "data/app-route-registry.js",
+    "js/app/event-bus.js",
+    "js/app/route-lifecycle.js",
+    "js/app/runtime-transport.js",
+    "js/config.js",
+    "data/atlas-canon.js",
+    "data/map-foundation-data.js",
+    "js/map-style.js",
+    "js/map-layers.js",
+    "js/compass.js",
+    "data/character-card-schema.js",
+    "js/map-runtime.js",
+    "data/zone-navigation.js",
+    "data/zone-art-registry.js",
+    "data/runtime-services-config.js",
+    "js/api/contracts.js",
+    "js/api/api-client.js",
+    "js/repositories/local-storage-repository.js",
+    "js/repositories/local-atlas-repository.js",
+    "js/repositories/local-character-repository.js",
+    "js/repositories/local-save-repository.js",
+    "js/repositories/local-news-repository.js",
+    "js/repositories/http-repositories.js",
+    "js/services/atlas-service.js",
+    "js/services/character-service.js",
+    "js/services/save-service.js",
+    "js/services/news-service.js",
+    "js/services/service-container.js",
+    "data/atlas-selected-pin-config.js",
+    "js/atlas-selected-pin.js",
+    "data/atlas-control-config.js",
+    "js/atlas-controls.js",
+    "data/atlas-experience-config.js",
+    "js/atlas-experience.js",
+    "js/atlas-page.js",
+    "js/character-card.js",
+    "js/resource-hud.js",
+    "js/shell.js"
+  ],
+  "styleFiles": [
+    "styles/tokens.css",
+    "styles/shell.css",
+    "styles/resource-hud.css",
+    "styles/home.css",
+    "styles/atlas-page.css",
+    "styles/atlas-selected-pin.css",
+    "styles/dossier-card.css",
+    "styles/map.css",
+    "styles/ornament.css",
+    "styles/responsive.css",
+    "styles/atlas-controls.css",
+    "styles/atlas-experience.css"
+  ],
+  "externalScripts": [
+    "https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js"
+  ],
+  "transport": {
+    "default": "local",
+    "httpQuery": "?transport=http&api=http://127.0.0.1:8787/api"
+  },
+  "visualPolicy": {
+    "approvedGlobalBackgroundRoot": "assets/backgrounds/new-york/",
+    "allowRouteSpecificBackgrounds": false,
+    "atlasUsesInteractiveMapSurface": true
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 3,
+  "assetId": "atlas-selected-arrow",
+  "theme": "compass-gold",
+  "bodyRevision": "v4.6",
+  "materialRevision": "compass-gold-v2-complete-body",
+  "strategy": "static RGBA layers + CSS transform/opacity",
+  "realtimeGlb": false,
+  "palette": {
+    "emissionRgb": [
+      177,
+      145,
+      91
+    ],
+    "auraRgb": [
+      156,
+      126,
+      78
+    ],
+    "highlightRgb": [
+      221,
+      204,
+      163
+    ],
+    "bodyRampRgb": [
+      [
+        31,
+        27,
+        21
+      ],
+      [
+        73,
+        58,
+        34
+      ],
+      [
+        126,
+        98,
+        53
+      ],
+      [
+        177,
+        145,
+        91
+      ],
+      [
+        221,
+        204,
+        163
+      ]
+    ]
+  },
+  "bodyTransformStats": {
+    "sourceOxbloodPixels": 115460,
+    "convertedPixels": 115460,
+    "residualCleanupPixels": 0,
+    "convertedFraction": 1.0,
+    "postScaleResidualCleanupPixels": 180
+  },
+  "decodedBytesAt2x": 3473408,
+  "decodedMiBAt2x": 3.312,
+  "files": [
+    {
+      "id": "selected-arrow-body-128x256-1x-png",
+      "path": "body/png/selected-arrow-body-128x256-1x.png",
+      "dimensions": [
+        128,
+        256
+      ],
+      "format": "png",
+      "bytes": 13940,
+      "sha256": "d12b4651f69745f6be49bfb7bebcec81382eca06e93a012fbd8d1496eef63cc9"
+    },
+    {
+      "id": "selected-arrow-body-128x256-1x-webp",
+      "path": "body/webp/selected-arrow-body-128x256-1x.webp",
+      "dimensions": [
+        128,
+        256
+      ],
+      "format": "webp",
+      "bytes": 11000,
+      "sha256": "f34545b64dafc26bd31d8dd06bb564291f1264929f4827df6845839af62c7b41"
+    },
+    {
+      "id": "selected-arrow-body-256x512-2x-png",
+      "path": "body/png/selected-arrow-body-256x512-2x.png",
+      "dimensions": [
+        256,
+        512
+      ],
+      "format": "png",
+      "bytes": 38721,
+      "sha256": "d02f0436be27ea074b1456af5bd4cae9041cc72da1826cc7e112ef04aba2184b"
+    },
+    {
+      "id": "selected-arrow-body-256x512-2x-webp",
+      "path": "body/webp/selected-arrow-body-256x512-2x.webp",
+      "dimensions": [
+        256,
+        512
+      ],
+      "format": "webp",
+      "bytes": 28824,
+      "sha256": "071024b12e6a9b4986d42e9293c3c27dfbaf9fe040ecebf5ce84d984ed475ae0"
+    },
+    {
+      "id": "selected-arrow-aura-192x192-1x-png",
+      "path": "effects/png/selected-arrow-aura-192x192-1x.png",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "png",
+      "bytes": 17154,
+      "sha256": "b0650cea37ddd32010d9decbbc91985318a4235b208c1281ef2f72450af9fa8f"
+    },
+    {
+      "id": "selected-arrow-aura-192x192-1x-webp",
+      "path": "effects/webp/selected-arrow-aura-192x192-1x.webp",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "webp",
+      "bytes": 9642,
+      "sha256": "941156683fc9544ee937e0e60098d7d77b0e2b65004b3be9ed6259b7c47ba938"
+    },
+    {
+      "id": "selected-arrow-aura-384x384-2x-png",
+      "path": "effects/png/selected-arrow-aura-384x384-2x.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "png",
+      "bytes": 51076,
+      "sha256": "47975578ae20231ef6ec0b741406951bc5ff33c38a8e41c2f3a16372a70f8c47"
+    },
+    {
+      "id": "selected-arrow-aura-384x384-2x-webp",
+      "path": "effects/webp/selected-arrow-aura-384x384-2x.webp",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "webp",
+      "bytes": 27196,
+      "sha256": "65afd20a9fb7164e452c55174a282ad4d8641c03408fca70685db2f4370ae471"
+    },
+    {
+      "id": "selected-arrow-rings-192x192-1x-png",
+      "path": "effects/png/selected-arrow-rings-192x192-1x.png",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "png",
+      "bytes": 8671,
+      "sha256": "a226e366c4ab3eaedf9767de0ebab08025a40e28699a718f548a9b38f866aeb8"
+    },
+    {
+      "id": "selected-arrow-rings-192x192-1x-webp",
+      "path": "effects/webp/selected-arrow-rings-192x192-1x.webp",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "webp",
+      "bytes": 4522,
+      "sha256": "3cca58a4aba35efe0dbeeb82109460cf027713b2a854443a7d23ff2e7967fb80"
+    },
+    {
+      "id": "selected-arrow-rings-384x384-2x-png",
+      "path": "effects/png/selected-arrow-rings-384x384-2x.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "png",
+      "bytes": 14392,
+      "sha256": "1e935ee17e707c4253d16e64dadbc1efd79c933dfc2c43b17d8a5e45279600f6"
+    },
+    {
+      "id": "selected-arrow-rings-384x384-2x-webp",
+      "path": "effects/webp/selected-arrow-rings-384x384-2x.webp",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "webp",
+      "bytes": 4764,
+      "sha256": "e4178d3ac6fc44a007d510dccc4f0b935be387697b67f2c44d558256546813ae"
+    },
+    {
+      "id": "selected-arrow-calibration-192x192-1x-png",
+      "path": "effects/png/selected-arrow-calibration-192x192-1x.png",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "png",
+      "bytes": 7866,
+      "sha256": "e5f8e631900cb9a29c6a3ace3f8e291845a62fdc0a86738e663afc6779280d4d"
+    },
+    {
+      "id": "selected-arrow-calibration-192x192-1x-webp",
+      "path": "effects/webp/selected-arrow-calibration-192x192-1x.webp",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "webp",
+      "bytes": 3386,
+      "sha256": "2b7c07d1da0b44f93fa7449a54649adb8a5afe8779694fc1f0cff86a1eab93e2"
+    },
+    {
+      "id": "selected-arrow-calibration-384x384-2x-png",
+      "path": "effects/png/selected-arrow-calibration-384x384-2x.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "png",
+      "bytes": 17065,
+      "sha256": "f2f6efa1d88d264ed0a1e9b9f360cf8ab7357cd98c3e28a623a59fa0700bc80b"
+    },
+    {
+      "id": "selected-arrow-calibration-384x384-2x-webp",
+      "path": "effects/webp/selected-arrow-calibration-384x384-2x.webp",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "webp",
+      "bytes": 6568,
+      "sha256": "5fffbde3445fe1d2f39fe7720281436b677b6560b246543b5c147ec234fa289f"
+    },
+    {
+      "id": "selected-arrow-contact-192x192-1x-png",
+      "path": "effects/png/selected-arrow-contact-192x192-1x.png",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "png",
+      "bytes": 1741,
+      "sha256": "d1ffffd9d554f579bd962a12002b3496ae71552bcd7c2b799e5f10564bb32dbf"
+    },
+    {
+      "id": "selected-arrow-contact-192x192-1x-webp",
+      "path": "effects/webp/selected-arrow-contact-192x192-1x.webp",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "webp",
+      "bytes": 1170,
+      "sha256": "a0495a8010e18a3d891ae56b0fff39d46371143871b2a134019bde5237105cc6"
+    },
+    {
+      "id": "selected-arrow-contact-384x384-2x-png",
+      "path": "effects/png/selected-arrow-contact-384x384-2x.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "png",
+      "bytes": 5847,
+      "sha256": "25c63d179799158fe769f73011e0112114876666cc934be91dba6ba8c86d9fb7"
+    },
+    {
+      "id": "selected-arrow-contact-384x384-2x-webp",
+      "path": "effects/webp/selected-arrow-contact-384x384-2x.webp",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "webp",
+      "bytes": 3754,
+      "sha256": "ed15f8fc7d1964e5c4b8f16928c3663b707760327c03df991ca3255e9f6399d4"
+    },
+    {
+      "id": "selected-arrow-particles-192x192-1x-png",
+      "path": "effects/png/selected-arrow-particles-192x192-1x.png",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "png",
+      "bytes": 2989,
+      "sha256": "9059bd915236d030f6dd7d238ac3f55bba3e21a41b4ffab5897b3dfcf5e0ab08"
+    },
+    {
+      "id": "selected-arrow-particles-192x192-1x-webp",
+      "path": "effects/webp/selected-arrow-particles-192x192-1x.webp",
+      "dimensions": [
+        192,
+        192
+      ],
+      "format": "webp",
+      "bytes": 1356,
+      "sha256": "95501cce8b7e60505377c8ea0542cd848468f949bb1066fe35fea51722d15e25"
+    },
+    {
+      "id": "selected-arrow-particles-384x384-2x-png",
+      "path": "effects/png/selected-arrow-particles-384x384-2x.png",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "png",
+      "bytes": 6090,
+      "sha256": "f6acebd8e6eaf525a3130ebb1749634067fece65006fa0d0afe1c651b27100ca"
+    },
+    {
+      "id": "selected-arrow-particles-384x384-2x-webp",
+      "path": "effects/webp/selected-arrow-particles-384x384-2x.webp",
+      "dimensions": [
+        384,
+        384
+      ],
+      "format": "webp",
+      "bytes": 2390,
+      "sha256": "f7c97148d5b83493e77362a8d0d0406a0cbe87dca0ef1106e5269692fd6a682e"
+    }
+  ]
+}

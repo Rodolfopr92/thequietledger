@@ -1,0 +1,16 @@
+{
+  "name": "@quiet-ledger/api",
+  "version": "0.91.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@quiet-ledger/canon": "0.91.0",
+    "@quiet-ledger/contracts": "0.91.0",
+    "@quiet-ledger/game-core": "0.91.0",
+    "@quiet-ledger/validation": "0.91.0"
+  }
+}

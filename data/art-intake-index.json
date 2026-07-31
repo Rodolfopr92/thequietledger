@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "intakes": [
+    {
+      "intakeId": "quiet-ledger-art-batch-2026-07-28",
+      "patchId": "quiet-ledger-art-intake-2026-07-28-v1",
+      "appliedAtUtc": "2026-07-28T19:11:16.436Z",
+      "projectVersionObserved": "0.91",
+      "archivePath": "art-packs/imported/quiet-ledger-art-batch-2026-07-28.zip",
+      "archiveSha256": "26accf674fbececbbf44b21e518f9ef5736e4d0cc61f7d66e9c4be46cbabc832",
+      "registryPath": "data/art-intakes/quiet-ledger-art-batch-2026-07-28.json",
+      "validationPath": "data/art-intake-validations/quiet-ledger-art-batch-2026-07-28.json",
+      "entryCount": 28,
+      "normalizedUniqueFileCount": 27,
+      "duplicateAliasCount": 1,
+      "runtimeBindingStatus": "not-bound-by-this-intake"
+    }
+  ]
+}

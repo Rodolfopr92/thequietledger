@@ -1,0 +1,649 @@
+{
+  "version": "1.1",
+  "source": {
+    "file": "source/approved-compass-reference.png",
+    "dimensions": [
+      1080,
+      1080
+    ]
+  },
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5,
+    "pixel": [
+      540,
+      540
+    ]
+  },
+  "layers": {
+    "dial": {
+      "files": {
+        "native": "master/compass-dial-1080.png",
+        "master_2048": "master/compass-dial-2048.png",
+        "png": {
+          "128": "png/compass-dial-128.png",
+          "256": "png/compass-dial-256.png",
+          "512": "png/compass-dial-512.png",
+          "1024": "png/compass-dial-1024.png"
+        },
+        "webp": {
+          "128": "webp/compass-dial-128.webp",
+          "256": "webp/compass-dial-256.webp",
+          "512": "webp/compass-dial-512.webp",
+          "1024": "webp/compass-dial-1024.webp"
+        }
+      },
+      "transparent": true,
+      "validation": {
+        "master/compass-dial-1080.png": {
+          "dimensions": [
+            1080,
+            1080
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 1671413,
+          "sha256": "2650860d1ea7cdb80342e10cb776a9bd4455954085f6878e259cbfa87efb5d99"
+        },
+        "master/compass-dial-2048.png": {
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 1557153,
+          "sha256": "cd81e512ecc86b29f7da79a893b8ee2c5d05a3325334d527933020522109885e"
+        },
+        "png/compass-dial-128.png": {
+          "dimensions": [
+            128,
+            128
+          ],
+          "alpha_min": 0,
+          "alpha_max": 229,
+          "bytes": 22730,
+          "sha256": "ff73690cfff4bca1ad6b919afd2d3fd163094e16c985f2dd62e1765f7b1f538e"
+        },
+        "png/compass-dial-256.png": {
+          "dimensions": [
+            256,
+            256
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 65249,
+          "sha256": "35d8344761c10b374586ba2e31be69fb05dac7eb753ef238bf5862d60676fad9"
+        },
+        "png/compass-dial-512.png": {
+          "dimensions": [
+            512,
+            512
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 177681,
+          "sha256": "8a1baf6a1ebd133ae6479fc483ad706a1fb8113a122df8f53f164d013c3864fa"
+        },
+        "png/compass-dial-1024.png": {
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 499480,
+          "sha256": "e8a7721f8da4027d7009f05770e8dcde4a9189d72508a56a3997a6a15db4bdef"
+        },
+        "webp/compass-dial-128.webp": {
+          "dimensions": [
+            128,
+            128
+          ],
+          "alpha_min": 0,
+          "alpha_max": 229,
+          "bytes": 12910,
+          "sha256": "a97ab522ac9cad46446a875cebb6c117eb7f922a806c55d08fe31c048d6abcfd"
+        },
+        "webp/compass-dial-256.webp": {
+          "dimensions": [
+            256,
+            256
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 36810,
+          "sha256": "8df1d44fb5216f44e9fcb1b0aa71b4b6ebdf9ba6fcbd8df34c78fa4f29278079"
+        },
+        "webp/compass-dial-512.webp": {
+          "dimensions": [
+            512,
+            512
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 101618,
+          "sha256": "990c9ba8b0ae7993b9da790a2265d9a88bcae205dbb067f2058b1cf80a3f84c2"
+        },
+        "webp/compass-dial-1024.webp": {
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 293806,
+          "sha256": "2ad2db69a36ddab187fae47b68685776210e8820610cf79c80f0d22b727c9001"
+        }
+      }
+    },
+    "rotor": {
+      "files": {
+        "native": "master/compass-rotor-1080.png",
+        "master_2048": "master/compass-rotor-2048.png",
+        "png": {
+          "128": "png/compass-rotor-128.png",
+          "256": "png/compass-rotor-256.png",
+          "512": "png/compass-rotor-512.png",
+          "1024": "png/compass-rotor-1024.png"
+        },
+        "webp": {
+          "128": "webp/compass-rotor-128.webp",
+          "256": "webp/compass-rotor-256.webp",
+          "512": "webp/compass-rotor-512.webp",
+          "1024": "webp/compass-rotor-1024.webp"
+        }
+      },
+      "transparent": true,
+      "validation": {
+        "master/compass-rotor-1080.png": {
+          "dimensions": [
+            1080,
+            1080
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 1636772,
+          "sha256": "9bde23217206d59576bb61c30dc2bed1c9dd479e761cc8dd184bd7b8f11486d5"
+        },
+        "master/compass-rotor-2048.png": {
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 853612,
+          "sha256": "bd32411ba60bdc4c3ca68f000750cdf049dbe5d29d7ef8891d9534a13f544058"
+        },
+        "png/compass-rotor-128.png": {
+          "dimensions": [
+            128,
+            128
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 8183,
+          "sha256": "5d5437a4fbebd7ae7ad1955ac34a2f61a8b1430d6dd8b3f0a6a845b49daea639"
+        },
+        "png/compass-rotor-256.png": {
+          "dimensions": [
+            256,
+            256
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 24263,
+          "sha256": "f282d5f6cf88b2c433725cc7152a1a19f17d9b2ed38950ae0c29c88ed768608e"
+        },
+        "png/compass-rotor-512.png": {
+          "dimensions": [
+            512,
+            512
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 78219,
+          "sha256": "3076d45b66c4c736d4ce61982194436098a7ac36dbb27d96802b86b04d48e8f2"
+        },
+        "png/compass-rotor-1024.png": {
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 252522,
+          "sha256": "58593b1bff044a2567d4534a4ab396916486b008052b313a063cb71ad12f5a17"
+        },
+        "webp/compass-rotor-128.webp": {
+          "dimensions": [
+            128,
+            128
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 6360,
+          "sha256": "9342d609d20f70be58b86f8ca174de2c4a4fe90698ea54d09e9793160d039a55"
+        },
+        "webp/compass-rotor-256.webp": {
+          "dimensions": [
+            256,
+            256
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 20080,
+          "sha256": "7fd60e35125dd567da236efa02527311c0c1c2e1c3e1f736ce7d12ca61ccc0ee"
+        },
+        "webp/compass-rotor-512.webp": {
+          "dimensions": [
+            512,
+            512
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 59524,
+          "sha256": "f6cc5c693b6b4d60073f6f519908270ccd0db20a51532e5448a169b9299c8eda"
+        },
+        "webp/compass-rotor-1024.webp": {
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 180586,
+          "sha256": "40b215a243b0e665e0e10088d06cc385ad8fc911382cbd30a8d7caefaf07fb51"
+        }
+      }
+    },
+    "hub": {
+      "files": {
+        "native": "master/compass-hub-1080.png",
+        "master_2048": "master/compass-hub-2048.png",
+        "png": {
+          "128": "png/compass-hub-128.png",
+          "256": "png/compass-hub-256.png",
+          "512": "png/compass-hub-512.png",
+          "1024": "png/compass-hub-1024.png"
+        },
+        "webp": {
+          "128": "webp/compass-hub-128.webp",
+          "256": "webp/compass-hub-256.webp",
+          "512": "webp/compass-hub-512.webp",
+          "1024": "webp/compass-hub-1024.webp"
+        }
+      },
+      "transparent": true,
+      "validation": {
+        "master/compass-hub-1080.png": {
+          "dimensions": [
+            1080,
+            1080
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 1590140,
+          "sha256": "bc8951f26e44d6e1e761dbf8c2e87eb319e4675ee4dd2e6dddb23a0077f83dab"
+        },
+        "master/compass-hub-2048.png": {
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 158254,
+          "sha256": "6a9b7747fbb90203e2abcc6632d2eaddbaaf351a96f8df19aa1a3a88f168012a"
+        },
+        "png/compass-hub-128.png": {
+          "dimensions": [
+            128,
+            128
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 1733,
+          "sha256": "34a03ef8a8ed8920c7dfd19f223d63cfd16e401efe08d7074f0c102f70201460"
+        },
+        "png/compass-hub-256.png": {
+          "dimensions": [
+            256,
+            256
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 5223,
+          "sha256": "c9f8bc218857a462b63530395a465ff3efd78381f91b19cc57d2f86b984532d8"
+        },
+        "png/compass-hub-512.png": {
+          "dimensions": [
+            512,
+            512
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 15566,
+          "sha256": "1fad7089ed7a823159180c71ca38aa03682b32f048b26f91154ae8b58b583213"
+        },
+        "png/compass-hub-1024.png": {
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 47984,
+          "sha256": "262300a748de4e55753f988bbdd5a488fda44b0091dbe85c2fb1e8a0672321de"
+        },
+        "webp/compass-hub-128.webp": {
+          "dimensions": [
+            128,
+            128
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 1236,
+          "sha256": "1cd287e9524c2d880d792a363f28b483d1e65eecd01005134d40685f1cf32c6e"
+        },
+        "webp/compass-hub-256.webp": {
+          "dimensions": [
+            256,
+            256
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 3448,
+          "sha256": "c9e771b5ddb93b760c7111cc8475c4d28d52b2926debffd40679660fc8773fa5"
+        },
+        "webp/compass-hub-512.webp": {
+          "dimensions": [
+            512,
+            512
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 10266,
+          "sha256": "82a485263bf0e737b94c25eaad959391f31fb2c888fe79b0cc54a13fe595d9d5"
+        },
+        "webp/compass-hub-1024.webp": {
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 31690,
+          "sha256": "90a92fba343e76995d9de5a8a5d27e365b56b5e0246bbeb09b6c6a88d41da084"
+        }
+      }
+    },
+    "glow": {
+      "files": {
+        "native": "master/compass-glow-1080.png",
+        "master_2048": "master/compass-glow-2048.png",
+        "png": {
+          "128": "png/compass-glow-128.png",
+          "256": "png/compass-glow-256.png",
+          "512": "png/compass-glow-512.png",
+          "1024": "png/compass-glow-1024.png"
+        },
+        "webp": {
+          "128": "webp/compass-glow-128.webp",
+          "256": "webp/compass-glow-256.webp",
+          "512": "webp/compass-glow-512.webp",
+          "1024": "webp/compass-glow-1024.webp"
+        }
+      },
+      "transparent": true,
+      "validation": {
+        "master/compass-glow-1080.png": {
+          "dimensions": [
+            1080,
+            1080
+          ],
+          "alpha_min": 0,
+          "alpha_max": 169,
+          "bytes": 53095,
+          "sha256": "3d1b81061228de9231b70b044b2d061cc2255854a1702e01f8b5f67d8e7f1c9d"
+        },
+        "master/compass-glow-2048.png": {
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "alpha_min": 0,
+          "alpha_max": 169,
+          "bytes": 358978,
+          "sha256": "a7a8c54156f9483b8f85279e3c7597ae619a7ca0c7ac79ab4c641f3e48633df2"
+        },
+        "png/compass-glow-128.png": {
+          "dimensions": [
+            128,
+            128
+          ],
+          "alpha_min": 0,
+          "alpha_max": 131,
+          "bytes": 2461,
+          "sha256": "216883fa3aa2a7c49a5da18d5e767f4aa9d821b85275dc4feb5ba8bb363e88e9"
+        },
+        "png/compass-glow-256.png": {
+          "dimensions": [
+            256,
+            256
+          ],
+          "alpha_min": 0,
+          "alpha_max": 131,
+          "bytes": 7750,
+          "sha256": "631108ab64e314aacf11e6bafec30399b747f878690da794f0ed51cfe950083c"
+        },
+        "png/compass-glow-512.png": {
+          "dimensions": [
+            512,
+            512
+          ],
+          "alpha_min": 0,
+          "alpha_max": 131,
+          "bytes": 25314,
+          "sha256": "6ad60decdebde6c0998ffa0efdd64dcd8d72792a8e4c1d491fc305ebda1bf7a8"
+        },
+        "png/compass-glow-1024.png": {
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "alpha_min": 0,
+          "alpha_max": 131,
+          "bytes": 64851,
+          "sha256": "132e67f2bd57bcd10f408c6e89c30aa120d9d05c7a208b6124d4618e348d2c2d"
+        },
+        "webp/compass-glow-128.webp": {
+          "dimensions": [
+            128,
+            128
+          ],
+          "alpha_min": 0,
+          "alpha_max": 131,
+          "bytes": 1556,
+          "sha256": "eca6bfe5f12e9d197705367bf8d243578f6be830d9c29cbdfd29088c7011c42d"
+        },
+        "webp/compass-glow-256.webp": {
+          "dimensions": [
+            256,
+            256
+          ],
+          "alpha_min": 0,
+          "alpha_max": 131,
+          "bytes": 4628,
+          "sha256": "dd18fe8314984f1f6716db9c557b97f17bcdaa04a701e66519968f8307cf48d2"
+        },
+        "webp/compass-glow-512.webp": {
+          "dimensions": [
+            512,
+            512
+          ],
+          "alpha_min": 0,
+          "alpha_max": 131,
+          "bytes": 15246,
+          "sha256": "5d1e14eecaa2ce0a7108c2c367d12a6e42d3f420460ba6b0805f428d19445058"
+        },
+        "webp/compass-glow-1024.webp": {
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "alpha_min": 0,
+          "alpha_max": 131,
+          "bytes": 43460,
+          "sha256": "27a9adad8ac4aec17f4d295c9bc70a7a6374853944a7dbc5ab7c7fd363b3f5b7"
+        }
+      }
+    },
+    "composite": {
+      "files": {
+        "native": "master/compass-composite-1080.png",
+        "master_2048": "master/compass-composite-2048.png",
+        "png": {
+          "128": "png/compass-composite-128.png",
+          "256": "png/compass-composite-256.png",
+          "512": "png/compass-composite-512.png",
+          "1024": "png/compass-composite-1024.png"
+        },
+        "webp": {
+          "128": "webp/compass-composite-128.webp",
+          "256": "webp/compass-composite-256.webp",
+          "512": "webp/compass-composite-512.webp",
+          "1024": "webp/compass-composite-1024.webp"
+        }
+      },
+      "transparent": true,
+      "validation": {
+        "master/compass-composite-1080.png": {
+          "dimensions": [
+            1080,
+            1080
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 552358,
+          "sha256": "cba85da01dc9a29f3195bbcff53ee6e3b6669b2b5a1aab95d9561b8f31c52791"
+        },
+        "master/compass-composite-2048.png": {
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 2292161,
+          "sha256": "2138cb39cb8d5d9bde6759f197a4eeac8206df1b557a22b82b0c651b45cc020d"
+        },
+        "png/compass-composite-128.png": {
+          "dimensions": [
+            128,
+            128
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 27393,
+          "sha256": "78bc17be379f43fd23940fe216a2ec652aaae2fb4cbdd05ffe93ba82877dd6aa"
+        },
+        "png/compass-composite-256.png": {
+          "dimensions": [
+            256,
+            256
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 85280,
+          "sha256": "1960a6f7bffb7357055f77fcc51298c6183443937c3c3a3334cc9db8a62adde3"
+        },
+        "png/compass-composite-512.png": {
+          "dimensions": [
+            512,
+            512
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 249030,
+          "sha256": "aad27345fc9b16e1b5e4738b795c2b48e204cca23efa511664b89b91dde7c051"
+        },
+        "png/compass-composite-1024.png": {
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 720555,
+          "sha256": "d80c1aa060be30831a5cdd9d60dcb85f0a89f88d7eda9f4a8cbedf92178d5d6e"
+        },
+        "webp/compass-composite-128.webp": {
+          "dimensions": [
+            128,
+            128
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 18544,
+          "sha256": "abbf03ad561a4205fe1478e47de021cf747b41d638b6cb491f7c6f9fa55c3a67"
+        },
+        "webp/compass-composite-256.webp": {
+          "dimensions": [
+            256,
+            256
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 56978,
+          "sha256": "8b1f53e0f03cb18abcf207b22064b9a7246e02fc1f99ea91c25001a0869fa1df"
+        },
+        "webp/compass-composite-512.webp": {
+          "dimensions": [
+            512,
+            512
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 168548,
+          "sha256": "98fdf93df4f00511fc40fde17de8f6d75ffed1806314314871d30f5f3c1bd296"
+        },
+        "webp/compass-composite-1024.webp": {
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "alpha_min": 0,
+          "alpha_max": 255,
+          "bytes": 526818,
+          "sha256": "d92787e75161101697a267e4dd13cb66c8260ee6a61612b99a914c90a37bbcc2"
+        }
+      }
+    }
+  },
+  "runtime_sizes": [
+    128,
+    256,
+    512,
+    1024
+  ],
+  "animation": {
+    "static": [
+      "dial",
+      "hub"
+    ],
+    "moving": [
+      "rotor",
+      "glow"
+    ],
+    "reduced_motion": "composite",
+    "recommended_rotation": "bearing plus reactive inertia, usually within \u00b14 degrees when the map is north-locked"
+  },
+  "directionalTreatment": {
+    "primaryNeedle": "north",
+    "primaryColour": "oxblood red",
+    "secondaryPoints": "antique brass and graphite",
+    "glow": "north-only with restrained central bearing"
+  }
+}

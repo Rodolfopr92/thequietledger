@@ -1,0 +1,1007 @@
+<!-- GENERATED FILE. Edit apps/web/index.template.html and fragment sources, then run node tools/build-app.mjs. -->
+<!doctype html>
+<html dir="ltr" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="#070a0e" name="theme-color"/>
+<meta content="A modern occult browser RPG prototype set in New York in 2018, built around a persistent Atlas, data-driven dossiers, and a backend-ready modular application architecture." name="description"/>
+<title>The Quiet Ledger · Browser Game v0.91</title>
+<link as="image" href="assets/backgrounds/new-york/webp/super-ultrawide-5120x1440.webp" media="(min-width: 4097px) and (min-aspect-ratio: 3/1)" rel="preload" type="image/webp"/>
+<link as="image" href="assets/backgrounds/new-york/avif/super-ultrawide-3840x1080.avif" media="(min-width: 1181px) and (max-width: 4096px) and (min-aspect-ratio: 3/1)" rel="preload" type="image/avif"/>
+<link as="image" href="assets/backgrounds/new-york/webp/ultrawide-3840x1600.webp" media="(min-width: 3600px) and (min-aspect-ratio: 2/1) and (max-aspect-ratio: 299/100)" rel="preload" type="image/webp"/>
+<link as="image" href="assets/backgrounds/new-york/avif/ultrawide-3440x1440.avif" media="(min-width: 1181px) and (max-width: 3599px) and (min-aspect-ratio: 2/1)" rel="preload" type="image/avif"/>
+<link as="image" href="assets/backgrounds/new-york/avif/desktop-3840x2160.avif" media="(min-width: 2561px) and (max-aspect-ratio: 199/100)" rel="preload" type="image/avif"/>
+<link as="image" href="assets/backgrounds/new-york/avif/desktop-1920x1080.avif" media="(min-width: 1181px) and (max-width: 2560px) and (max-aspect-ratio: 199/100) and (min-aspect-ratio: 161/100)" rel="preload" type="image/avif"/>
+<link as="image" href="assets/backgrounds/new-york/avif/laptop-1920x1200.avif" media="(min-width: 1181px) and (max-aspect-ratio: 16/10)" rel="preload" type="image/avif"/>
+<link as="image" href="assets/backgrounds/new-york/avif/tablet-landscape-1366x1024.avif" media="(min-width: 601px) and (max-width: 1180px) and (orientation: landscape)" rel="preload" type="image/avif"/>
+<link as="image" href="assets/backgrounds/new-york/avif/tablet-portrait-1536x2048.avif" media="(min-width: 601px) and (max-width: 1180px) and (orientation: portrait)" rel="preload" type="image/avif"/>
+<link as="image" href="assets/backgrounds/new-york/avif/mobile-tall-1080x2340.avif" media="(max-width: 600px) and (orientation: portrait) and (max-aspect-ratio: 1/2)" rel="preload" type="image/avif"/>
+<link as="image" href="assets/backgrounds/new-york/avif/mobile-portrait-1080x1920.avif" media="(max-width: 600px) and (orientation: portrait) and (min-aspect-ratio: 1/2)" rel="preload" type="image/avif"/>
+<link as="image" fetchpriority="high" href="assets/compass/webp/compass-dial-256.webp" rel="preload" type="image/webp"/>
+<link as="image" fetchpriority="high" href="assets/compass/webp/compass-glow-256.webp" rel="preload" type="image/webp"/>
+<link as="image" fetchpriority="high" href="assets/compass/webp/compass-rotor-256.webp" rel="preload" type="image/webp"/>
+<link as="image" fetchpriority="high" href="assets/compass/webp/compass-hub-256.webp" rel="preload" type="image/webp"/>
+<link crossorigin="" href="https://tiles.openfreemap.org" rel="preconnect"/>
+<link crossorigin="" href="https://unpkg.com" rel="preconnect"/>
+<link crossorigin="" href="https://coast.noaa.gov" rel="preconnect"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Marcellus+SC&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" rel="stylesheet"/>
+<link href="styles/tokens.css" rel="stylesheet"/>
+<link href="styles/shell.css" rel="stylesheet"/>
+<link href="styles/resource-hud.css" rel="stylesheet"/>
+<link href="styles/home.css" rel="stylesheet"/>
+<link href="styles/atlas-page.css" rel="stylesheet"/>
+<link href="styles/atlas-selected-pin.css?v=0.89" rel="stylesheet"/>
+<link href="styles/dossier-card.css" rel="stylesheet"/>
+<link href="styles/map.css?v=0.85" rel="stylesheet"/>
+<link href="styles/ornament.css" rel="stylesheet"/>
+<link href="styles/responsive.css" rel="stylesheet"/>
+<link href="styles/atlas-controls.css?v=0.86" rel="stylesheet"/>
+<link href="styles/atlas-experience.css?v=0.87" rel="stylesheet"/>
+<script>
+    (() => {
+      const value = new URLSearchParams(location.search).get('sharpen');
+      if (value === 'off' || value === '0' || value === 'false') {
+        document.documentElement.classList.add('map-sharpen-off');
+      }
+    })();
+  </script>
+</head>
+<body>
+<picture aria-hidden="true" class="site-background">
+<!-- Exact-width WebP paths for 32:9 and 3840×1600, where no smaller AVIF should win. -->
+<source media="(min-width: 4097px) and (min-aspect-ratio: 3/1)" sizes="100vw" srcset="assets/backgrounds/new-york/webp/super-ultrawide-5120x1440.webp 5120w" type="image/webp"/>
+<source media="(min-width: 1181px) and (max-width: 4096px) and (min-aspect-ratio: 3/1)" sizes="100vw" srcset="assets/backgrounds/new-york/avif/super-ultrawide-3840x1080.avif 3840w" type="image/avif"/>
+<source media="(min-width: 1181px) and (max-width: 4096px) and (min-aspect-ratio: 3/1)" sizes="100vw" srcset="assets/backgrounds/new-york/webp/super-ultrawide-3840x1080.webp 3840w" type="image/webp"/>
+<source media="(min-width: 3600px) and (min-aspect-ratio: 2/1) and (max-aspect-ratio: 299/100)" sizes="100vw" srcset="assets/backgrounds/new-york/webp/ultrawide-3840x1600.webp 3840w" type="image/webp"/>
+<!-- AVIF primary paths. -->
+<source media="(min-width: 1181px) and (min-aspect-ratio: 2/1) and (max-aspect-ratio: 299/100)" sizes="100vw" srcset="assets/backgrounds/new-york/avif/ultrawide-2560x1080.avif 2560w, assets/backgrounds/new-york/avif/ultrawide-3440x1440.avif 3440w" type="image/avif"/>
+<source media="(max-width: 600px) and (orientation: landscape)" sizes="100vw" srcset="assets/backgrounds/new-york/avif/desktop-1280x720.avif 1280w, assets/backgrounds/new-york/avif/desktop-1920x1080.avif 1920w" type="image/avif"/>
+<source media="(max-width: 600px) and (orientation: portrait) and (max-aspect-ratio: 1/2)" sizes="100vw" srcset="assets/backgrounds/new-york/avif/mobile-tall-1080x2340.avif 1080w" type="image/avif"/>
+<source media="(max-width: 600px) and (orientation: portrait)" sizes="100vw" srcset="assets/backgrounds/new-york/avif/mobile-portrait-720x1280.avif 720w, assets/backgrounds/new-york/avif/mobile-portrait-1080x1920.avif 1080w" type="image/avif"/>
+<source media="(min-width: 601px) and (max-width: 1180px) and (orientation: portrait)" sizes="100vw" srcset="assets/backgrounds/new-york/avif/tablet-portrait-768x1024.avif 768w, assets/backgrounds/new-york/avif/tablet-portrait-1536x2048.avif 1536w" type="image/avif"/>
+<source media="(min-width: 601px) and (max-width: 1180px) and (orientation: landscape)" sizes="100vw" srcset="assets/backgrounds/new-york/avif/tablet-landscape-1024x768.avif 1024w, assets/backgrounds/new-york/avif/tablet-landscape-1366x1024.avif 1366w" type="image/avif"/>
+<source media="(min-width: 1181px) and (max-aspect-ratio: 16/10)" sizes="100vw" srcset="assets/backgrounds/new-york/avif/laptop-1440x900.avif 1440w, assets/backgrounds/new-york/avif/laptop-1920x1200.avif 1920w, assets/backgrounds/new-york/avif/laptop-2560x1600.avif 2560w" type="image/avif"/>
+<source sizes="100vw" srcset="assets/backgrounds/new-york/avif/desktop-1280x720.avif 1280w, assets/backgrounds/new-york/avif/desktop-1600x900.avif 1600w, assets/backgrounds/new-york/avif/desktop-1920x1080.avif 1920w, assets/backgrounds/new-york/avif/desktop-2560x1440.avif 2560w, assets/backgrounds/new-york/avif/desktop-3840x2160.avif 3840w" type="image/avif"/>
+<!-- WebP fallbacks. -->
+<source media="(min-width: 1181px) and (min-aspect-ratio: 2/1) and (max-aspect-ratio: 299/100)" sizes="100vw" srcset="assets/backgrounds/new-york/webp/ultrawide-2560x1080.webp 2560w, assets/backgrounds/new-york/webp/ultrawide-3440x1440.webp 3440w, assets/backgrounds/new-york/webp/ultrawide-3840x1600.webp 3840w" type="image/webp"/>
+<source media="(max-width: 600px) and (orientation: landscape)" sizes="100vw" srcset="assets/backgrounds/new-york/webp/desktop-1280x720.webp 1280w, assets/backgrounds/new-york/webp/desktop-1920x1080.webp 1920w" type="image/webp"/>
+<source media="(max-width: 600px) and (orientation: portrait) and (max-aspect-ratio: 1/2)" sizes="100vw" srcset="assets/backgrounds/new-york/webp/mobile-tall-1080x2340.webp 1080w" type="image/webp"/>
+<source media="(max-width: 600px) and (orientation: portrait)" sizes="100vw" srcset="assets/backgrounds/new-york/webp/mobile-portrait-720x1280.webp 720w, assets/backgrounds/new-york/webp/mobile-portrait-1080x1920.webp 1080w" type="image/webp"/>
+<source media="(min-width: 601px) and (max-width: 1180px) and (orientation: portrait)" sizes="100vw" srcset="assets/backgrounds/new-york/webp/tablet-portrait-768x1024.webp 768w, assets/backgrounds/new-york/webp/tablet-portrait-1536x2048.webp 1536w" type="image/webp"/>
+<source media="(min-width: 601px) and (max-width: 1180px) and (orientation: landscape)" sizes="100vw" srcset="assets/backgrounds/new-york/webp/tablet-landscape-1024x768.webp 1024w, assets/backgrounds/new-york/webp/tablet-landscape-1366x1024.webp 1366w" type="image/webp"/>
+<source media="(min-width: 1181px) and (max-aspect-ratio: 16/10)" sizes="100vw" srcset="assets/backgrounds/new-york/webp/laptop-1440x900.webp 1440w, assets/backgrounds/new-york/webp/laptop-1920x1200.webp 1920w, assets/backgrounds/new-york/webp/laptop-2560x1600.webp 2560w" type="image/webp"/>
+<source sizes="100vw" srcset="assets/backgrounds/new-york/webp/desktop-1280x720.webp 1280w, assets/backgrounds/new-york/webp/desktop-1600x900.webp 1600w, assets/backgrounds/new-york/webp/desktop-1920x1080.webp 1920w, assets/backgrounds/new-york/webp/desktop-2560x1440.webp 2560w, assets/backgrounds/new-york/webp/desktop-3840x2160.webp 3840w" type="image/webp"/>
+<img alt="" decoding="async" fetchpriority="high" height="1080" src="assets/backgrounds/new-york/webp/desktop-1920x1080.webp" width="1920"/>
+</picture>
+<div class="game-shell" id="gameApp">
+<aside aria-label="Primary navigation" class="game-sidebar" id="gameSidebar">
+<section aria-label="Practitioner resources" class="sidebar-resource-hud" id="resourceHud">
+<div aria-hidden="true" class="resource-hud-compass">
+<picture>
+<source sizes="220px" srcset="assets/compass/webp/compass-composite-128.webp 128w, assets/compass/webp/compass-composite-256.webp 256w, assets/compass/webp/compass-composite-512.webp 512w" type="image/webp"/>
+<img alt="" decoding="async" height="512" src="assets/compass/png/compass-composite-256.png" srcset="assets/compass/png/compass-composite-128.png 128w, assets/compass/png/compass-composite-256.png 256w, assets/compass/png/compass-composite-512.png 512w" width="512"/>
+</picture>
+</div>
+<div class="resource-hud-soul">
+<span class="resource-hud-heading">SOUL POINTS</span>
+<div aria-label="Soul Points, 3 of 5" aria-valuemax="5" aria-valuemin="0" aria-valuenow="3" class="resource-hud-soul-meter" role="meter">
+<span class="resource-hud-soul-point is-active" data-soul-slot="0"></span>
+<span class="resource-hud-soul-point is-active" data-soul-slot="1"></span>
+<span class="resource-hud-soul-point is-active" data-soul-slot="2"></span>
+<span class="resource-hud-soul-point" data-soul-slot="3"></span>
+<span class="resource-hud-soul-point" data-soul-slot="4"></span>
+</div>
+<strong class="resource-hud-soul-value" data-resource-value="soul">3 / 5</strong>
+</div>
+<div class="resource-hud-vitals" data-home-ledger-anchor="">
+<div aria-label="Health, 1286 of 1286" aria-valuemax="1286" aria-valuemin="0" aria-valuenow="1286" class="resource-hud-bar resource-hud-bar-health" data-resource-meter="health" data-resource-state="normal" role="meter" style="--resource-fill:1;--resource-empty-percent:0%">
+<span aria-hidden="true" class="resource-hud-vessel-well"></span>
+<span aria-hidden="true" class="resource-hud-liquid-clip"><span class="resource-hud-liquid"></span></span>
+<span aria-hidden="true" class="resource-hud-glass-depth"></span>
+<span aria-hidden="true" class="resource-hud-state-overlay resource-hud-state-warning"></span>
+<span aria-hidden="true" class="resource-hud-state-overlay resource-hud-state-critical"></span>
+<span aria-hidden="true" class="resource-hud-bar-base resource-hud-chassis-base"></span>
+<span aria-hidden="true" class="resource-hud-glass-reflection"></span>
+<span aria-hidden="true" class="resource-hud-bar-overlay resource-hud-chassis-trim"></span>
+<span aria-hidden="true" class="resource-hud-icon-socket"></span>
+<span aria-hidden="true" class="resource-hud-resource-ring"></span>
+<span aria-hidden="true" class="resource-hud-resource-icon"></span>
+<span aria-hidden="true" class="resource-hud-status-shell"></span>
+<strong data-resource-value="health">1,286 / 1,286</strong>
+</div>
+<div aria-label="Mana, 832 of 1040" aria-valuemax="1040" aria-valuemin="0" aria-valuenow="832" class="resource-hud-bar resource-hud-bar-mana" data-resource-meter="mana" data-resource-state="normal" role="meter" style="--resource-fill:.8;--resource-empty-percent:20%">
+<span aria-hidden="true" class="resource-hud-vessel-well"></span>
+<span aria-hidden="true" class="resource-hud-liquid-clip"><span class="resource-hud-liquid"></span></span>
+<span aria-hidden="true" class="resource-hud-glass-depth"></span>
+<span aria-hidden="true" class="resource-hud-state-overlay resource-hud-state-warning"></span>
+<span aria-hidden="true" class="resource-hud-state-overlay resource-hud-state-critical"></span>
+<span aria-hidden="true" class="resource-hud-bar-base resource-hud-chassis-base"></span>
+<span aria-hidden="true" class="resource-hud-glass-reflection"></span>
+<span aria-hidden="true" class="resource-hud-bar-overlay resource-hud-chassis-trim"></span>
+<span aria-hidden="true" class="resource-hud-icon-socket"></span>
+<span aria-hidden="true" class="resource-hud-resource-ring"></span>
+<span aria-hidden="true" class="resource-hud-resource-icon"></span>
+<span aria-hidden="true" class="resource-hud-status-shell"></span>
+<strong data-resource-value="mana">832 / 1,040</strong>
+</div>
+<div aria-label="Stamina, 65 of 110" aria-valuemax="110" aria-valuemin="0" aria-valuenow="65" class="resource-hud-bar resource-hud-bar-stamina" data-resource-meter="stamina" data-resource-state="normal" role="meter" style="--resource-fill:.591;--resource-empty-percent:40.9091%">
+<span aria-hidden="true" class="resource-hud-vessel-well"></span>
+<span aria-hidden="true" class="resource-hud-liquid-clip"><span class="resource-hud-liquid"></span></span>
+<span aria-hidden="true" class="resource-hud-glass-depth"></span>
+<span aria-hidden="true" class="resource-hud-state-overlay resource-hud-state-warning"></span>
+<span aria-hidden="true" class="resource-hud-state-overlay resource-hud-state-critical"></span>
+<span aria-hidden="true" class="resource-hud-bar-base resource-hud-chassis-base"></span>
+<span aria-hidden="true" class="resource-hud-glass-reflection"></span>
+<span aria-hidden="true" class="resource-hud-bar-overlay resource-hud-chassis-trim"></span>
+<span aria-hidden="true" class="resource-hud-icon-socket"></span>
+<span aria-hidden="true" class="resource-hud-resource-ring"></span>
+<span aria-hidden="true" class="resource-hud-resource-icon"></span>
+<span aria-hidden="true" class="resource-hud-status-shell"></span>
+<strong data-resource-value="stamina">65 / 110</strong>
+</div>
+</div>
+<div aria-label="Ledger resources" class="resource-hud-secondary">
+<div class="resource-hud-secondary-item resource-hud-secondary-insight"><strong data-resource-value="insight">1,340</strong><small>INSIGHT</small></div>
+<div class="resource-hud-secondary-item"><span aria-hidden="true" class="resource-hud-secondary-icon resource-hud-icon-ciphers"></span><strong data-resource-value="ciphers">2</strong><small>CIPHERS</small></div>
+<div class="resource-hud-secondary-item"><span aria-hidden="true" class="resource-hud-secondary-icon resource-hud-icon-coins"></span><strong data-resource-value="ledgerCoins">14,872</strong><small>LEDGER COINS</small></div>
+<div class="resource-hud-secondary-item resource-hud-secondary-reputation"><span aria-hidden="true" class="resource-hud-secondary-icon resource-hud-icon-reputation"></span><strong data-resource-value="reputation">QUIET +12</strong><small>REPUTATION</small></div>
+</div>
+</section>
+<nav class="primary-nav">
+<button class="nav-link is-active" data-route="home" type="button"><span>⌂</span><b>HOME</b></button>
+<button class="nav-link" data-route="atlas" type="button"><span>⌖</span><b>ATLAS</b></button>
+<button class="nav-link" data-route="sanctum" type="button"><span class="nav-occult-mark"><img alt="" src="assets/occult/sigils/the-hollow-gate-256.png"/></span><b>SANCTUM</b></button>
+<button class="nav-link" data-route="grimoire" type="button"><span class="nav-occult-mark"><img alt="" src="assets/occult/symbols/the-archivist-256.png"/></span><b>GRIMOIRE</b></button>
+<button class="nav-link" data-route="operations" type="button"><span>⚔</span><b>OPERATIONS</b></button>
+<button class="nav-link" data-route="dossiers" type="button"><span>▣</span><b>DOSSIERS</b></button>
+<button class="nav-link" data-route="factions" type="button"><span class="nav-occult-mark nav-occult-mark-red"><img alt="" src="assets/occult/symbols/vermillion-hand-256.png"/></span><b>FACTIONS</b></button>
+<button class="nav-link" data-route="market" type="button"><span>▱</span><b>MARKET</b></button>
+<button class="nav-link" data-route="messages" type="button"><span>✉</span><b>MESSAGES</b><i>3</i></button>
+<button class="nav-link" data-route="rankings" type="button"><span>◇</span><b>RANKINGS</b></button>
+</nav>
+<footer aria-label="Copyright notice" class="sidebar-legal-notice">
+<div class="sidebar-footer-wordmarks">
+<div aria-label="The Quiet Ledger" class="sidebar-footer-wordmark wordmark-language wordmark-language-en" role="img">
+<picture>
+<source sizes="116px" srcset="assets/wordmarks/english/webp/the-quiet-ledger-200w.webp 200w, assets/wordmarks/english/webp/the-quiet-ledger-300w.webp 300w" type="image/webp"/>
+<img alt="The Quiet Ledger" decoding="async" height="60" src="assets/wordmarks/english/png/the-quiet-ledger-200w.png" width="200"/>
+</picture>
+</div>
+<div aria-label="O Arquivo Silencioso" class="sidebar-footer-wordmark wordmark-language wordmark-language-pt" role="img">
+<picture>
+<source sizes="116px" srcset="assets/wordmarks/portuguese/webp/o-arquivo-silencioso-200w.webp 200w, assets/wordmarks/portuguese/webp/o-arquivo-silencioso-300w.webp 300w" type="image/webp"/>
+<img alt="O Arquivo Silencioso" decoding="async" height="80" src="assets/wordmarks/portuguese/png/o-arquivo-silencioso-200w.png" width="200"/>
+</picture>
+</div>
+</div>
+<div class="sidebar-legal-copy">
+<span data-i18n="legal.owner">© 2026 RODOLFO P. RODRIGUES</span>
+<small data-i18n="legal.rights">THE QUIET LEDGER · ALL RIGHTS RESERVED</small>
+</div>
+</footer>
+</aside>
+<button aria-label="Open navigation" class="mobile-menu" id="mobileMenu" type="button">☰</button>
+<div aria-label="Quick controls" class="top-utility-bar">
+<button aria-label="Open messages, 3 unread" class="utility-button utility-messages" data-route="messages" title="Messages" type="button">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3.5 5.5h17v13h-17z"></path><path d="m4.3 6.5 7.7 6.2 7.7-6.2"></path></svg><span class="utility-count">3</span>
+</button>
+<button aria-controls="notificationsPopover" aria-expanded="false" aria-label="Open alerts" class="utility-button" id="notificationsToggle" title="Alerts" type="button">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6.8 16.8h10.4l-1.3-2V10a3.9 3.9 0 0 0-7.8 0v4.8z"></path><path d="M10.2 19a2 2 0 0 0 3.6 0"></path></svg>
+</button>
+<button aria-controls="settingsPopover" aria-expanded="false" aria-label="Open settings" class="utility-button" id="settingsToggle" title="Settings" type="button">
+<svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="3.2"></circle><path d="M12 3.3v2.1M12 18.6v2.1M3.3 12h2.1M18.6 12h2.1M5.8 5.8l1.5 1.5M16.7 16.7l1.5 1.5M18.2 5.8l-1.5 1.5M7.3 16.7l-1.5 1.5"></path></svg>
+</button>
+<div class="utility-popover utility-alerts" hidden="" id="notificationsPopover" role="status">
+<span>ALERTS</span><b>No new alerts.</b><p>Ritual and study completions will appear here.</p>
+</div>
+<div class="utility-popover utility-settings" hidden="" id="settingsPopover">
+<span>PREFERENCES</span>
+<label><b>LANGUAGE</b><select aria-label="Language" id="languageSelect"><option value="en">English</option><option value="pt-BR">Português</option><option value="es">Español</option></select></label>
+<button aria-pressed="true" class="utility-setting-row" id="sharpenToggle" title="Map rendering" type="button"><b>MAP RENDERING</b><small id="sharpenLabel">ETCHED</small></button>
+</div>
+</div>
+<main class="game-workspace" id="gameWorkspace">
+<section aria-label="Build dispatches and version archive" aria-labelledby="homeTitle" class="game-page home-page is-active" data-page="home">
+<h1 class="visually-hidden" id="homeTitle">The Quiet Ledger build dispatches</h1>
+<div aria-hidden="true" class="home-vignette"></div>
+<div class="home-release-frame">
+<div class="release-ledger">
+<header class="release-ledger-header">
+<div>
+<span class="release-eyebrow">THE QUIET LEDGER · DEVELOPMENT ARCHIVE</span>
+<h2>Build Dispatches</h2>
+<p>Every structural change, visual revision, correction, and retired experiment is preserved here.</p>
+</div>
+<div class="current-build-stamp"><small>CURRENT BUILD</small><strong>v0.91</strong></div>
+</header>
+<section aria-label="Version history" class="release-list">
+<details class="release-card is-latest" open>
+<summary>
+<span class="release-version">v0.91</span>
+<span class="release-summary-copy"><strong>Scalable Application Foundation</strong><small>Split the editable application shell into governed templates, introduced a Vite modular-monolith workspace, and added a contract-compatible development API without changing current gameplay behavior.</small></span>
+<span class="release-status">CURRENT</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Replaced the hand-edited monolithic entry document with deterministic shell and route templates that generate the runtime HTML.</li>
+<li>Added a Vite 8 workspace, explicit application bootstrap, generated runtime graph, route registry, lifecycle hooks, event bus, and architecture validation.</li>
+<li>Added a runnable Node development API with health, Atlas, character, save, and news endpoints matching the existing transport-neutral frontend repositories.</li>
+<li>Added shared contracts, canon snapshots, validation utilities, a deterministic game-core command boundary, and full API/architecture regression tests.</li>
+<li>Preserved the local-first frontend, persistent shell, Atlas state, approved assets, standalone preview, Python static-server compatibility, and rollback discipline.</li>
+</ul>
+</div>
+</details>
+
+
+<details class="release-card">
+<summary>
+<span class="release-version">v0.90</span>
+<span class="release-summary-copy"><strong>Runtime Reliability &amp; Backend Boundary</strong><small>Fixed Atlas cancellation and initialization faults, repaired standalone builds, and added a transport-neutral service layer for future persistence.</small></span>
+<span class="release-status">RELEASED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Made rapid Atlas location changes cancel every pending marker reaffirm listener and timer.</li>
+<li>Made base-style timeout failures reject cleanly, release the failed map instance, and permit retry without reloading the page.</li>
+<li>Rebuilt the standalone preview from the actual HTML module graph and fail the build when local references remain.</li>
+<li>Restored AVIF-first drawer delivery and added lifecycle cleanup for countdown and responsive observers.</li>
+<li>Added local and HTTP repository adapters, API contracts, a single API client, domain services, save slots, health checks, and backend-boundary documentation.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.89</span>
+<span class="release-summary-copy"><strong>Compass-Gold Arrow Body Correction</strong><small>The selected prism body now uses the compass antique-brass ramp instead of retaining smoky oxblood planes.</small></span>
+<span class="release-status">RELEASED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Replaced the incomplete v0.88 red-channel recolour with a full oxblood-material mask and five-stop compass brass ramp.</li>
+<li>Added residual-red rejection and gold-family coverage checks so a gold glow around a red body can no longer pass validation.</li>
+<li>Preserved the V4.6 geometry, alpha, blackened structure, ivory planes, cool map reflections, motion, scale, and collision behavior.</li>
+<li>Kept the original red runtime intact under the <code>selected</code> theme and forced a new compass-gold body cache revision.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.88</span>
+<span class="release-summary-copy"><strong>Compass-Gold Selected Arrow</strong><small>Introduced the compass-gold theme and preserved the approved oxblood theme, but its first body mask proved too conservative.</small></span>
+<span class="release-status">RELEASED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Added a deterministic compass-gold material theme derived from the approved compass brass and ivory hierarchy.</li>
+<li>Preserved the complete V4.6 red selected-arrow runtime under the original <code>selected</code> theme.</li>
+<li>Recoloured the effect field, map light, and leader filament while retaining locked geometry and motion.</li>
+<li>Superseded by v0.89 for complete body-material conversion.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.87</span>
+<span class="release-summary-copy"><strong>Atlas Cartouche &amp; Dossier Hotfix</strong><small>Location focus keeps the approved Quiet Ledger logo while record text remains visible throughout camera movement.</small></span>
+<span class="release-status">RELEASED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Replaced the redundant location seal text with the approved bilingual raster wordmark at the sidebar-lockup scale.</li>
+<li>Removed the blank dossier interval introduced by delayed post-camera content reveal.</li>
+<li>Preserved drawer reservation, camera settlement, marker collision avoidance, and the JFK runway orientation layer.</li>
+<li>Added regression guards so a stale pending state cannot conceal dossier content.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.86</span>
+<span class="release-summary-copy"><strong>Contextual Atlas Choreography</strong><small>The title, Index glass, selected marker, camera, and dossier now respond as one ordered cartographic instrument.</small></span>
+<span class="release-status">RELEASED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Added full, reduced, and seal-sized title-cartouche states for overview, Zone, and physical-location focus.</li>
+<li>Added a 1.5-second Atlas Index idle glass state while preserving text and selected-row readability.</li>
+<li>Added label-aware selected-marker displacement with a thin leader filament to the true coordinate.</li>
+<li>Sequenced drawer reservation, camera settlement, and dossier reveal with rapid-selection cancellation.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.85</span>
+<span class="release-summary-copy"><strong>Clean Atlas Instrumentation</strong><small>Compass opacity joins the calibration panel while provider credits leave the map frame and remain accessible inside Atlas settings.</small></span>
+<span class="release-status">RELEASED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Added persistent compass-opacity control without altering compass assets.</li>
+<li>Removed the generated MapLibre attribution footer and compact information control from the cartographic surface.</li>
+<li>Moved OpenStreetMap, OpenMapTiles, OpenFreeMap, NOAA, and MapLibre credits into the Atlas calibration panel.</li>
+<li>Added cache revisions, validation, and rollback coverage for map runtime and Atlas settings.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.84</span>
+<span class="release-summary-copy"><strong>Visible Atlas Calibration</strong><small>The Atlas exposes more cartography, gains a compact persistent configuration instrument, and receives the approved V4.6 selected-arrow spine correction.</small></span>
+<span class="release-status">RELEASED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Integrates the V4.6 selected-arrow body with a narrow tapered internal oxblood filament instead of the detached red strip.</li>
+<li>Retains the approved V4.5 master and GLB in the source archive before replacing the canonical production files.</li>
+<li>Makes the Atlas Index narrower, more transparent, and more compact while strengthening local text readability.</li>
+<li>Reduces the Atlas title cartouche footprint without weakening the Quiet Ledger wordmark.</li>
+<li>Adds a modular Atlas configuration button beside the Index heading with persisted controls for glass opacity, row height, marker scale, density, rhythm, and aura light.</li>
+<li>Expands the selected-arrow production documentation, geometry lock, revision history, validation, and rollback record.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.80</span>
+<span class="release-summary-copy"><strong>Layered Focus Pin</strong><small>The selected Atlas instrument gains translucent glass depth, restrained neon separation, and reliable movement to every selected map focus.</small></span>
+<span class="release-status">RELEASED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Added independent glass, sheen, and luminous-core layers around the existing four selected-pin assets.</li>
+<li>Reduced the base artwork opacity and uses screen blending so the map remains visible through the instrument.</li>
+<li>Increased oxblood halo separation without introducing a large magical beam or summoning circle.</li>
+<li>Retries marker mounting before every selection and on every Atlas route activation.</li>
+<li>Reaffirms the pin before and after every location focus animation so it cannot remain at the previous campus.</li>
+<li>Cache-busts the Atlas pin CSS, configuration, runtime, and bridge scripts.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.79</span>
+<span class="release-summary-copy"><strong>Atlas Pin Mount Reliability</strong><small>The selected-location instrument now mounts through MapLibre Marker or a project-based manual DOM overlay, with the original circle retained as a final fallback.</small></span>
+<span class="release-status">RELEASED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Removed the marker runtime's dependency on <code>structuredClone</code>.</li>
+<li>Added a manual overlay engine positioned through <code>map.project()</code> when MapLibre Marker is unavailable or rejects the element.</li>
+<li>Changed the Atlas bridge to accept the modular marker only after a successful mount and coordinate placement.</li>
+<li>Kept the existing MapLibre selection circle installed as a dormant final fallback.</li>
+<li>Added a public <code>getStatus()</code> diagnostic for mount mode, visibility, coordinates, and layer count.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.78</span>
+<span class="release-summary-copy"><strong>Modular Atlas Selected Pin</strong><small>The selected Atlas location now uses a compass-harmonized layered instrument with independently configurable base, halo, pulse, locator, scale, and animation.</small></span>
+<span class="release-status">RELEASED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Replaced the plain selected-location circle with a modular DOM marker anchored to the chosen coordinates.</li>
+<li>Added separate base, halo, pulse, and locator assets in lossless WebP with PNG fallbacks.</li>
+<li>Added a standalone configuration registry for sizes, zoom scaling, durations, opacity, and effect switches.</li>
+<li>Preserved the original MapLibre circle as an automatic fallback if the modular marker module is unavailable.</li>
+<li>Did not alter Health, Mana, Stamina, Soul Points, secondary resources, or the compass.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.77</span>
+<span class="release-summary-copy"><strong>Resource Asset URL Resolution</strong><small>Runtime-bound liquid, ring, and icon assets now resolve against the document root instead of the stylesheet directory.</small></span>
+<span class="release-status">RELEASED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Fixed JavaScript-provided CSS custom-property URLs that were resolving under <code>/styles/assets/</code>.</li>
+<li>Every runtime resource URL is converted to an absolute document-based URL before assignment.</li>
+<li>Eliminated duplicate failed requests for Health, Mana, Stamina, rings, and icons.</li>
+<li>Preserved the v0.76 filled-reservoir geometry, softened chassis, cellular animation, Soul Points, and secondary resources.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.76</span>
+<span class="release-summary-copy"><strong>Vital Reservoir Visibility</strong><small>The cellular reservoirs render reliably and the modern chassis recedes behind the liquid through restrained steel gradients.</small></span>
+<span class="release-status">RELEASED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Corrected the nested liquid layer so animated Health, Mana, and Stamina materials occupy the live vessel viewport.</li>
+<li>Added explicit runtime positioning for liquid, ring, icon, and status layers instead of relying on a direct-child selector.</li>
+<li>Added initial CSS fill percentages so the three bars render correctly before JavaScript finishes initialization.</li>
+<li>Reduced chassis, trim, and socket dominance through controlled opacity, brightness, saturation, and horizontal gradient masks.</li>
+<li>Preserved Soul Points, secondary resources, live values, state thresholds, and cellular animation timing.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.75</span>
+<span class="release-summary-copy"><strong>Modern Terror Vital Instruments</strong><small>Health, Mana, and Stamina move from medieval ornament into modular steel, smoked glass, and high-contrast cellular instrumentation.</small></span>
+<span class="release-status">RELEASED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Replaced the medieval vital-bar chassis with a modern urban-terror instrument designed for New York in 2018.</li>
+<li>Separated chassis, trim, socket, ring, icon, liquid, glass, status, warning, and critical-state layers.</li>
+<li>Corrected the liquid viewport to the exact 72 × 15 / 286 × 32 vessel geometry.</li>
+<li>Added automatic Normal, Low, and Critical states driven by live resource percentages.</li>
+<li>Re-authored high-contrast cellular liquids with slow local microscopic motion and no river-like travel.</li>
+<li>Preserved Soul Point assets and behavior without modification.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.74</span>
+<span class="release-summary-copy"><strong>Health Depth &amp; Resource Containment</strong><small>Health gains visible cellular separation and the four secondary counters return beneath Stamina.</small></span>
+<span class="release-status">RELEASED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Rebuilt Health from the normal red diffuse plus restrained aligned structural luminance from the supplied poisoned variant.</li>
+<li>Reduced flat red underpainting so cell bodies, dark internal masses, and slow microscopic motion remain visible.</li>
+<li>Restored the missing four-column secondary-resource layout beneath Stamina and contained every value inside the HUD.</li>
+<li>Left Mana, Stamina, Soul Points, resource values, and resource-state JavaScript unchanged.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.73</span>
+<span class="release-summary-copy"><strong>Cellular Vital Materials</strong><small>Health, Mana, and Stamina gain DDS-derived microscopic motion while Soul Points remain untouched.</small></span>
+<span class="release-status">RELEASED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Replaced directional and procedural liquid motion with slow local swelling, contraction, circulation, and internal pulses.</li>
+<li>Added separate red Health, blue Mana, and amber Stamina animated materials with static reduced-motion fallbacks.</li>
+<li>Cleaned the three vital-bar overlays so baked liquid and baked values no longer cover the live material.</li>
+<li>Changed fill rendering from material-width compression to full-width vessel clipping, preserving texture scale at every value.</li>
+<li>Preserved Soul Point artwork, layout, logic, and state without modification.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.72</span>
+<span class="release-summary-copy"><strong>Translucent Reservoir Material</strong><small>The resource liquids inherit the pale-blue glass reservoir language while the footer wordmark and legal notice become legible.</small></span>
+<span class="release-status">RELEASED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Replaced procedural gel bubbles with shared translucent reservoir layers: cloudy volume, edge refraction, and curved glass reflection.</li>
+<li>Created reusable 1144 × 128 material masters and 572 × 64 / 286 × 32 runtime layers.</li>
+<li>Centralized resource color tokens so Health, Mana, and Stamina share one material system without duplicated textures.</li>
+<li>Enlarged and clarified the bilingual footer wordmark and copyright lockup across desktop, tablet, and mobile drawers.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.71</span>
+<span class="release-summary-copy"><strong>Compact Viscous Instrument</strong><small>The resource HUD contracts around the compass while the liquids gain convex depth, moving caustics, and a glassy meniscus.</small></span>
+<span class="release-status">RELEASED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Reduced the sidebar HUD footprint so the compass remains legible and more navigation stays visible.</li>
+<li>Replaced the flat scrolling liquid textures with layered volumetric gradients, sparse bubbles, animated caustics, and a restrained breathing meniscus.</li>
+<li>Moved the bilingual Quiet Ledger wordmark from the top of the sidebar into a compact footer lockup beside the legal notice.</li>
+<li>Preserved live resource values, accessibility meters, update APIs, approved compass assets, and reduced-motion behavior.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.70</span>
+<span class="release-summary-copy"><strong>Sidebar Resource Instrument</strong><small>The practitioner identity card yields its space to a compact live HUD built over the approved compass.</small></span>
+<span class="release-status">RELEASED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Replaced the sidebar player-information card with Soul Points, Health, Mana, Stamina, Insight, Ciphers, Ledger Coins, and Reputation.</li>
+<li>Kept the approved compass as the visual foundation beneath the stacked bars.</li>
+<li>Connected live DOM values, percentages, accessibility meters, restrained liquid motion, and a small runtime update API.</li>
+<li>Preserved Dossier access through the existing navigation route and retained the ouroboros as an approved reserve asset.</li>
+<li>Added source/runtime HUD manifests, validation, standalone-preview support, and reversible patch delivery.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.69</span>
+<span class="release-summary-copy"><strong>Consolidated Atlas Baseline</strong><small>The complete project is normalized for small, auditable art patches while Z02 receives its final approved native artwork.</small></span>
+<span class="release-status">BASELINE</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Replaced the rejected and low-detail University Campuses artwork with the approved 2018 Zone hero and native Columbia, Fordham, and New School location packs.</li>
+<li>Mapped every live Z02 source, runtime family, location key, and Atlas binding in a machine-readable asset catalog.</li>
+<li>Quarantined the v0.68 university artwork in a legacy ZIP so it remains auditable without being loaded by the game.</li>
+<li>Added the Golden Pattern style bible, naming map, patch doctrine, patch template, installer, and rollback tool.</li>
+<li>Established v0.69 as the final full-project baseline before future art arrives through small Saturno-style patch bundles.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.68</span>
+<span class="release-summary-copy"><strong>University Golden Pattern</strong><small>Z02 abandons collage logic and rebuilds its weakest campus art around the Washington Square benchmark.</small></span>
+<span class="release-status">ARCHIVED</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Replaced the University Campuses collage with one coherent symbolic Zone hero for The Ideological Crucible.</li>
+<li>Rebuilt Columbia / Butler Library and The New School / University Center around the Washington Square blue-black night, warm institutional light, rain, and restrained oxblood treatment.</li>
+<li>Preserved Washington Square as the Z02 visual benchmark and retained the approved Fordham artwork.</li>
+<li>Regenerated every responsive and future-use derivative from new 3072 × 2048 production masters.</li>
+<li>Updated the Zone-art registry, source records, licence documentation, contact sheet, and standalone build.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.67</span>
+<span class="release-summary-copy"><strong>University Art Network</strong><small>Z02 receives a Zone overview image and dedicated artwork for every resolved campus anchor.</small></span>
+<span class="release-status">STABLE</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Fixed the University Campuses disclosure control so the campus hierarchy can open and close repeatedly.</li>
+<li>Added a distributed University Campuses overview artwork for the parent Zone record.</li>
+<li>Added dedicated location art for Butler Library at Columbia, Washington Square at NYU, Keating Hall at Fordham, and The New School University Center.</li>
+<li>Connected each campus selection to its own responsive artwork, location identity, map focus, and canonical Zone relationship.</li>
+<li>Built responsive production assets and documented the licensed architectural reference sources.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.66</span>
+<span class="release-summary-copy"><strong>Campus Location Hierarchy</strong><small>University Campuses becomes the first distributed Zone with expandable, individually navigable physical anchors.</small></span>
+<span class="release-status">CURRENT</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Expanded Z02 into four mapped campus locations while retaining CUNY as a distributed institutional anchor.</li>
+<li>Added a nested Atlas Index hierarchy with campus-level selection, keyboard semantics, and active-location states.</li>
+<li>Made the University Campuses parent row frame all four mapped anchors instead of pretending one campus represents the entire Zone.</li>
+<li>Added persistent academic point rings and labels for Columbia, NYU, Fordham, and The New School.</li>
+<li>Connected campus clicks on both the Index and map to the same dossier and smooth focus behavior.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.65</span>
+<span class="release-summary-copy"><strong>Atlas Index &amp; Compass Damping</strong><small>The Zone navigator sheds duplicate labels while the compass becomes smaller, quieter, and deliberately smoother.</small></span>
+<span class="release-status">CURRENT</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Replaced the three-line calibration header with a single oxblood Atlas Index label.</li>
+<li>Removed the duplicate New York · 2018 footer label and changed the Zone counter to availability semantics.</li>
+<li>Added a runtime availability count so future locked Zones can reduce the displayed total without rewriting the interface.</li>
+<li>Reduced the Atlas compass footprint by approximately twenty-five percent at every responsive breakpoint.</li>
+<li>Rebuilt compass interpolation with time-based damping for smoother motion and a restrained trailing response.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.64</span>
+<span class="release-summary-copy"><strong>Compact Zone Index</strong><small>The Atlas removes the redundant Zone File tab and reduces the twenty-Zone navigator into a lighter, clearer glass index.</small></span>
+<span class="release-status">CURRENT</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Removed the vertical Zone File tab and its obsolete JavaScript and responsive behavior.</li>
+<li>Reduced the Zone index width, header height, row height, internal spacing, and footer footprint.</li>
+<li>Made the glass surface twenty percent more transparent while retaining blur, oxblood gradients, and active-state contrast.</li>
+<li>Preserved editorial typography and direct map focus for all twenty canonical Zones.</li>
+<li>Added validation for the removed tab, compact geometry, and new transparency contract.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.63</span>
+<span class="release-summary-copy"><strong>Compass and Readability Calibration</strong><small>The Atlas restores one unmistakable red heading and gives both Zone interfaces a clearer, more transparent reading system.</small></span>
+<span class="release-status">CURRENT</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Rebuilt the compass rotor so oxblood is reserved for the north needle while east, west, and south remain antique brass and graphite.</li>
+<li>Restricted the reactive compass glow to the north spear and central bearing.</li>
+<li>Replaced the cramped monospaced Zone names with larger editorial typography and increased row spacing.</li>
+<li>Made the twenty-Zone index slightly more transparent while preserving blur, gradient depth, and active-state contrast.</li>
+<li>Improved the Zone dossier’s titles, location hierarchy, narrative text, metadata, and mobile readability.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.62</span>
+<span class="release-summary-copy"><strong>Zone Index and Location Hierarchy</strong><small>The Atlas now separates pressure Zones from their physical anchors and opens all twenty through a focused navigation rail.</small></span>
+<span class="release-status">STABLE</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Added a preloaded translucent index for all twenty canonical Zones with direct map focus and smooth zoom.</li>
+<li>Rebuilt the drawer hierarchy as Zone → artwork → selected location → description → pressure record.</li>
+<li>Added representative canonical anchors without converting distributed Zones into false single-site polygons.</li>
+<li>Replaced the oversized Washington Square image treatment with a dedicated high-quality 16:9 drawer crop.</li>
+<li>Added responsive mobile behavior, active-zone states, keyboard focus, and expanded validation.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.61</span>
+<span class="release-summary-copy"><strong>Washington Square Restoration</strong><small>The Atlas artwork is rebuilt from a genuine high-resolution source instead of a stretched concept-board crop.</small></span>
+<span class="release-status">STABLE</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Replaced the 567 × 271 extracted panel with a native 1535 × 1024 high-detail Washington Square Park artwork.</li>
+<li>Regenerated every zone-art cut and format from the new master at higher AVIF, WebP, and JPEG quality.</li>
+<li>Expanded the Atlas source set through 1920 pixels and raised the JPEG fallback to 1440 × 810.</li>
+<li>Removed browser-side filtering and fractional scaling that could soften the image during compositing.</li>
+<li>Retained the canonical Z02 · University Campuses binding at NYU · Washington Square.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.60</span>
+<span class="release-summary-copy"><strong>Washington Square Zone Art</strong><small>The first approved location artwork enters the Atlas as a responsive, canon-bound zone record.</small></span>
+<span class="release-status">STABLE</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Extracted the approved Washington Square Park panel without labels, frames, or interface chrome.</li>
+<li>Produced reusable 21:9, 3:1, 16:9, 3:2, 4:3, 4:5, 9:16, and square art families in AVIF, WebP, and JPEG.</li>
+<li>Bound the artwork to Z02 · University Campuses at the canonical NYU · Washington Square Atlas anchor.</li>
+<li>Added an expandable zone-art record inside the Atlas drawer with responsive source selection and accessible fallback text.</li>
+<li>Added asset-manifest, image-dimension, anchor-binding, and standalone-delivery validation.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.59</span>
+<span class="release-summary-copy"><strong>Rank-Line Alignment</strong><small>The Home archive now locks to the operator identity and the Atlas opens through a verified cache pipeline.</small></span>
+<span class="release-status">STABLE</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Aligned the top edge of Build Dispatches to the live LEVEL 23 · ADEPT rank line instead of an approximate viewport offset.</li>
+<li>Reset the Home archive to its canonical top position whenever the route is reopened.</li>
+<li>Added a faint oxblood field glow to the operator identity without introducing a visible backing panel.</li>
+<li>Rebuilt Atlas loading as a staged cache, style, layer, render, and ready sequence with real progress states.</li>
+<li>Kept the map invisible until a custom Quiet Ledger frame has rendered, eliminating flashes of the untouched MapLibre skin.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.58</span>
+<span class="release-summary-copy"><strong>Veil Transitions</strong><small>Routes enter cleanly and the Atlas calibrates behind a dedicated loading ritual.</small></span>
+<span class="release-status">STABLE</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Lowered the Home ledger to align with the operator rank line and reveal more of the skyline.</li>
+<li>Added a restrained oxblood field glow to reconnect the archive with the Atlas road palette.</li>
+<li>Introduced a short route veil and page-entry treatment instead of hard page cuts.</li>
+<li>Built an animated Atlas calibration screen from the approved layered compass assets.</li>
+<li>Kept the raw MapLibre canvas hidden until custom map styling and the first stable render complete.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.57</span>
+<span class="release-summary-copy"><strong>The Home Ledger</strong><small>Home becomes the official development record.</small></span>
+<span class="release-status">STABLE</span>
+</summary>
+<div class="release-body">
+<ul>
+<li>Replaced the ritual and study placeholders with a permanent version-log archive.</li>
+<li>Introduced one centered reading column with expandable release records.</li>
+<li>Tuned panel width, opacity, and spacing so the New York skyline remains visible.</li>
+<li>Added dedicated desktop, ultrawide, tablet, and Android behavior.</li>
+<li>Preserved keyboard navigation, reduced-motion support, and native scrolling.</li>
+</ul>
+</div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.56</span>
+<span class="release-summary-copy"><strong>Ouroboros Cleanup</strong><small>The operator emblem loses its artificial backing plate.</small></span>
+<span class="release-status">STABLE</span>
+</summary>
+<div class="release-body"><ul>
+<li>Removed the circular border, radial fill, inset ring, and synthetic backing shadow.</li>
+<li>Consolidated duplicate operator-sigil CSS into one scalable rule.</li>
+<li>Added WebP-first responsive delivery with PNG fallback.</li>
+<li>Removed unused derivatives, duplicate exports, and an unreferenced screenshot.</li>
+<li>Expanded validation for transparency and backing-circle regressions.</li>
+</ul></div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.55</span>
+<span class="release-summary-copy"><strong>Corrected Ouroboros Integration</strong><small>True alpha transparency and complete repository packaging.</small></span>
+<span class="release-status">STABLE</span>
+</summary>
+<div class="release-body"><ul>
+<li>Rebuilt the update from the complete v0.53 project.</li>
+<li>Removed generator-baked checkerboard artifacts and reconstructed genuine alpha.</li>
+<li>Connected the approved ouroboros to Rodolfo’s operator identity.</li>
+<li>Added responsive 128, 256, 512, and archival 1024 derivatives.</li>
+<li>Preserved the full source package under the development art archive.</li>
+</ul></div>
+</details>
+<details class="release-card is-withdrawn">
+<summary>
+<span class="release-version">v0.54</span>
+<span class="release-summary-copy"><strong>Withdrawn Build</strong><small>Incomplete package and defective transparency.</small></span>
+<span class="release-status">RETIRED</span>
+</summary>
+<div class="release-body"><ul>
+<li>The generated checkerboard remained visible inside the emblem.</li>
+<li>The project archive was reduced instead of extending the complete repository.</li>
+<li>This build was withdrawn and superseded by v0.55.</li>
+</ul></div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.53</span>
+<span class="release-summary-copy"><strong>Atlas Cartouche Cleanup</strong><small>Cleaner calibration identity and publishing architecture.</small></span>
+<span class="release-status">ARCHIVE</span>
+</summary>
+<div class="release-body"><ul>
+<li>Removed the small Atlas cartouche sigil and pressure-profile subtitle.</li>
+<li>Updated the surviving label to “The Calibration Atlas · New York · 2018.”</li>
+<li>Rebalanced cartouche spacing and its animated oxblood rule.</li>
+<li>Documented the proposed news and forum architecture.</li>
+</ul></div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.52</span>
+<span class="release-summary-copy"><strong>Legal Notice</strong><small>Copyright attribution enters the permanent shell.</small></span>
+<span class="release-status">ARCHIVE</span>
+</summary>
+<div class="release-body"><ul>
+<li>Removed “New York · Private Index” beneath the approved wordmark.</li>
+<li>Added a restrained copyright notice to the sidebar.</li>
+<li>Added English, Portuguese, and Spanish legal-copy variants.</li>
+</ul></div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.51</span>
+<span class="release-summary-copy"><strong>Cursor-Heading Compass</strong><small>North follows the desktop pointer without losing map bearing.</small></span>
+<span class="release-status">ARCHIVE</span>
+</summary>
+<div class="release-body"><ul>
+<li>Made the red north needle track the mouse or trackpad cursor.</li>
+<li>Added shortest-path interpolation and a central anti-jitter zone.</li>
+<li>Preserved touch-device drag, zoom, and bearing behavior.</li>
+<li>Revalidated phone, tablet, desktop, and ultrawide asset selection.</li>
+</ul></div>
+</details>
+<details class="release-card">
+<summary>
+<span class="release-version">v0.50</span>
+<span class="release-summary-copy"><strong>Layered Atlas Compass</strong><small>The approved instrument becomes a responsive moving asset.</small></span>
+<span class="release-status">ARCHIVE</span>
+</summary>
+<div class="release-body"><ul>
+<li>Split the compass into transparent dial, rotor, hub, and glow layers.</li>
+<li>Added bearing-aware movement and restrained drag and zoom inertia.</li>
+<li>Created dedicated mobile, tablet, desktop, and ultrawide sizes.</li>
+<li>Added lossless WebP delivery, PNG fallback, and reduced-motion behavior.</li>
+</ul></div>
+</details>
+<details class="release-card release-archive">
+<summary>
+<span class="release-version">v0.49–0.36</span>
+<span class="release-summary-copy"><strong>Foundation Archive</strong><small>Wordmarks, occult assets, responsive skyline, Atlas, and modular dossiers.</small></span>
+<span class="release-status">EARLIER</span>
+</summary>
+<div class="release-body release-era-grid">
+<p><b>v0.49–0.48</b> Approved wordmark integration and restrained activation effects.</p>
+<p><b>v0.47–0.44</b> Utility scaling, occult asset connection, and responsive Home alignment.</p>
+<p><b>v0.43–0.40</b> High-quality New York background pipeline for all major aspect ratios.</p>
+<p><b>v0.39–0.36</b> Persistent shell, routed Atlas, and modular character dossier system.</p>
+</div>
+</details>
+</section>
+<footer class="release-ledger-footer"><span>THE CITY REMEMBERS EVERY BUILD.</span><small>Development record · The Quiet Ledger</small></footer>
+</div>
+</div>
+</section>
+<section aria-label="Calibration Atlas workspace" class="game-page atlas-page" data-page="atlas">
+<div class="atlas-page-shell" id="atlasPageShell">
+<div class="atlas-stage" id="atlasStage">
+<div aria-label="Interactive Calibration Atlas map of New York City" data-i18n-aria="mapAria" id="map" role="region"></div>
+<div aria-hidden="true" class="map-treatment map-foundation-material"></div>
+<div aria-hidden="true" class="atlas-ornament atlas-ornament-system">
+<div class="edge-frame"></div>
+<div class="corner corner-nw"></div><div class="corner corner-ne"></div><div class="corner corner-sw"></div><div class="corner corner-se"></div>
+<section class="title-cartouche">
+<div><div class="atlas-kicker" data-i18n="atlasKicker">THE CALIBRATION ATLAS · NEW YORK · 2018</div>
+<h1 class="visually-hidden" data-i18n="title">THE QUIET LEDGER</h1>
+<div aria-label="The Quiet Ledger" class="atlas-title-wordmark wordmark-language wordmark-language-en" role="img">
+<picture>
+<source sizes="(max-width: 820px) 300px, 430px" srcset="assets/wordmarks/english/webp/the-quiet-ledger-300w.webp 300w, assets/wordmarks/english/webp/the-quiet-ledger-400w.webp 400w, assets/wordmarks/english/webp/the-quiet-ledger-600w.webp 600w, assets/wordmarks/english/webp/the-quiet-ledger-800w.webp 800w" type="image/webp"/>
+<img alt="The Quiet Ledger" decoding="async" height="180" src="assets/wordmarks/english/png/the-quiet-ledger-600w.png" srcset="assets/wordmarks/english/png/the-quiet-ledger-300w.png 300w, assets/wordmarks/english/png/the-quiet-ledger-400w.png 400w, assets/wordmarks/english/png/the-quiet-ledger-600w.png 600w, assets/wordmarks/english/png/the-quiet-ledger-800w.png 800w" width="600"/>
+</picture>
+<img alt="" aria-hidden="true" class="atlas-wordmark-sheen" decoding="async" src="assets/wordmarks/english/webp/the-quiet-ledger-400w.webp"/>
+</div>
+<div aria-label="O Arquivo Silencioso" class="atlas-title-wordmark wordmark-language wordmark-language-pt" role="img">
+<picture>
+<source sizes="(max-width: 820px) 300px, 430px" srcset="assets/wordmarks/portuguese/webp/o-arquivo-silencioso-300w.webp 300w, assets/wordmarks/portuguese/webp/o-arquivo-silencioso-400w.webp 400w, assets/wordmarks/portuguese/webp/o-arquivo-silencioso-600w.webp 600w, assets/wordmarks/portuguese/webp/o-arquivo-silencioso-800w.webp 800w" type="image/webp"/>
+<img alt="O Arquivo Silencioso" decoding="async" height="225" src="assets/wordmarks/portuguese/png/o-arquivo-silencioso-600w.png" srcset="assets/wordmarks/portuguese/png/o-arquivo-silencioso-300w.png 300w, assets/wordmarks/portuguese/png/o-arquivo-silencioso-400w.png 400w, assets/wordmarks/portuguese/png/o-arquivo-silencioso-600w.png 600w, assets/wordmarks/portuguese/png/o-arquivo-silencioso-800w.png 800w" width="600"/>
+</picture>
+<img alt="" aria-hidden="true" class="atlas-wordmark-sheen" decoding="async" src="assets/wordmarks/portuguese/webp/o-arquivo-silencioso-400w.webp"/>
+</div>
+<p data-i18n="tagline">The city does not punish. It remembers.</p>
+<div aria-hidden="true" class="atlas-cartouche-compact">
+<strong class="atlas-cartouche-compact-code" id="atlasCartoucheCompactCode"></strong>
+<small class="atlas-cartouche-compact-name" id="atlasCartoucheCompactName"></small>
+<span class="atlas-cartouche-compact-brand" data-i18n="title" hidden="">THE QUIET LEDGER</span>
+</div></div>
+</section>
+<div class="coordinate coordinate-north">40°55′ N</div><div class="coordinate coordinate-south">40°28′ N</div><div class="coordinate coordinate-west">74°17′ W</div><div class="coordinate coordinate-east">73°39′ W</div>
+<div aria-label="Compass north needle follows the cursor and returns to map north" class="compass-rose" data-i18n-aria="compassAria" role="img">
+<span aria-hidden="true" class="compass-underplate"></span>
+<picture aria-hidden="true" class="compass-layer compass-dial-layer">
+<source sizes="(max-width: 480px) 92px, (max-width: 820px) 107px, (max-width: 1024px) 143px, (max-width: 1280px) 188px, (min-width: 1800px) 278px, 248px" srcset="assets/compass/webp/compass-dial-128.webp 128w, assets/compass/webp/compass-dial-256.webp 256w, assets/compass/webp/compass-dial-512.webp 512w, assets/compass/webp/compass-dial-1024.webp 1024w" type="image/webp"/>
+<img alt="" decoding="async" height="1024" src="assets/compass/png/compass-dial-512.png" srcset="assets/compass/png/compass-dial-128.png 128w, assets/compass/png/compass-dial-256.png 256w, assets/compass/png/compass-dial-512.png 512w, assets/compass/png/compass-dial-1024.png 1024w" width="1024"/>
+</picture>
+<picture aria-hidden="true" class="compass-layer compass-glow-layer">
+<source sizes="(max-width: 480px) 92px, (max-width: 820px) 107px, (max-width: 1024px) 143px, (max-width: 1280px) 188px, (min-width: 1800px) 278px, 248px" srcset="assets/compass/webp/compass-glow-128.webp 128w, assets/compass/webp/compass-glow-256.webp 256w, assets/compass/webp/compass-glow-512.webp 512w, assets/compass/webp/compass-glow-1024.webp 1024w" type="image/webp"/>
+<img alt="" decoding="async" height="1024" src="assets/compass/png/compass-glow-512.png" srcset="assets/compass/png/compass-glow-128.png 128w, assets/compass/png/compass-glow-256.png 256w, assets/compass/png/compass-glow-512.png 512w, assets/compass/png/compass-glow-1024.png 1024w" width="1024"/>
+</picture>
+<picture aria-hidden="true" class="compass-layer compass-rotor-layer">
+<source sizes="(max-width: 480px) 92px, (max-width: 820px) 107px, (max-width: 1024px) 143px, (max-width: 1280px) 188px, (min-width: 1800px) 278px, 248px" srcset="assets/compass/webp/compass-rotor-128.webp 128w, assets/compass/webp/compass-rotor-256.webp 256w, assets/compass/webp/compass-rotor-512.webp 512w, assets/compass/webp/compass-rotor-1024.webp 1024w" type="image/webp"/>
+<img alt="" decoding="async" height="1024" src="assets/compass/png/compass-rotor-512.png" srcset="assets/compass/png/compass-rotor-128.png 128w, assets/compass/png/compass-rotor-256.png 256w, assets/compass/png/compass-rotor-512.png 512w, assets/compass/png/compass-rotor-1024.png 1024w" width="1024"/>
+</picture>
+<picture aria-hidden="true" class="compass-layer compass-hub-layer">
+<source sizes="(max-width: 480px) 92px, (max-width: 820px) 107px, (max-width: 1024px) 143px, (max-width: 1280px) 188px, (min-width: 1800px) 278px, 248px" srcset="assets/compass/webp/compass-hub-128.webp 128w, assets/compass/webp/compass-hub-256.webp 256w, assets/compass/webp/compass-hub-512.webp 512w, assets/compass/webp/compass-hub-1024.webp 1024w" type="image/webp"/>
+<img alt="" decoding="async" height="1024" src="assets/compass/png/compass-hub-512.png" srcset="assets/compass/png/compass-hub-128.png 128w, assets/compass/png/compass-hub-256.png 256w, assets/compass/png/compass-hub-512.png 512w, assets/compass/png/compass-hub-1024.png 1024w" width="1024"/>
+</picture>
+</div>
+</div>
+<div aria-live="polite" class="atlas-loading-screen" id="loading" role="status">
+<div class="atlas-loading-field">
+<div aria-hidden="true" class="atlas-calibration-instrument">
+<picture class="atlas-calibration-glow"><source srcset="assets/compass/webp/compass-glow-256.webp" type="image/webp"/><img alt="" decoding="async" fetchpriority="high" height="256" src="assets/compass/png/compass-glow-256.png" width="256"/></picture>
+<picture class="atlas-calibration-dial"><source srcset="assets/compass/webp/compass-dial-256.webp" type="image/webp"/><img alt="" decoding="async" fetchpriority="high" height="256" src="assets/compass/png/compass-dial-256.png" width="256"/></picture>
+<picture class="atlas-calibration-rotor"><source srcset="assets/compass/webp/compass-rotor-256.webp" type="image/webp"/><img alt="" decoding="async" fetchpriority="high" height="256" src="assets/compass/png/compass-rotor-256.png" width="256"/></picture>
+<picture class="atlas-calibration-hub"><source srcset="assets/compass/webp/compass-hub-256.webp" type="image/webp"/><img alt="" decoding="async" fetchpriority="high" height="256" src="assets/compass/png/compass-hub-256.png" width="256"/></picture>
+<span class="atlas-calibration-sweep"></span>
+</div>
+<span class="atlas-loading-kicker">ATLAS CACHE // MUNICIPAL GRID</span>
+<strong>NEW YORK · 2018</strong>
+<p id="atlasLoadingStatus">INDEXING MUNICIPAL MAP CACHE</p>
+<div aria-hidden="true" class="atlas-loading-progress"><i id="atlasLoadingBar"></i></div>
+<div class="atlas-cache-state"><b id="atlasCacheState">CACHE COLD</b><output id="atlasLoadingPercent">08%</output></div>
+<small>STYLE · PRESSURE LINES · TWENTY ZONES · VERIFIED FRAME</small>
+</div>
+</div>
+<div hidden="" id="error"><strong data-i18n="errorTitle">THE MAP COULD NOT OPEN.</strong><span data-i18n="errorBody">This prototype loads real vector and bathymetric map data from the web. Check the connection and reopen the file.</span></div>
+</div>
+<button aria-controls="atlasZoneIndex" aria-expanded="false" class="atlas-zone-index-toggle" id="atlasZoneIndexToggle" type="button"><span>20</span><b data-i18n="zoneIndex.toggle">ZONES</b></button>
+<aside aria-label="Canonical Zone index" class="atlas-zone-index" id="atlasZoneIndex">
+<header>
+<div><h2 data-i18n="zoneIndex.title">ATLAS INDEX</h2></div>
+<div class="atlas-zone-index-actions">
+<button aria-controls="atlasConfigPanel" aria-expanded="false" aria-label="Open Atlas configuration" class="atlas-config-toggle" id="atlasConfigToggle" title="Atlas configuration" type="button"><span aria-hidden="true" class="atlas-config-icon"></span></button>
+<button aria-label="Close Zone index" class="atlas-index-close" id="atlasZoneIndexClose" type="button">×</button>
+</div>
+</header>
+<section aria-label="Atlas configuration" class="atlas-config-panel" hidden="" id="atlasConfigPanel">
+<header><b>ATLAS CALIBRATION</b><button aria-label="Close Atlas configuration" class="atlas-config-close" id="atlasConfigClose" type="button">×</button></header>
+<div class="atlas-config-grid">
+<label class="atlas-config-control" for="atlasIndexOpacity"><span>INDEX ACTIVE GLASS</span><output id="atlasIndexOpacityOut">0.62</output><input id="atlasIndexOpacity" max="0.72" min="0.48" step="0.01" type="range" value="0.62"/></label>
+<label class="atlas-config-control" for="atlasIndexRowHeight"><span>INDEX DENSITY</span><output id="atlasIndexRowHeightOut">42 px</output><input id="atlasIndexRowHeight" max="50" min="38" step="1" type="range" value="42"/></label>
+<label class="atlas-config-control" for="atlasCompassOpacity"><span>COMPASS OPACITY</span><output id="atlasCompassOpacityOut">96%</output><input id="atlasCompassOpacity" max="1" min="0.35" step="0.01" type="range" value="0.96"/></label>
+<label class="atlas-config-control" for="atlasMarkerScale"><span>MARKER SCALE</span><output id="atlasMarkerScaleOut">1.00×</output><input id="atlasMarkerScale" max="1.15" min="0.75" step="0.01" type="range" value="1"/></label>
+<label class="atlas-config-control" for="atlasMarkerDensity"><span>MARKER DENSITY</span><output id="atlasMarkerDensityOut">0.26</output><input id="atlasMarkerDensity" max="0.70" min="0" step="0.02" type="range" value="0.26"/></label>
+<label class="atlas-config-control" for="atlasMarkerCycle"><span>HOVER RHYTHM</span><output id="atlasMarkerCycleOut">2700 ms</output><input id="atlasMarkerCycle" max="4200" min="1800" step="100" type="range" value="2700"/></label>
+<label class="atlas-config-control" for="atlasAuraLight"><span>AURA LIGHT</span><output id="atlasAuraLightOut">0.20</output><input id="atlasAuraLight" max="0.40" min="0" step="0.01" type="range" value="0.20"/></label>
+</div>
+<div aria-label="Map data credits" class="atlas-data-credits">
+<b>MAP DATA CREDITS</b>
+<p><a href="https://www.openstreetmap.org/copyright" rel="noopener noreferrer" target="_blank">© OpenStreetMap contributors</a> · <a href="https://openmaptiles.org/" rel="noopener noreferrer" target="_blank">OpenMapTiles</a> · <a href="https://openfreemap.org/" rel="noopener noreferrer" target="_blank">OpenFreeMap</a><br/><a href="https://coast.noaa.gov/" rel="noopener noreferrer" target="_blank">NOAA Office for Coastal Management</a> · <a href="https://maplibre.org/" rel="noopener noreferrer" target="_blank">MapLibre GL JS</a></p>
+</div>
+<div class="atlas-config-actions"><button id="atlasConfigReset" type="button">RESET DEFAULTS</button></div>
+</section>
+<nav aria-label="Twenty canonical pressure Zones" id="atlasZoneList"></nav>
+<footer><b id="atlasZoneAvailability">20 / 20 AVAILABLE</b></footer>
+</aside>
+<aside aria-label="Selected Atlas record" class="atlas-drawer" id="atlasDrawer" inert="">
+<header><div><span id="drawerKicker">MAP REFERENCE</span><h2 id="drawerTitle">Select a marked location.</h2><p id="drawerCode">—</p></div><button aria-label="Close dossier" id="drawerClose" type="button">×</button></header>
+<div class="drawer-scroll">
+<figure class="drawer-artwork" hidden="" id="drawerArtwork">
+<picture>
+<source id="drawerArtAvif" type="image/avif"/>
+<source id="drawerArtWebp" type="image/webp"/>
+<img alt="" decoding="async" height="810" id="drawerArtImage" loading="eager" width="1440"/>
+</picture>
+</figure>
+<section class="drawer-location" hidden="" id="drawerLocation">
+<div><span data-i18n="drawer.selectedLocation">SELECTED LOCATION</span><h3 id="drawerLocationName">—</h3><p id="drawerLocationContext">—</p></div><b id="drawerLocationRole">REPRESENTATIVE ANCHOR</b>
+</section>
+<p class="drawer-relation" id="drawerIntro">Select a survey ring, landmark, named anchor or Zone-linked label.</p>
+<section class="drawer-prose" hidden="" id="drawerNarrativeSection"><span data-i18n="drawer.cityFunction">WHAT THE CITY DOES HERE</span><p id="drawerNarrative"></p></section>
+<dl id="drawerRecord"></dl>
+<section class="drawer-tags" id="drawerTags"></section>
+<section class="drawer-prose drawer-atmosphere" hidden="" id="drawerAtmosphereSection"><span data-i18n="drawer.atmosphere">ATMOSPHERE</span><blockquote id="drawerVibe"></blockquote></section>
+</div>
+<footer><button id="drawerFocus" type="button">FOCUS MAP</button><button id="drawerClear" type="button">CLEAR</button></footer>
+</aside>
+</div>
+</section>
+<section aria-labelledby="dossierStudioTitle" class="game-page dossier-page" data-page="dossiers">
+<header class="page-heading"><span>MODULAR CHARACTER ASSET SYSTEM</span><h1 id="dossierStudioTitle">Character dossier studio</h1><p>The master artwork contains no baked labels or values. The interface composes every region from data.</p></header>
+<div class="dossier-studio">
+<section aria-label="Live character-card preview" class="card-preview-stage">
+<article class="character-dossier-card" id="characterCardPreview">
+<div class="card-layer card-chassis"></div><div class="card-layer card-paper"></div><div class="card-layer card-ledger"></div>
+<header class="card-identity"><div><h2 id="cardTitleOut">ELIAS VEY</h2><p id="cardSubtitleOut">Municipal Bond Analyst</p></div><span id="cardStatusOut">SAMPLE // NON-CANON</span></header>
+<div aria-hidden="true" class="card-occult"></div>
+<figure class="card-portrait"><img alt="Non-canon sample portrait" id="cardPortraitOut" src="assets/characters/03_street_magician.webp"/><span aria-hidden="true" class="portrait-ink"></span></figure>
+<section class="card-region card-region-header" id="cardRegionHeader"></section>
+<section class="card-region card-region-side" id="cardRegionSide"></section>
+<section class="card-region card-region-footer" id="cardRegionFooter"></section>
+<section aria-label="Dynamic exposure chart" class="card-chart"><div class="chart-grid"></div><svg aria-hidden="true" preserveaspectratio="none" viewbox="0 0 1000 520"><polyline id="cardChartLine" points="30,420 180,360 320,390 470,210 610,280 760,140 960,95"></polyline></svg></section>
+</article>
+<p class="asset-note">Preview uses separate frame, paper, ledger, portrait-mask, ink-frame, occult-diagram and chart-grid assets.</p>
+</section>
+<aside aria-label="Character-card editor" class="card-editor">
+<div class="editor-section"><span>IDENTITY</span><label>Name<input id="cardNameInput" value="ELIAS VEY"/></label><label>Subtitle<input id="cardSubtitleInput" value="Municipal Bond Analyst"/></label><label>Status stamp<input id="cardStatusInput" value="SAMPLE // NON-CANON"/></label><label>Portrait<select id="cardPortraitInput"><option value="assets/characters/03_street_magician.webp">Street magician study</option><option value="assets/characters/01_archivist.webp">Archivist study</option><option value="assets/characters/04_lawyer.webp">Lawyer study</option><option value="assets/characters/05_nurse.webp">Nurse study</option></select></label></div>
+<div class="editor-section fields-editor"><div class="editor-title-row"><span>FLEXIBLE REGIONS</span><button id="addCardField" type="button">+ ADD FIELD</button></div><p>Labels, values, field types and placement are data-driven. Nothing is fixed inside the artwork.</p><div id="cardFieldEditor"></div></div>
+<div class="editor-actions"><button id="resetCard" type="button">RESET SAMPLE</button><button id="exportCard" type="button">EXPORT JSON</button></div>
+</aside>
+</div>
+<section class="asset-index"><a href="assets/dossier/master/character-card-master.svg" rel="noopener" target="_blank">2048×2800 master SVG</a><a href="assets/dossier/README.md" rel="noopener" target="_blank">Asset-pack documentation</a><span>No text is baked into the master.</span></section>
+</section>
+<section class="game-page placeholder-page emblem-page" data-page="sanctum"><div><img alt="" class="page-emblem" src="assets/occult/sigils/the-hollow-gate-256.png"/><span>SANCTUM</span><h1>A dedicated page, not a dashboard card.</h1><p>The Hollow Gate emblem is now wired to the practitioner house and Sanctum route. Room mechanics remain intentionally unimplemented.</p></div></section>
+<section class="game-page placeholder-page emblem-page" data-page="grimoire"><div><img alt="" class="page-emblem page-emblem-archivist" src="assets/occult/symbols/the-archivist-256.png"/><span>GRIMOIRE</span><h1>Research will receive its own workspace.</h1><p>The Archivist symbol now connects the active study, navigation, and Grimoire route. Study mechanics remain undefined.</p></div></section>
+<section class="game-page placeholder-page" data-page="operations"><div><span>OPERATIONS</span><h1>Commitment, timing and consequence.</h1><p>This page is structural only. The Home timers remain presentation placeholders.</p></div></section>
+<section class="game-page placeholder-page factions-page" data-page="factions"><div><span>FACTIONS</span><h1>The visual registry is now connected.</h1><p>Approved institutional symbols are wired into the shell. Allegiance, reputation, and conflict mechanics remain undefined.</p><div aria-label="Integrated faction emblems" class="faction-emblem-row"><article><img alt="Vermillion Hand emblem" src="assets/occult/symbols/vermillion-hand-256.png"/><b>VERMILLION HAND</b></article><article><img alt="Ashen Veil emblem" src="assets/occult/symbols/the-ashen-veil-256.png"/><b>THE ASHEN VEIL</b></article><article><img alt="Glass Covenant emblem" src="assets/occult/symbols/the-glass-covenant-256.png"/><b>THE GLASS COVENANT</b></article></div></div></section>
+<section class="game-page placeholder-page" data-page="market"><div><span>MARKET</span><h1>Exchange remains unbuilt.</h1><p>No currency, inventory economy or vendor system was created.</p></div></section>
+<section class="game-page placeholder-page" data-page="messages"><div><span>MESSAGES</span><h1>Correspondence deserves its own chamber.</h1><p>The unread count is a visual placeholder.</p></div></section>
+<section class="game-page placeholder-page" data-page="rankings"><div><span>RANKINGS</span><h1>Standing remains undefined.</h1><p>No competitive ladder or level system was created.</p></div></section>
+</main>
+<nav aria-label="Mobile navigation" class="mobile-nav">
+<button class="is-active" data-route="home" type="button"><span>⌂</span><small>Home</small></button>
+<button data-route="atlas" type="button"><span>⌖</span><small>Atlas</small></button>
+<button data-route="operations" type="button"><span>◉</span><small>Ops</small></button>
+<button data-route="dossiers" type="button"><span>▥</span><small>Dossier</small></button>
+<button id="mobileMore" type="button"><span>☰</span><small>More</small></button>
+</nav>
+</div>
+<noscript><p class="bootstrap-failure">The Quiet Ledger requires JavaScript to open the Atlas and application workspaces.</p></noscript>
+<script src="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js"></script>
+<script type="module" src="apps/web/src/main.js?v=0.91"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+:root {
+  --ql-bg: #06090d;
+  --ql-bg-soft: #0a0f15;
+  --ql-panel: rgba(7, 11, 16, .88);
+  --ql-panel-strong: rgba(5, 8, 12, .96);
+  --ql-line: rgba(190, 168, 135, .18);
+  --ql-line-strong: rgba(190, 168, 135, .36);
+  --ql-text: #d9d1c7;
+  --ql-muted: #827b75;
+  --ql-gold: #c6a46e;
+  --ql-red: #9d3039;
+  --ql-road-red: #8a2d3b;
+  --ql-road-red-bright: #b7443f;
+  --ql-red-bright: #db5a5d;
+  --ql-teal: #2f8992;
+  --ql-violet: #7b4e9d;
+  --ql-font-display: "Cormorant Garamond", Georgia, serif;
+  --ql-font-brand: "Marcellus SC", "Cinzel", Georgia, serif;
+  --ql-font-editorial: "Source Serif 4", Georgia, serif;
+  --ql-font-mono: "IBM Plex Mono", "Courier New", monospace;
+  --sidebar-width: clamp(292px, 22vw, 330px);
+  --sidebar-collapsed: 74px;
+  --topbar-height: 0px;
+  --mobile-nav-height: 66px;
+  --ease-heavy: cubic-bezier(.18, .82, .22, 1);
+}
+
+* { box-sizing: border-box; }
+html { background: var(--ql-bg); color-scheme: dark; }
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow: hidden;
+  background: var(--ql-bg);
+  color: var(--ql-text);
+  font-family: var(--ql-font-editorial);
+}
+button, input, select { font: inherit; }
+button { color: inherit; }
+[hidden] { display: none !important; }
+::selection { background: rgba(157, 48, 57, .48); color: #fff; }

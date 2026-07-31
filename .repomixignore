@@ -1,0 +1,37 @@
+# Recovery history
+.patch-backups/**
+
+# Generated builds and caches
+dist/**
+build/**
+out/**
+coverage/**
+.vite/**
+.cache/**
+
+# Repomix must never pack itself
+repomix-output*
+quiet-ledger-*-repomix.*
+*repomix*.xml
+*repomix*.md
+
+# Raw production and immutable archives
+archive/**
+art-packs/**
+art-source/**
+**/*.zip
+**/*.7z
+**/*.tar
+**/*.tar.gz
+
+# Generated inventories and build cargo
+SHA256SUMS.txt
+**/SHA256SUMS.txt
+**/*.map
+**/*.min.js
+**/*.min.css
+
+# Dependencies and secrets
+node_modules/**
+.env
+.env.*

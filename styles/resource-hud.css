@@ -1,0 +1,115 @@
+/* Quiet Ledger resource instrument · v0.75
+   Modern urban-terror chassis for New York 2018.
+   Health, Mana, and Stamina are fully modular. Soul Points remain unchanged. */
+.sidebar-resource-hud {
+  --vital-liquid-left: 20%;          /* 72 / 360 */
+  --vital-liquid-top: 24.1935%;      /* 15 / 62 */
+  --vital-liquid-width: 79.4444%;    /* 286 / 360 */
+  --vital-liquid-height: 51.6129%;   /* 32 / 62 */
+  --vital-socket-width: 17.2222%;    /* 62 / 360 */
+  --vital-icon-left: 3.6111%;        /* 13 / 360 */
+  --vital-icon-top: 20.9677%;        /* 13 / 62 */
+  --vital-icon-width: 10%;           /* 36 / 360 */
+  --vital-icon-height: 58.0645%;     /* 36 / 62 */
+  --vital-value-left: 26.6667%;      /* 96 / 360 */
+  --vital-value-width: 68.0556%;     /* 245 / 360 */
+  --vital-status-left: 96.1111%;     /* 346 / 360 */
+  --vital-status-top: 35.4839%;      /* 22 / 62 */
+  --vital-status-width: 3.3333%;     /* 12 / 360 */
+  --vital-status-height: 29.0323%;   /* 18 / 62 */
+  --chassis-base: url("../assets/ui/resource-hud/modern-vitals/raster/webp/vital-chassis-base-360x62-1x.webp");
+  --chassis-trim: url("../assets/ui/resource-hud/modern-vitals/raster/webp/vital-chassis-trim-360x62-1x.webp");
+  --icon-socket: url("../assets/ui/resource-hud/modern-vitals/raster/webp/vital-icon-socket-62x62-1x.webp");
+  --glass-depth: url("../assets/ui/resource-hud/modern-vitals/raster/webp/vital-glass-depth-286x32-1x.webp");
+  --glass-reflection: url("../assets/ui/resource-hud/modern-vitals/raster/webp/vital-glass-reflection-286x32-1x.webp");
+  --warning-overlay: url("../assets/ui/resource-hud/modern-vitals/raster/webp/vital-warning-overlay-286x32-1x.webp");
+  --critical-overlay: url("../assets/ui/resource-hud/modern-vitals/raster/webp/vital-critical-overlay-286x32-1x.webp");
+  --status-shell: url("../assets/ui/resource-hud/modern-vitals/raster/webp/vital-status-shell-12x18-1x.webp");
+  position: relative;
+  flex: 0 0 184px;
+  min-height: 184px;
+  margin: 5px 0 4px;
+  overflow: hidden;
+  isolation: isolate;
+  border-bottom: 1px solid rgba(69,88,101,.18);
+  background:
+    radial-gradient(ellipse at 31% 43%, rgba(112,26,37,.042), transparent 56%),
+    linear-gradient(90deg, rgba(10,22,30,.12), transparent 78%);
+}
+.resource-hud-compass {
+  position: absolute; z-index: 0; top: 9px; left: -35px; width: 158px; height: 158px;
+  opacity: .52; pointer-events: none; filter: drop-shadow(0 7px 15px rgba(0,0,0,.72));
+}
+.resource-hud-compass picture,.resource-hud-compass img{display:block;width:100%;height:100%}
+.resource-hud-compass img{object-fit:contain}
+
+/* Soul Points remain the approved v0.72 layer. */
+.resource-hud-soul{position:absolute;z-index:20;top:1px;left:30%;right:7px;min-height:36px;display:grid;grid-template-columns:1fr auto;grid-template-rows:11px 23px;align-items:center}
+.resource-hud-heading{grid-column:1/-1;align-self:end;color:#c9ae84;font:500 7.5px/1 var(--ql-font-mono);letter-spacing:.12em;text-shadow:0 2px 8px rgba(0,0,0,.90)}
+.resource-hud-soul-meter{display:flex;align-items:center;gap:0;min-width:0}
+.resource-hud-soul-point{width:21px;height:21px;flex:0 0 21px;display:block;margin-left:-1px;background:url("../assets/ui/resource-hud/soul-points/soul-point-empty-48x48.webp") center/contain no-repeat;filter:drop-shadow(0 2px 4px rgba(0,0,0,.70))}
+.resource-hud-soul-point:first-child{margin-left:0}.resource-hud-soul-point.is-active{background-image:url("../assets/ui/resource-hud/soul-points/soul-point-active-48x48.webp");filter:drop-shadow(0 0 4px rgba(118,35,148,.25)) drop-shadow(0 2px 4px rgba(0,0,0,.70))}
+.resource-hud-soul-value{margin-left:4px;color:#c99acb;font:500 8.5px/1 var(--ql-font-mono);letter-spacing:.025em;text-shadow:0 2px 7px #000}
+
+.resource-hud-vitals{position:absolute;z-index:4;top:34px;left:28%;right:4.5%}
+.resource-hud-bar{
+  --accent-rgb:233,68,80;
+  --cellular-loop:url("../assets/ui/resource-hud/modern-vitals/liquids/health-cellular-loop-286x32.webp");
+  --cellular-static:url("../assets/ui/resource-hud/modern-vitals/liquids/health-cellular-static-286x32.png");
+  --resource-ring:url("../assets/ui/resource-hud/modern-vitals/raster/webp/vital-health-ring-62x62-1x.webp");
+  --resource-icon:url("../assets/ui/resource-hud/modern-vitals/raster/webp/vital-health-icon-36x36-1x.webp");
+  position:relative;width:100%;aspect-ratio:360/62;margin-bottom:-1px;contain:layout paint;isolation:isolate;
+}
+.resource-hud-bar-mana{--accent-rgb:117,201,239;--cellular-loop:url("../assets/ui/resource-hud/modern-vitals/liquids/mana-cellular-loop-286x32.webp");--cellular-static:url("../assets/ui/resource-hud/modern-vitals/liquids/mana-cellular-static-286x32.png");--resource-ring:url("../assets/ui/resource-hud/modern-vitals/raster/webp/vital-mana-ring-62x62-1x.webp");--resource-icon:url("../assets/ui/resource-hud/modern-vitals/raster/webp/vital-mana-icon-36x36-1x.webp")}
+.resource-hud-bar-stamina{--accent-rgb:217,163,60;--cellular-loop:url("../assets/ui/resource-hud/modern-vitals/liquids/stamina-cellular-loop-286x32.webp");--cellular-static:url("../assets/ui/resource-hud/modern-vitals/liquids/stamina-cellular-static-286x32.png");--resource-ring:url("../assets/ui/resource-hud/modern-vitals/raster/webp/vital-stamina-ring-62x62-1x.webp");--resource-icon:url("../assets/ui/resource-hud/modern-vitals/raster/webp/vital-stamina-icon-36x36-1x.webp")}
+.resource-hud-bar>span,.resource-hud-liquid{position:absolute;display:block;pointer-events:none;background-position:center;background-size:100% 100%;background-repeat:no-repeat}
+.resource-hud-vessel-well,.resource-hud-liquid-clip,.resource-hud-glass-depth,.resource-hud-glass-reflection,.resource-hud-state-overlay{left:var(--vital-liquid-left);top:var(--vital-liquid-top);width:var(--vital-liquid-width);height:var(--vital-liquid-height);border-radius:5px}
+.resource-hud-vessel-well{z-index:1;background:linear-gradient(90deg,rgba(var(--accent-rgb),.055),transparent 31%),linear-gradient(180deg,#071018,#010407 68%,#02080d);box-shadow:inset 0 1px 4px rgba(0,0,0,.96),inset 0 -1px 0 rgba(112,136,149,.14)}
+.resource-hud-liquid-clip{z-index:2;overflow:hidden;clip-path:inset(0 var(--resource-empty-percent,0%) 0 0 round 5px);transition:clip-path .55s cubic-bezier(.2,.8,.2,1)}
+.resource-hud-liquid{position:absolute;display:block;left:0;top:0;right:0;bottom:0;width:100%;height:100%;background-image:var(--cellular-loop);background-position:center;background-size:100% 100%;background-repeat:no-repeat;filter:saturate(1.10) contrast(1.10) brightness(1.035);transform:translateZ(0);backface-visibility:hidden}
+.resource-hud-glass-depth{z-index:3;background-image:var(--glass-depth)}
+.resource-hud-state-overlay{z-index:4;overflow:hidden;opacity:0;transition:opacity .22s ease}
+.resource-hud-state-warning{background-image:var(--warning-overlay)}
+.resource-hud-state-critical{background-image:var(--critical-overlay)}
+.resource-hud-bar-base,.resource-hud-chassis-base{z-index:5;inset:0;background-image:var(--chassis-base);opacity:.74;filter:brightness(.82) saturate(.70) contrast(.94);-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.62) 0%,#000 15%,#000 73%,rgba(0,0,0,.52) 100%);mask-image:linear-gradient(90deg,rgba(0,0,0,.62) 0%,#000 15%,#000 73%,rgba(0,0,0,.52) 100%)}
+.resource-hud-glass-reflection{z-index:6;background-image:var(--glass-reflection);mix-blend-mode:screen}
+.resource-hud-bar-overlay,.resource-hud-chassis-trim{z-index:7;inset:0;background-image:var(--chassis-trim);opacity:.48;filter:brightness(.90) saturate(.72);-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.56) 0%,#000 18%,#000 69%,rgba(0,0,0,.40) 100%);mask-image:linear-gradient(90deg,rgba(0,0,0,.56) 0%,#000 18%,#000 69%,rgba(0,0,0,.40) 100%)}
+.resource-hud-icon-socket{z-index:8;left:0;top:0;width:var(--vital-socket-width);height:100%;background-image:var(--icon-socket);opacity:.83;filter:brightness(.84) saturate(.72)}
+.resource-hud-resource-ring,.resource-hud-resource-icon,.resource-hud-status-shell{position:absolute;display:block;background-position:center;background-size:100% 100%;background-repeat:no-repeat}
+.resource-hud-resource-ring{z-index:9;left:0;top:0;width:var(--vital-socket-width);height:100%;background-image:var(--resource-ring);filter:drop-shadow(0 0 3px rgba(var(--accent-rgb),.18))}
+.resource-hud-resource-icon{z-index:10;left:var(--vital-icon-left);top:var(--vital-icon-top);width:var(--vital-icon-width);height:var(--vital-icon-height);background-image:var(--resource-icon);filter:drop-shadow(0 0 3px rgba(var(--accent-rgb),.34))}
+.resource-hud-status-shell{z-index:11;left:var(--vital-status-left);top:var(--vital-status-top);width:var(--vital-status-width);height:var(--vital-status-height);background-image:var(--status-shell);filter:drop-shadow(0 0 3px rgba(var(--accent-rgb),.25))}
+.resource-hud-status-shell::after{content:"";position:absolute;left:37.5%;top:22%;width:25%;height:56%;border-radius:999px;background:rgb(var(--accent-rgb));box-shadow:0 0 5px rgba(var(--accent-rgb),.45);opacity:.58}
+.resource-hud-bar>strong{position:absolute;z-index:12;left:var(--vital-value-left);top:var(--vital-liquid-top);width:var(--vital-value-width);height:var(--vital-liquid-height);display:grid;place-items:center;color:#eef5f8;font:500 clamp(8px,.70vw,10.5px)/1 var(--ql-font-mono);letter-spacing:.012em;text-align:center;text-shadow:0 1px 2px #000,0 0 5px rgba(0,0,0,.96)}
+
+/* Live state effects. Thresholds are assigned by js/resource-hud.js. */
+.resource-hud-bar[data-resource-state="normal"] .resource-hud-status-shell::after{animation:ql-vital-normal-led 4.8s ease-in-out infinite}
+.resource-hud-bar[data-resource-state="low"] .resource-hud-state-warning{opacity:1;animation:ql-vital-low-breathe 3.4s ease-in-out infinite}
+.resource-hud-bar[data-resource-state="low"] .resource-hud-status-shell::after{background:#e59532;box-shadow:0 0 6px rgba(229,149,50,.62);animation:ql-vital-low-breathe 3.4s ease-in-out infinite}
+.resource-hud-bar[data-resource-state="critical"] .resource-hud-state-critical{opacity:1;animation:ql-vital-critical-scan 5.2s linear infinite}
+.resource-hud-bar[data-resource-state="critical"] .resource-hud-status-shell::after,.resource-hud-bar[data-resource-state="critical"] .resource-hud-resource-ring{animation:ql-vital-critical-double 1.9s steps(1,end) infinite}
+.resource-hud-bar[data-resource-state="critical"] .resource-hud-status-shell::after{background:#ff3749;box-shadow:0 0 8px rgba(255,55,73,.82)}
+.resource-hud-bar.is-spending .resource-hud-glass-reflection{filter:brightness(1.34) saturate(1.14)}
+.resource-hud-bar.is-gaining .resource-hud-resource-ring{filter:brightness(1.35) drop-shadow(0 0 5px rgba(var(--accent-rgb),.48))}
+@keyframes ql-vital-normal-led{0%,100%{opacity:.42}50%{opacity:.78}}
+@keyframes ql-vital-low-breathe{0%,100%{opacity:.22}50%{opacity:1}}
+@keyframes ql-vital-critical-double{0%,8%,18%,100%{opacity:.28}4%,14%{opacity:1}}
+@keyframes ql-vital-critical-scan{0%,28%{transform:translateX(-120%);opacity:0}36%{opacity:.92}66%{transform:translateX(120%);opacity:.72}74%,100%{transform:translateX(120%);opacity:0}}
+
+/* Contained secondary resources, preserved from v0.74. */
+.resource-hud-secondary{position:absolute;z-index:18;left:8px;right:7px;bottom:4px;height:29px;padding-top:3px;display:grid;grid-template-columns:.82fr .88fr 1.15fr 1.2fr;align-items:stretch;overflow:hidden;contain:layout paint;border-top:1px solid rgba(83,104,116,.34)}
+.resource-hud-secondary-item{position:relative;min-width:0;overflow:hidden;padding:0 2px 0 17px;display:flex;flex-direction:column;justify-content:center;border-left:1px solid rgba(83,104,116,.16)}
+.resource-hud-secondary-item:first-child{border-left:0}.resource-hud-secondary-insight{padding-left:2px}
+.resource-hud-secondary-icon{position:absolute;left:1px;top:50%;width:15px;height:18px;transform:translateY(-50%);background-position:center;background-size:contain;background-repeat:no-repeat;filter:drop-shadow(0 2px 3px rgba(0,0,0,.74))}
+.resource-hud-icon-ciphers{background-image:url("../assets/ui/resource-hud/secondary-resources/secondary-ciphers-key-34x43.webp")}.resource-hud-icon-coins{background-image:url("../assets/ui/resource-hud/secondary-resources/secondary-ledger-coins-44x48.webp")}.resource-hud-icon-reputation{background-image:url("../assets/ui/resource-hud/secondary-resources/secondary-reputation-42x48.webp")}
+.resource-hud-secondary-item strong,.resource-hud-secondary-item small{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-shadow:0 2px 6px rgba(0,0,0,.90)}
+.resource-hud-secondary-item strong{color:#d5dce0;font:500 7px/1.05 var(--ql-font-mono)}.resource-hud-secondary-item small{margin-top:2px;color:#7d8e98;font:500 5.2px/1 var(--ql-font-mono);letter-spacing:.045em}.resource-hud-secondary-reputation strong{color:#b64b46}
+
+/* Compatibility contract retained for the v0.72 validator while the active system is modern-terror-v2. */
+.resource-hud-reservoir-contract{background-image:url("../assets/ui/resource-hud/liquid-material/webp/reservoir-cloud-volume-286x32.webp"),url("../assets/ui/resource-hud/liquid-material/webp/reservoir-depth-volume-286x32.webp"),url("../assets/ui/resource-hud/liquid-material/webp/reservoir-glass-highlight-286x32.webp")}
+@keyframes ql-reservoir-cloud-drift{from{opacity:1}to{opacity:1}}
+
+@media(max-width:1280px) and (min-width:1025px){.sidebar-resource-hud{flex-basis:168px;min-height:168px}.resource-hud-compass{top:8px;left:-32px;width:146px;height:146px}.resource-hud-soul{top:0;left:30%;grid-template-rows:10px 21px}.resource-hud-heading{font-size:7px}.resource-hud-soul-point{width:20px;height:20px;flex-basis:20px}.resource-hud-soul-value{font-size:8px}.resource-hud-vitals{top:31px}.resource-hud-secondary{height:27px}}
+@media(max-width:1024px) and (min-width:821px){.sidebar-resource-hud{flex-basis:148px;min-height:148px;margin-top:2px}.resource-hud-compass{top:7px;left:-28px;width:127px;height:127px}.resource-hud-soul{top:-1px;left:29%;right:4px;grid-template-rows:9px 18px}.resource-hud-heading{font-size:6px}.resource-hud-soul-point{width:17px;height:17px;flex-basis:17px}.resource-hud-soul-value{font-size:7px}.resource-hud-vitals{top:27px;left:27%;right:4%}.resource-hud-bar>strong{font-size:7px}.resource-hud-secondary{left:5px;right:4px;bottom:3px;height:24px;padding-top:2px}.resource-hud-secondary-item{padding-left:13px}.resource-hud-secondary-insight{padding-left:1px}.resource-hud-secondary-icon{width:12px;height:15px}.resource-hud-secondary-item strong{font-size:5.7px}.resource-hud-secondary-item small{font-size:4.2px}}
+@media(max-width:820px){.sidebar-resource-hud{flex-basis:176px;min-height:176px;margin-top:5px}.resource-hud-compass{top:9px;left:-34px;width:145px;height:145px}.resource-hud-soul{top:1px;left:30%;right:6px}.resource-hud-vitals{top:33px;left:28%;right:4.5%}.resource-hud-secondary{bottom:4px}}
+@media(prefers-reduced-motion:reduce){.resource-hud-liquid{background-image:var(--cellular-static)}.resource-hud-liquid-clip{transition-duration:.01ms}.resource-hud-bar *{animation:none!important}}

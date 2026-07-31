@@ -1,0 +1,10 @@
+{
+  "name": "@quiet-ledger/contracts",
+  "version": "0.91.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@quiet-ledger/validation": "0.91.0"
+  },
+  "exports": "./src/index.js"
+}

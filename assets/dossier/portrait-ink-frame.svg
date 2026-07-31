@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1600">
+  <defs>
+    <filter id="bleed" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.015 0.045" numOctaves="5" seed="22" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="28"/>
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>
+  </defs>
+  <rect x="44" y="32" width="912" height="1532" rx="36" fill="none" stroke="#211e19" stroke-width="34" stroke-opacity=".72" filter="url(#bleed)"/>
+  <path d="M62 160h180M752 90h180M60 1434h214M746 1518h182" stroke="#8a6e3f" stroke-width="8" stroke-opacity=".48"/>
+  <path d="M79 118l55 18-18 48M921 126l-58 10 17 51M82 1480l61-14-10-56M920 1481l-61-16 12-54" fill="none" stroke="#2b251b" stroke-width="10" stroke-opacity=".65"/>
+</svg>

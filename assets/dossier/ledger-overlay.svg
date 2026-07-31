@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 2800">
+  <defs>
+    <pattern id="micro" width="108" height="108" patternUnits="userSpaceOnUse">
+      <path d="M0 54h108M54 0v108" stroke="#2d2a24" stroke-width="1.5" stroke-opacity=".12"/>
+      <circle cx="54" cy="54" r="34" fill="none" stroke="#6d5c3e" stroke-width="1" stroke-opacity=".08"/>
+    </pattern>
+    <pattern id="numbers" width="320" height="180" patternUnits="userSpaceOnUse">
+      <text x="10" y="28" font-family="monospace" font-size="22" fill="#29261f" opacity=".14">113 09 74 26 51</text>
+      <text x="126" y="112" font-family="monospace" font-size="18" fill="#6a3027" opacity=".11">04.11.97</text>
+    </pattern>
+  </defs>
+  <rect x="120" y="80" width="1808" height="2620" fill="url(#micro)" opacity=".7"/>
+  <rect x="120" y="80" width="1808" height="2620" fill="url(#numbers)"/>
+  <g fill="none" stroke="#4b4437" stroke-opacity=".18">
+    <path d="M196 514c240-180 462-90 650 4s422 98 630-27 337-60 404 10" stroke-width="4"/>
+    <path d="M194 1860c292-106 544-88 760 9s500 66 873-91" stroke-width="5"/>
+    <path d="M320 240c92 112 207 102 294 14s172-90 256 9 170 101 282 12" stroke-width="3"/>
+  </g>
+  <g fill="none" stroke="#873126" stroke-opacity=".20" stroke-width="4">
+    <circle cx="1664" cy="416" r="152"/><circle cx="1664" cy="416" r="86"/><path d="M1512 416h304M1664 264v304M1558 310l212 212M1770 310l-212 212"/>
+  </g>
+</svg>

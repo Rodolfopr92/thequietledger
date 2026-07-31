@@ -1,0 +1,390 @@
+.atlas-selected-pin {
+  --atlas-pin-scale: 1;
+  --atlas-pin-stage-size: 128px;
+
+  width: var(--atlas-pin-stage-size);
+  height: var(--atlas-pin-stage-size);
+  pointer-events: none;
+  opacity: 0;
+  overflow: visible;
+  transition: opacity 180ms ease;
+  will-change: opacity;
+}
+
+.atlas-selected-pin.is-visible {
+  opacity: 1;
+}
+
+.atlas-selected-pin__stage {
+  --atlas-pin-stage-size: 128px;
+  --atlas-pin-body-width: 42px;
+  --atlas-pin-body-height: 84px;
+  --atlas-pin-body-tip-offset: 7px;
+  --atlas-pin-aura-size: 106px;
+  --atlas-pin-rings-size: 110px;
+  --atlas-pin-calibration-size: 100px;
+  --atlas-pin-particles-size: 106px;
+  --atlas-pin-contact-size: 66px;
+  --atlas-pin-offset-y: 0px;
+  --atlas-pin-visual-offset-x: 0px;
+  --atlas-pin-visual-offset-y: 0px;
+  --atlas-pin-leader-length: 0px;
+  --atlas-pin-leader-angle: 0deg;
+
+  --atlas-pin-cycle: 2700ms;
+  --atlas-pin-hover-distance: 4px;
+  --atlas-pin-easing: cubic-bezier(.37, 0, .63, 1);
+
+  --atlas-pin-body-opacity: 1;
+  --atlas-pin-body-density-opacity: .26;
+  --atlas-pin-field-rest: 0.64;
+  --atlas-pin-field-peak: 0.84;
+  --atlas-pin-aura-opacity: 0.52;
+  --atlas-pin-rings-opacity: 0.27;
+  --atlas-pin-calibration-opacity: 0.20;
+  --atlas-pin-particles-opacity: 0.10;
+  --atlas-pin-contact-rest: 0.28;
+  --atlas-pin-contact-peak: 0.50;
+  --atlas-pin-oxblood-rgb: 151, 39, 48;
+  --atlas-pin-leader-rgb: 220, 82, 91;
+  --atlas-pin-leader-core-rgb: 215, 95, 103;
+
+  --atlas-pin-map-light-size: 116px;
+  --atlas-pin-map-light-opacity: 0.20;
+  --atlas-pin-map-light-blur: 5px;
+  --atlas-pin-map-light-rgb: 166, 36, 48;
+  --atlas-pin-map-light-core-alpha: 0.100;
+  --atlas-pin-map-light-mid-alpha: 0.028;
+  --atlas-pin-map-light-core-stop: 10%;
+  --atlas-pin-map-light-mid-stop: 36%;
+  --atlas-pin-map-light-outer-stop: 68%;
+
+  position: relative;
+  width: var(--atlas-pin-stage-size);
+  height: var(--atlas-pin-stage-size);
+  overflow: visible;
+  isolation: isolate;
+  contain: layout style;
+  backface-visibility: hidden;
+  transform:
+    translate3d(0, var(--atlas-pin-offset-y), 0)
+    scale(var(--atlas-pin-scale));
+  transform-origin: center;
+  will-change: transform;
+}
+
+.atlas-selected-pin__field {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  opacity: var(--atlas-pin-field-rest);
+  animation:
+    atlas-selected-pin-field-shine
+    var(--atlas-pin-cycle)
+    var(--atlas-pin-easing)
+    infinite;
+  will-change: opacity;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+.atlas-selected-pin__map-light {
+  position: absolute;
+  z-index: 0;
+  left: 50%;
+  top: 50%;
+  width: var(--atlas-pin-map-light-size);
+  height: var(--atlas-pin-map-light-size);
+  margin:
+    calc(var(--atlas-pin-map-light-size) / -2)
+    0
+    0
+    calc(var(--atlas-pin-map-light-size) / -2);
+  border-radius: 50%;
+  opacity: var(--atlas-pin-map-light-opacity);
+  background:
+    radial-gradient(
+      circle,
+      rgba(var(--atlas-pin-map-light-rgb), var(--atlas-pin-map-light-core-alpha)) 0,
+      rgba(var(--atlas-pin-map-light-rgb), var(--atlas-pin-map-light-core-alpha)) var(--atlas-pin-map-light-core-stop),
+      rgba(var(--atlas-pin-map-light-rgb), var(--atlas-pin-map-light-mid-alpha)) var(--atlas-pin-map-light-mid-stop),
+      rgba(var(--atlas-pin-map-light-rgb), 0) var(--atlas-pin-map-light-outer-stop)
+    );
+  filter: blur(var(--atlas-pin-map-light-blur));
+  mix-blend-mode: screen;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+.atlas-selected-pin__layer {
+  position: absolute;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+  transform-origin: center;
+}
+
+.atlas-selected-pin__layer img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: auto;
+  backface-visibility: hidden;
+}
+
+.atlas-selected-pin__aura,
+.atlas-selected-pin__rings,
+.atlas-selected-pin__calibration,
+.atlas-selected-pin__particles,
+.atlas-selected-pin__contact {
+  left: 50%;
+  top: 50%;
+}
+
+.atlas-selected-pin__aura {
+  width: var(--atlas-pin-aura-size);
+  height: var(--atlas-pin-aura-size);
+  margin:
+    calc(var(--atlas-pin-aura-size) / -2)
+    0
+    0
+    calc(var(--atlas-pin-aura-size) / -2);
+  opacity: var(--atlas-pin-aura-opacity);
+}
+
+.atlas-selected-pin__rings {
+  width: var(--atlas-pin-rings-size);
+  height: var(--atlas-pin-rings-size);
+  margin:
+    calc(var(--atlas-pin-rings-size) / -2)
+    0
+    0
+    calc(var(--atlas-pin-rings-size) / -2);
+  opacity: var(--atlas-pin-rings-opacity);
+}
+
+.atlas-selected-pin__calibration {
+  width: var(--atlas-pin-calibration-size);
+  height: var(--atlas-pin-calibration-size);
+  margin:
+    calc(var(--atlas-pin-calibration-size) / -2)
+    0
+    0
+    calc(var(--atlas-pin-calibration-size) / -2);
+  opacity: var(--atlas-pin-calibration-opacity);
+}
+
+.atlas-selected-pin__particles {
+  width: var(--atlas-pin-particles-size);
+  height: var(--atlas-pin-particles-size);
+  margin:
+    calc(var(--atlas-pin-particles-size) / -2)
+    0
+    0
+    calc(var(--atlas-pin-particles-size) / -2);
+  opacity: var(--atlas-pin-particles-opacity);
+}
+
+.atlas-selected-pin__contact {
+  z-index: 2;
+  width: var(--atlas-pin-contact-size);
+  height: var(--atlas-pin-contact-size);
+  margin:
+    calc(var(--atlas-pin-contact-size) / -2)
+    0
+    0
+    calc(var(--atlas-pin-contact-size) / -2);
+  mix-blend-mode: screen;
+  animation:
+    atlas-selected-pin-contact-shine
+    var(--atlas-pin-cycle)
+    var(--atlas-pin-easing)
+    infinite;
+  will-change: opacity;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+.atlas-selected-pin__body-stack {
+  position: absolute;
+  z-index: 3;
+  left: calc(50% - var(--atlas-pin-body-width) / 2);
+  top:
+    calc(
+      50%
+      - var(--atlas-pin-body-height)
+      + var(--atlas-pin-body-tip-offset)
+    );
+  width: var(--atlas-pin-body-width);
+  height: var(--atlas-pin-body-height);
+  animation:
+    atlas-selected-pin-body-bob
+    var(--atlas-pin-cycle)
+    var(--atlas-pin-easing)
+    infinite;
+  will-change: transform;
+  backface-visibility: hidden;
+  transform: translate3d(0, 0, 0);
+}
+
+.atlas-selected-pin__body {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.atlas-selected-pin__body--base {
+  z-index: 2;
+  opacity: var(--atlas-pin-body-opacity);
+}
+
+.atlas-selected-pin__body--density {
+  z-index: 1;
+  opacity: var(--atlas-pin-body-density-opacity);
+}
+
+.atlas-selected-pin[data-light="off"] .atlas-selected-pin__map-light,
+.atlas-selected-pin[data-aura="off"] .atlas-selected-pin__aura,
+.atlas-selected-pin[data-rings="off"] .atlas-selected-pin__rings,
+.atlas-selected-pin[data-calibration="off"] .atlas-selected-pin__calibration,
+.atlas-selected-pin[data-particles="off"] .atlas-selected-pin__particles,
+.atlas-selected-pin[data-contact="off"] .atlas-selected-pin__contact {
+  display: none;
+}
+
+@keyframes atlas-selected-pin-body-bob {
+  0%,
+  100% {
+    transform:
+      translate3d(
+        0,
+        calc(var(--atlas-pin-hover-distance) * -1),
+        0
+      );
+  }
+
+  50% {
+    transform:
+      translate3d(
+        0,
+        var(--atlas-pin-hover-distance),
+        0
+      );
+  }
+}
+
+@keyframes atlas-selected-pin-field-shine {
+  0%,
+  100% {
+    opacity: var(--atlas-pin-field-rest);
+  }
+
+  50% {
+    opacity: var(--atlas-pin-field-peak);
+  }
+}
+
+@keyframes atlas-selected-pin-contact-shine {
+  0%,
+  100% {
+    opacity: var(--atlas-pin-contact-rest);
+  }
+
+  50% {
+    opacity: var(--atlas-pin-contact-peak);
+  }
+}
+
+.atlas-selected-pin.is-paused .atlas-selected-pin__field,
+.atlas-selected-pin.is-paused .atlas-selected-pin__contact,
+.atlas-selected-pin.is-paused .atlas-selected-pin__body-stack {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atlas-selected-pin__field,
+  .atlas-selected-pin__contact,
+  .atlas-selected-pin__body-stack {
+    animation: none !important;
+  }
+
+  .atlas-selected-pin__body-stack {
+    transform: translate3d(0, 0, 0);
+  }
+
+  .atlas-selected-pin__field {
+    opacity: 0.64;
+  }
+
+  .atlas-selected-pin__contact {
+    opacity: .36;
+  }
+}
+
+.atlas-selected-pin.is-manual-overlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 18;
+  transform: translate(-50%, -50%);
+}
+
+.atlas-selected-pin.is-manual-overlay
+.atlas-selected-pin__stage {
+  pointer-events: none;
+}
+
+
+/* v0.86 · label-collision displacement and true-coordinate leader */
+.atlas-selected-pin__offset-stack {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  transform:
+    translate3d(
+      var(--atlas-pin-visual-offset-x),
+      var(--atlas-pin-visual-offset-y),
+      0
+    );
+  transition: transform 180ms cubic-bezier(.2,.75,.2,1);
+  will-change: transform;
+}
+
+.atlas-selected-pin__leader {
+  position: absolute;
+  z-index: 0;
+  left: 50%;
+  top: 50%;
+  width: var(--atlas-pin-leader-length);
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+  transform: rotate(var(--atlas-pin-leader-angle));
+  transform-origin: 0 50%;
+  background: linear-gradient(90deg, rgba(var(--atlas-pin-leader-rgb), .78), rgba(var(--atlas-pin-leader-rgb), .16));
+  box-shadow: 0 0 5px rgba(var(--atlas-pin-leader-rgb), .24);
+  transition: opacity 150ms ease, width 180ms ease, transform 180ms ease;
+}
+
+.atlas-selected-pin__leader::before {
+  content: "";
+  position: absolute;
+  left: -2px;
+  top: -2px;
+  width: 5px;
+  height: 5px;
+  border: 1px solid rgba(var(--atlas-pin-leader-core-rgb), .65);
+  border-radius: 50%;
+  background: rgba(22,6,10,.72);
+}
+
+.atlas-selected-pin.has-leader .atlas-selected-pin__leader { opacity: .68; }
+
+@media (prefers-reduced-motion: reduce) {
+  .atlas-selected-pin__offset-stack,
+  .atlas-selected-pin__leader { transition: none !important; }
+}
+
+/* v0.88 · compass-gold theme; the approved oxblood theme remains selectable */

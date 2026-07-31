@@ -1,0 +1,15 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const scriptPath = fileURLToPath(import.meta.url);
+const scriptDir = path.dirname(scriptPath);
+const runningAsProjectTool = path.basename(scriptPath) === 'rollback-last-art-intake.mjs' && path.basename(scriptDir) === 'tools';
+const projectRoot = runningAsProjectTool ? path.resolve(scriptDir, '..') : path.resolve(process.argv[2] || '');
+if (!projectRoot || !fs.existsSync(projectRoot)) throw new Error('Project root does not exist.');
+const pointer = path.join(projectRoot, '.art-intake-backups', 'LAST_INTAKE');
+if (!fs.existsSync(pointer)) throw new Error('No successful art intake is registered for rollback.');
+const backupName = fs.readFileSync(pointer, 'utf8').trim();
+const backupRoot = path.join(projectRoot, '.art-intake-backups', backupName);
+const rollback = path.join(backupRoot, 'rollback.mjs');
+if (!fs.existsSync(rollback)) throw new Error(`Rollback module is missing: ${rollback}`);
+await import(`file://${rollback}`);

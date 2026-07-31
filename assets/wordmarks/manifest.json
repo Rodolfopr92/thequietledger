@@ -1,0 +1,343 @@
+{
+  "version": "1.0",
+  "source": {
+    "file": "source/approved-bilingual-wordmark.png",
+    "dimensions": [
+      1024,
+      1536
+    ],
+    "mode": "RGBA"
+  },
+  "delivery_strategy": {
+    "canonical_master": "native transparent PNG",
+    "runtime_primary": "lossless WebP",
+    "runtime_fallback": "transparent PNG",
+    "note": "Wordmarks preserve one fixed aspect ratio. They should be scaled with object-fit: contain and never cropped."
+  },
+  "assets": [
+    {
+      "language": "english",
+      "title": "THE QUIET LEDGER",
+      "slug": "the-quiet-ledger",
+      "source_visible_bbox": [
+        109,
+        385,
+        922,
+        595
+      ],
+      "source_crop_with_safe_area": [
+        81,
+        360,
+        950,
+        620
+      ],
+      "native_dimensions": [
+        869,
+        260
+      ],
+      "transparent": true,
+      "files": {
+        "master_native": "english/master/the-quiet-ledger-native.png",
+        "master_2x": "english/master/the-quiet-ledger-2x.png",
+        "png": {
+          "200": "english/png/the-quiet-ledger-200w.png",
+          "300": "english/png/the-quiet-ledger-300w.png",
+          "400": "english/png/the-quiet-ledger-400w.png",
+          "600": "english/png/the-quiet-ledger-600w.png",
+          "800": "english/png/the-quiet-ledger-800w.png"
+        },
+        "webp": {
+          "200": "english/webp/the-quiet-ledger-200w.webp",
+          "300": "english/webp/the-quiet-ledger-300w.webp",
+          "400": "english/webp/the-quiet-ledger-400w.webp",
+          "600": "english/webp/the-quiet-ledger-600w.webp",
+          "800": "english/webp/the-quiet-ledger-800w.webp"
+        }
+      },
+      "validation": {
+        "english/master/the-quiet-ledger-native.png": {
+          "dimensions": [
+            869,
+            260
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 239773,
+          "sha256": "9bf9675fe8d2cb22cad2146fdae635d066e6a5041d533396ff16f088f2508dde"
+        },
+        "english/master/the-quiet-ledger-2x.png": {
+          "dimensions": [
+            1738,
+            520
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 752935,
+          "sha256": "0c7af38fb490b4be465d3ba55eb39d8eec3e10e3f83a4dc76ba3e39207d211cf"
+        },
+        "english/png/the-quiet-ledger-200w.png": {
+          "dimensions": [
+            200,
+            60
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 15660,
+          "sha256": "f22131bf4f633e2110595798c49fd5704f8dad061cee4e463e4f58328fdad0b7"
+        },
+        "english/png/the-quiet-ledger-300w.png": {
+          "dimensions": [
+            300,
+            90
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 32364,
+          "sha256": "c13fdc65033de4e5a2499207916f3a9fc56a7a98359d35ea4cc60c1486f79ba1"
+        },
+        "english/png/the-quiet-ledger-400w.png": {
+          "dimensions": [
+            400,
+            120
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 54254,
+          "sha256": "1ed549a98b3addf377f94216146423a6eba5176ea5398c9a011be1b390e8dcb8"
+        },
+        "english/png/the-quiet-ledger-600w.png": {
+          "dimensions": [
+            600,
+            180
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 123374,
+          "sha256": "7c7e382633b1bc37ec3adbdb65fbd33ea313d9804948d1e8e6b86bf14abfbb25"
+        },
+        "english/png/the-quiet-ledger-800w.png": {
+          "dimensions": [
+            800,
+            239
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 212029,
+          "sha256": "2d2b23b32cea037169fb3046acd4c4570f354eb021f58de58edd08e0113d9f7d"
+        },
+        "english/webp/the-quiet-ledger-200w.webp": {
+          "dimensions": [
+            200,
+            60
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 13536,
+          "sha256": "462e3aba6667db7d8edd68202439d33059e0301a079323498a4c76ff2f1b91ce"
+        },
+        "english/webp/the-quiet-ledger-300w.webp": {
+          "dimensions": [
+            300,
+            90
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 27194,
+          "sha256": "73025ba5b6a39409151c599eccf8f4e47328141551366d754f8e7e4707e1056a"
+        },
+        "english/webp/the-quiet-ledger-400w.webp": {
+          "dimensions": [
+            400,
+            120
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 45868,
+          "sha256": "4a9e27d22efd81d145f9458b21d8016734d58337a61e263a016fc48eda45b50c"
+        },
+        "english/webp/the-quiet-ledger-600w.webp": {
+          "dimensions": [
+            600,
+            180
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 99322,
+          "sha256": "5b940d1c90852e653f269c171ff9c038c0c9e9897ad14ca740f76f02ca259a7b"
+        },
+        "english/webp/the-quiet-ledger-800w.webp": {
+          "dimensions": [
+            800,
+            239
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 179952,
+          "sha256": "fc63affcedb5fccc8d03f0c913c85f46e1d33e80ea3d9ab524eb0fcbebee710d"
+        }
+      }
+    },
+    {
+      "language": "portuguese",
+      "title": "O ARQUIVO SILENCIOSO",
+      "slug": "o-arquivo-silencioso",
+      "source_visible_bbox": [
+        217,
+        916,
+        811,
+        1109
+      ],
+      "source_crop_with_safe_area": [
+        196,
+        893,
+        832,
+        1132
+      ],
+      "native_dimensions": [
+        636,
+        239
+      ],
+      "transparent": true,
+      "files": {
+        "master_native": "portuguese/master/o-arquivo-silencioso-native.png",
+        "master_2x": "portuguese/master/o-arquivo-silencioso-2x.png",
+        "png": {
+          "200": "portuguese/png/o-arquivo-silencioso-200w.png",
+          "300": "portuguese/png/o-arquivo-silencioso-300w.png",
+          "400": "portuguese/png/o-arquivo-silencioso-400w.png",
+          "600": "portuguese/png/o-arquivo-silencioso-600w.png",
+          "800": "portuguese/png/o-arquivo-silencioso-800w.png"
+        },
+        "webp": {
+          "200": "portuguese/webp/o-arquivo-silencioso-200w.webp",
+          "300": "portuguese/webp/o-arquivo-silencioso-300w.webp",
+          "400": "portuguese/webp/o-arquivo-silencioso-400w.webp",
+          "600": "portuguese/webp/o-arquivo-silencioso-600w.webp",
+          "800": "portuguese/webp/o-arquivo-silencioso-800w.webp"
+        }
+      },
+      "validation": {
+        "portuguese/master/o-arquivo-silencioso-native.png": {
+          "dimensions": [
+            636,
+            239
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 211204,
+          "sha256": "b0e63df202857316189b84dd9b717ac9a3f8d453aef892f0b61acb29050aa188"
+        },
+        "portuguese/master/o-arquivo-silencioso-2x.png": {
+          "dimensions": [
+            1272,
+            478
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 695197,
+          "sha256": "db6b89c0273d47116b9d2ec59ff22e9e68538ba0c9c07b79e65a0bd7e565cd9d"
+        },
+        "portuguese/png/o-arquivo-silencioso-200w.png": {
+          "dimensions": [
+            200,
+            75
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 25166,
+          "sha256": "b8dd80f26e30ce08d23bdaa829a3ccc0bbe658e0430f7e4f2a489cc94f132a0c"
+        },
+        "portuguese/png/o-arquivo-silencioso-300w.png": {
+          "dimensions": [
+            300,
+            113
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 52637,
+          "sha256": "abe5b53f2f9107f19f59ef1be4cc47f47c7e7f110b702d69ac668b71eab96d8c"
+        },
+        "portuguese/png/o-arquivo-silencioso-400w.png": {
+          "dimensions": [
+            400,
+            150
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 92382,
+          "sha256": "577ed19be8949f381600ac1f6ea0bb10fcc9f650431f65e84e6be4b0d3cb4f0f"
+        },
+        "portuguese/png/o-arquivo-silencioso-600w.png": {
+          "dimensions": [
+            600,
+            225
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 199292,
+          "sha256": "a7c98bf4c1b1dbc4393f12d1a809ac34e77723a3d06f7a085be40324fd52e3a3"
+        },
+        "portuguese/png/o-arquivo-silencioso-800w.png": {
+          "dimensions": [
+            800,
+            301
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 330347,
+          "sha256": "57ac520ff4857f7f6fb5246a104f430054a4ea2e8e7386cbc42d2fa4a0efc0e1"
+        },
+        "portuguese/webp/o-arquivo-silencioso-200w.webp": {
+          "dimensions": [
+            200,
+            75
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 20726,
+          "sha256": "e9be8983f2c15ac046ed809fcd7f6956dfcbf341e2eed9fdb5221adf42b7df2e"
+        },
+        "portuguese/webp/o-arquivo-silencioso-300w.webp": {
+          "dimensions": [
+            300,
+            113
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 42064,
+          "sha256": "96e374085f1ebb94f8d7de3bf09f79fbab6d6700c7d1d643fe18a117f80ae2ce"
+        },
+        "portuguese/webp/o-arquivo-silencioso-400w.webp": {
+          "dimensions": [
+            400,
+            150
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 72934,
+          "sha256": "8ca0b9165b66f7680bf04f71b1c95efd0991e3a8f72a62b856c1aee43b497e63"
+        },
+        "portuguese/webp/o-arquivo-silencioso-600w.webp": {
+          "dimensions": [
+            600,
+            225
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 152860,
+          "sha256": "c229d2d12bb7d965a421cbb2802d386da458cbd3a59a3c50423d5810dd1d724c"
+        },
+        "portuguese/webp/o-arquivo-silencioso-800w.webp": {
+          "dimensions": [
+            800,
+            301
+          ],
+          "has_transparency": true,
+          "transparent_corner_count": 4,
+          "bytes": 281230,
+          "sha256": "1a5506e74708c82068f7e7c589c5483ff1bb3f7f5f5b019bffe27167d1caf268"
+        }
+      }
+    }
+  ]
+}
